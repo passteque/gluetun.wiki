@@ -1,0 +1,159 @@
+# Surfshark
+
+## Regions available
+
+- Albania
+- Australia Adelaide
+- Australia Brisbane
+- Australia Melbourne
+- Australia Perth
+- Australia Sydney
+- Austria
+- Azerbaijan
+- Belgium
+- Bosnia and Herzegovina
+- Brazil
+- Bulgaria
+- Canada Montreal
+- Canada Toronto
+- Canada Vancouver
+- Chile
+- Colombia
+- Costa Rica
+- Croatia
+- Cyprus
+- Czech Republic
+- Denmark
+- Estonia
+- Finland
+- France Bordeaux
+- France Marseilles
+- France Paris
+- Germany Berlin
+- Germany Frankfurt am Main st001
+- Germany Frankfurt am Main st002
+- Germany Frankfurt am Main st003
+- Germany Frankfurt am Main
+- Germany Munich
+- Germany Nuremberg
+- Greece
+- Hong Kong
+- Hungary
+- Iceland
+- India Chennai
+- India Indore
+- India Mumbai
+- Indonesia
+- Ireland
+- Israel
+- Italy Milan
+- Japan Tokyo st001
+- Japan Tokyo st002
+- Japan Tokyo st003
+- Japan Tokyo st004
+- Japan Tokyo st005
+- Japan Tokyo st006
+- Japan Tokyo st007
+- Japan Tokyo
+- Kazakhstan
+- Korea
+- Latvia
+- Luxembourg
+- Libya
+- Malaysia
+- Moldova
+- Netherlands Amsterdam st001
+- Netherlands Amsterdam
+- New Zealand
+- Nigeria
+- North Macedonia
+- Norway
+- Paraguay
+- Philippines
+- Poland Gdansk
+- Poland Warsaw
+- Portugal Lisbon
+- Portugal Loule
+- Portugal Porto
+- Romania
+- Russia Moscow
+- Russia St. Petersburg
+- Serbia
+- Singapore st001
+- Singapore st002
+- Singapore st003
+- Singapore st004
+- Singapore
+- Slovekia
+- Slovenia
+- South Africa
+- Spain Barcelona
+- Spain Madrid
+- Spain Valencia
+- Sweden
+- Switzerland
+- Taiwan
+- Thailand
+- Turkey
+- UK Glasgow
+- UK London st001
+- UK London st002
+- UK London st003
+- UK London st004
+- UK London st005
+- UK London
+- UK Manchester
+- US Atlanta
+- US Bend
+- US Boston
+- US Buffalo
+- US Charlotte
+- US Chicago
+- US Dallas
+- US Denver
+- US Gahanna
+- US Houston
+- US Kansas City
+- US Las Vegas
+- US Latham
+- US Los Angeles
+- US Maryland
+- US Miami
+- US New York City mp001
+- US New York City st001
+- US New York City st002
+- US New York City st003
+- US New York City st004
+- US New York City st005
+- US New York City
+- US Orlando
+- US Phoenix
+- US Saint Louis
+- US Salt Lake City
+- US San Francisco
+- US Seatle
+- US Tampa
+- Ukraine
+- United Arab Emirates
+- Vietnam
+- Italy Rome
+
+Note 1: the container uses information extracted from [openvpn files downloaded from Surfshark](https://account.surfshark.com/api/v1/server/configurations), so there is more regions available than from the website.
+Note 2: Regions with `st00x` suffixes means they have a corresponding single static IP address. You might want to use these if you want to always have the same IP address.
+
+## Multi hop regions
+
+Simply set the `REGION` environment variable using one of the following:
+
+- Australia US
+- Canada US
+- Germany Singapour
+- Germany UK
+- France Sweden
+- India UK
+- Netherlands US
+- Singapore Hong Kong
+- UK Germany
+- UK France
+- US Netherlands
+- US Portugal
