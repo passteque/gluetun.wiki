@@ -1,7 +1,7 @@
-# Home
+# Wiki
 
-1. [Setup](Setup)
-1. [FAQ](FAQ)
-1. [Servers](Servers)
-1. [HTTP Control server](HTTP-Control-server)
-1. [Contributing](Contributing)
+Welcome to the Gluetun Wiki!
+
+You can navigate pages on the right side bar.
+
+There are pages about the container setup, advanced configuration, servers updating, FAQ and contributing documentation.

@@ -11,4 +11,4 @@ Other useful commands:
 
 - Update all servers information: `go run cmd/gluetun/main.go update -help`
 
-Now have a look at the [guidelines](Guidelines.md) to know where to start coding.
+Now have a look at the [guidelines](Developement-guidelines) to know where to start coding.

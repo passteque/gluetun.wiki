@@ -28,4 +28,4 @@ That should be easier and better than a local setup, although it might use more 
 
 ## Next steps
 
-Go to the [commands document](Commands.md)
+Go to the [commands document](Developement-commands)
