@@ -2,6 +2,7 @@
 
 - [Home](/)
 - Setup
+  - [Environment variables](Environment-variables)
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
