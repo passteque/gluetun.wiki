@@ -17,6 +17,7 @@
 - [HTTP Control server](HTTP-Control-server)
 - Servers
   - [Cyberghost Servers](Cyberghost-Servers)
+  - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Updating Servers](Updating-Servers)
 - Contributing
