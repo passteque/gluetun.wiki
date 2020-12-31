@@ -4,6 +4,7 @@
 - Setup
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
+  - [Connect to gluetun](Connect-to-gluetun)
   - [Advanced setup](Advanced-setup)
   - [External firewall](External-firewall)
 - FAQ
