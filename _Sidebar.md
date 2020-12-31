@@ -3,7 +3,7 @@
 - [Home](/)
 - Setup
   - [Synology setup](Synology-setup)
-  - [Testing the setup](Testing-the-setup)
+  - [Test your setup](Test-your-setup)
   - [Advanced setup](Advanced-setup)
   - [External firewall](External-firewall)
 - FAQ
