@@ -7,6 +7,7 @@
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
+  - [Port forwarding](Port-forwarding)
   - [Advanced setup](Advanced-setup)
 - FAQ
   - [Docker image tags](Docker-image-tags)
