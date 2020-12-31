@@ -3,6 +3,7 @@
 - [Home](/)
 - Setup
   - [Environment variables](Environment-variables)
+  - [Docker secrets](Docker-secrets)
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
