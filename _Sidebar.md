@@ -12,9 +12,6 @@
   - [Portainer](Portainer)
   - [Mullvad](Mullvad)
 - [HTTP Control server](HTTP-Control-server)
-  - [Control Openvpn](Control-Openvpn)
-  - [Control DNS over TLS](Control-DNS-over-TLS)
-  - [Setup the HTTP control server](Setup-the-HTTP-control-server)
 - Servers
   - [Cyberghost Servers](Cyberghost-Servers)
   - [Surfshark Servers](Surfshark-Servers)
