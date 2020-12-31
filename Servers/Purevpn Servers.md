@@ -24,7 +24,7 @@ The list of servers for PureVPN is shown below:
 | Philippines | Metro Manila | Quezon City |
 | Poland | Mazovia | Warsaw |
 | Portugal | Lisbon | Lisbon |
-| Russian Federation | Moscow | Moscow", IPs: []net.IP{{ |
+| Russian Federation | Moscow | Moscow |
 | Singapore | Singapore | Singapore |
 | South Africa | Gauteng | Johannesburg |
 | Spain | Madrid | Madrid |

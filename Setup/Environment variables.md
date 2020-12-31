@@ -108,9 +108,9 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | One of the [PureVPN regions](https://support.purevpn.com/vpn-servers) | VPN server region |
-    | `COUNTRY` | | One of the [PureVPN countries](https://support.purevpn.com/vpn-servers) | VPN server country |
-    | `CITY` | | One of the [PureVPN cities](https://support.purevpn.com/vpn-servers) | VPN server city |
+    | `REGION` | | One of the [PureVPN regions](Purevpn-Servers) | VPN server region |
+    | `COUNTRY` | | One of the [PureVPN countries](Purevpn-Servers) | VPN server country |
+    | `CITY` | | One of the [PureVPN cities](Purevpn-Servers) | VPN server city |
 
 - Privado
 
