@@ -1,5 +1,3 @@
-# Surfshark
-
 ## Regions available
 
 - Albania

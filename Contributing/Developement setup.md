@@ -1,21 +1,13 @@
-# Setup
-
 This document describes how to setup your development environment to contribute to this program.
 
 ## Using VSCode and Docker
 
 That should be easier and better than a local setup, although it might use more memory if you're not on Linux.
 
-1. Install [Docker](https://docs.docker.com/install/)
-    - On Windows, share a drive with Docker Desktop and have the project on that partition
-    - On OSX, share your project directory with Docker Desktop
-1. With [Visual Studio Code](https://code.visualstudio.com/download), install the [remote containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-1. In Visual Studio Code, press on `F1` and select `Remote-Containers: Open Folder in Container...`
-1. Your dev environment is ready to go!... and it's running in a container :+1:
+The repository .devcontainer [readme document](https://github.com/qdm12/gluetun/tree/master/.devcontainer#development-container) explains its setup.
 
 ## Local installation
 
-1. Install [Docker](https://www.docker.com/products/docker-desktop)
 1. Install [Go](https://golang.org/dl/)
 1. Install [Git](https://git-scm.com/downloads)
 1. Download the dependencies
@@ -25,7 +17,9 @@ That should be easier and better than a local setup, although it might use more 
     ```
 
 1. Install [golangci-lint](https://github.com/golangci/golangci-lint#install)
+1. You might want to use an IDE such as VSCode with the [Go extension](https://marketplace.visualstudio.com/items?itemName=golang.go)
+1. You might want to install [Docker](https://www.docker.com/products/docker-desktop) to build and run the image.
 
 ## Next steps
 
-Go to the [commands document](Developement-commands)
+Go to the [development commands document](Developement-commands)

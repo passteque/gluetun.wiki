@@ -1,6 +1,6 @@
-# Mullvad
-
 ![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.faq.mullvad)
+
+## IPv6
 
 If you want to tunnel IPv6 with Mullvad, follow the following.
 

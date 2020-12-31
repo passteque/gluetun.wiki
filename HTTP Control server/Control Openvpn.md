@@ -1,5 +1,3 @@
-# OpenVPN
-
 The HTTP control server allows to modify the state of OpenVPN, which is the subprocess responsible for your VPN connection.
 
 ## Restart

@@ -1,5 +1,3 @@
-# Updating
-
 ## Pre-requisites
 
 - Use Docker images `latest` or superior to release tag `v3.2.0`
@@ -22,13 +20,13 @@ The best way is to set the environment variable `UPDATE_PERIOD=24h` for example,
 You can run the docker container in CLI operation, check the possible options with:
 
 ```sh
-docker run -it --rm qmcgaw/private-internet-access update -help
+docker run -it --rm qmcgaw/gluetun update -help
 ```
 
 To update your servers.json file with, for example `mullvad`, use:
 
 ```sh
-docker run -it --rm -v /yourpath:/gluetun qmcgaw/private-internet-access update -file -mullvad
+docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -file -mullvad
 ```
 
 Note that this operation is very quick 🚀 for some providers (`pia`, `mullvad`, `nordvpn`, ...) and very slow 🐢 for other providers (`cyberghost`, `windscribe`, ...).

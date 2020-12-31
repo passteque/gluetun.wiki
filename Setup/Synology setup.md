@@ -1,5 +1,3 @@
-# Synology
-
 On some Synology devices, it is required to re-install the `tun` kernel module on your host **at every boot**.
 
 To do so, open a terminal and enter:

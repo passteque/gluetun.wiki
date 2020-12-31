@@ -1,5 +1,3 @@
-# External firewall
-
 If you have a strict firewall setup (host level or router level), you will need to let some ports through for this container to work.
 
 ## VPN connections

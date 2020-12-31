@@ -1,4 +1,4 @@
-# Portainer
+## Iptables permission
 
 If you use Portainer to run the container and get the error:
 
@@ -7,4 +7,4 @@ If you use Portainer to run the container and get the error:
 Perhaps iptables or your kernel needs to be upgraded.: exit status 3```
 ```
 
-This might be because portainer does not set the `--cap_add=NET_ADMIN` successfully. You might need to run the container without Portainer in this case. More information on [this issue](https://github.com/qdm12/private-internet-access-docker/issues/139).
+This might be because portainer does not set the `--cap_add=NET_ADMIN` successfully. You might need to run the container without Portainer in this case. More information on [this issue](https://github.com/qdm12/gluetun/issues/139).

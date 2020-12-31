@@ -1,5 +1,3 @@
-# Testing
-
 Once your container is up and running, you may want to test your connection is correct and secured.
 
 ## Check your IP address

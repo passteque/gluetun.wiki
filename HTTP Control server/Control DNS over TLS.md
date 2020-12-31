@@ -1,5 +1,3 @@
-# DNS over TLS
-
 The HTTP control server allows to modify the state of Unbound, which is the subprocess responsible for DNS over TLS.
 
 ## Restart
