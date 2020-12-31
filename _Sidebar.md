@@ -8,7 +8,6 @@
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
   - [Advanced setup](Advanced-setup)
-  - [External firewall](External-firewall)
 - FAQ
   - [Docker image tags](Docker-image-tags)
   - [Openvpn](Openvpn)
