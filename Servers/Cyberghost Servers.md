@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.cyberghost)
+
 ## Server groups
 
 The following server groups are available to be set for the environment variable `CYBERGHOST_GROUP`:

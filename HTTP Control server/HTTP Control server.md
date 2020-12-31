@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.httpcontrolserver)
+
 The HTTP control server allows to obtain and modify the state of the container without restarting it.
 
 ## Setup

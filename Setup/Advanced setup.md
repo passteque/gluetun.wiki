@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.setup.advanced)
+
 ## Custom iptables rules
 
 If you need to specify additional iptables rules to be run after the built-in iptables rules, you can use the file at `/iptables/post-rules.txt` with one iptables command per line and these will automatically be run on container start.

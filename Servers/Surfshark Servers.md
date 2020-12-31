@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.surfshark)
+
 ## Regions available
 
 - Albania

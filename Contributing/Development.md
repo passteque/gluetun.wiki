@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.contributing.development)
+
 ## Setup
 
 This document describes how to setup your development environment to contribute to this program.

@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.faq.portainer)
+
 ## Iptables permission
 
 If you use Portainer to run the container and get the error:

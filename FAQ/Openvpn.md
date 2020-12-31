@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.faq.openvpn)
+
 ## Inconsistence warnings
 
 You might see some warnings for Private Internet Access and others, similar to:

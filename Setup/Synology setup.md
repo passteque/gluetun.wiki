@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.setup.synology)
+
 On some Synology devices, it is required to re-install the `tun` kernel module on your host **at every boot**.
 
 To do so, open a terminal and enter:

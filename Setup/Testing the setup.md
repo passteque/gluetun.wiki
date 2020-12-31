@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.setup.testing)
+
 Once your container is up and running, you may want to test your connection is correct and secured.
 
 ## Check your IP address

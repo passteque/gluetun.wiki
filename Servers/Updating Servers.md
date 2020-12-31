@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.updating)
+
 ## Pre-requisites
 
 - Use Docker images `latest` or superior to release tag `v3.2.0`
