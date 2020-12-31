@@ -20,7 +20,5 @@
   - [Surfshark Servers](Surfshark-Servers)
   - [Updating Servers](Updating-Servers)
 - Contributing
-  - [Developement setup](Developement-setup)
-  - [Development commands](Development-commands)
-  - [Development guidelines](Development-guidelines)
+  - [Developement](Developement)
 - [More information](More-information)
