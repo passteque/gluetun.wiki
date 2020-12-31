@@ -54,7 +54,7 @@
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
     | `REGION` | | | Comma separated list of regions to choose the VPN server |
     | `CITY` | | | Comma separated list of cities to choose the VPN server |
-    | `HOSTNAME` | | | Comma separated list of hostnames to choose the VPN server |
+    | `SERVER_HOSTNAME` | | | Comma separated list of hostnames to choose the VPN server |
     | `PORT` | | One from the [this list of ports](https://windscribe.com/getconfig/openvpn) | Custom VPN port to use |
 
 - Surfshark
@@ -118,7 +118,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `HOSTNAME` | | [One of the Privado hostname](internal/constants/privado.go#L26), i.e. `ams-001.vpn.privado.io` | VPN server hostname |
+    | `SERVER_HOSTNAME` | | [One of the Privado hostname](internal/constants/privado.go#L26), i.e. `ams-001.vpn.privado.io` | VPN server hostname |
 
 ## DNS over TLS
 
