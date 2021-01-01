@@ -2,8 +2,6 @@
 
 **TLDR**; only set the 🏁 marked environment variables to get started.
 
-💡 For all server filtering options such as `REGION`, you can have multiple values separated by a comma, i.e. `REGION=Germany,Singapore`
-
 ## VPN
 
 | Variable | Default | Choices | Description |
@@ -26,7 +24,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | One of the [PIA regions](https://www.privateinternetaccess.com/pages/network/) | VPN server region |
+    | `REGION` | | Comma separated list of [regions](https://www.privateinternetaccess.com/pages/network/) | VPN server regions |
     | `PIA_ENCRYPTION` | `strong` | `normal`, `strong` | Encryption preset |
     | `PORT_FORWARDING` | `off` | `on`, `off` | Enable port forwarding on the VPN server |
     | `PORT_FORWARDING_STATUS_FILE` | `/tmp/gluetun/forwarded_port` | Any filepath | Filepath to store the forwarded port number |
@@ -36,25 +34,25 @@
     | Variable | Default | Choices | Description |
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your user ID |
-    | `COUNTRY` | | One of the [Mullvad countries](https://mullvad.net/en/servers/#openvpn) | VPN server country |
-    | `CITY` | | One of the [Mullvad cities](https://mullvad.net/en/servers/#openvpn) | VPN server city |
-    | `ISP` | | One of the [Mullvad ISP](https://mullvad.net/en/servers/#openvpn) | VPN server ISP |
+    | `COUNTRY` | | Comma separated list of [countries](https://mullvad.net/en/servers/#openvpn) | VPN server country |
+    | `CITY` | | Comma separated list of [cities](https://mullvad.net/en/servers/#openvpn) | VPN server city |
+    | `ISP` | | Comma separated list of [ISPs](https://mullvad.net/en/servers/#openvpn) | VPN server ISP |
     | `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
-    | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad |
+    | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad. Note that `no` includes all servers |
 
     💡 [Mullvad IPv6 Wiki page](Mullvad)
 
     For **port forwarding**, obtain a port from [here](https://mullvad.net/en/account/#/ports) and add it to `FIREWALL_VPN_INPUT_PORTS`
 
-- Windscribe (see [this](https://github.com/qdm12/gluetun/blob/master/internal/constants/windscribe.go#L43) for the choices of regions, cities and hostnames)
+- Windscribe
 
     | Variable | Default | Choices | Description |
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | | Comma separated list of regions to choose the VPN server |
-    | `CITY` | | | Comma separated list of cities to choose the VPN server |
-    | `SERVER_HOSTNAME` | | | Comma separated list of hostnames to choose the VPN server |
+    | `REGION` | | | Comma separated list of [regions](Windscribe-Servers) to choose the VPN server |
+    | `CITY` | | | Comma separated list of [cities](Windscribe-Servers) to choose the VPN server |
+    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Windscribe-Servers) to choose the VPN server |
     | `PORT` | | One from the [this list of ports](https://windscribe.com/getconfig/openvpn) | Custom VPN port to use |
 
 - Surfshark
@@ -63,7 +61,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your **service** username, found at the bottom of the [manual setup page](https://account.surfshark.com/setup/manual) |
     | 🏁 `OPENVPN_PASSWORD` | | | Your **service** password |
-    | `REGION` | | One of the [Surfshark regions](Surfshark-Servers) | VPN server region |
+    | `REGION` | | Comma separated list of [Surfshark regions](Surfshark-Servers) | VPN server region |
 
 - Cyberghost
 
@@ -72,8 +70,8 @@
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
     | 🏁 | | | **See additional setup steps below** |
-    | `REGION` | | One of the Cyberghost regions, [Wiki page](https://github.com/qdm12/gluetun/wiki/Cyberghost-Servers) | VPN server country |
-    | `CYBERGHOST_GROUP` | `Premium UDP Europe` | One of the server groups (see above Wiki page) | Server group |
+    | `REGION` | | Comma separated list of [Cyberghost regions](Cyberghost-Servers) | VPN server region(s) |
+    | `CYBERGHOST_GROUP` | `Premium UDP Europe` | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
 
     **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secrets](#Docker-secrets) `openvpn_clientkey` and `openvpn_clientcrt`.
 
@@ -89,7 +87,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | One of the [VyprVPN regions](https://www.vyprvpn.com/server-locations) | VPN server region |
+    | `REGION` | | Comma separated list of [VyprVPN regions](https://www.vyprvpn.com/server-locations) | VPN server region(s) |
 
     💡 [VPN port forwarding](Port-forwarding#VyprVPN)
 
@@ -99,8 +97,8 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | One of the NordVPN server country, i.e. `Switzerland` | VPN server country |
-    | `SERVER_NUMBER` | | Server integer number | Optional server number. For example `251` for `Italy #251` |
+    | `REGION` | | Comma separated list of [NordVPN server countries](Nordvpn-servers) | VPN server country |
+    | `SERVER_NUMBER` | | Comma separated list of [server numbers](Nordvpn-servers) | Optional server number. For example `251` for `Italy #251` |
 
 - PureVPN
 
@@ -108,9 +106,9 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | One of the [PureVPN regions](Purevpn-Servers) | VPN server region |
-    | `COUNTRY` | | One of the [PureVPN countries](Purevpn-Servers) | VPN server country |
-    | `CITY` | | One of the [PureVPN cities](Purevpn-Servers) | VPN server city |
+    | `REGION` | | Comma separated list of [PureVPN regions](Purevpn-Servers) | VPN server region |
+    | `COUNTRY` | | Comma separated list of [PureVPN countries](Purevpn-Servers) | VPN server country |
+    | `CITY` | | Comma separated list of [PureVPN cities](Purevpn-Servers) | VPN server city |
 
 - Privado
 
@@ -118,7 +116,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `SERVER_HOSTNAME` | | [One of the Privado hostname](internal/constants/privado.go#L26), i.e. `ams-001.vpn.privado.io` | VPN server hostname |
+    | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Privado-servers) | VPN server hostname |
 
 ## DNS over TLS
 
