@@ -42,7 +42,7 @@
     | `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
     | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad |
 
-    💡 [Mullvad IPv6 Wiki page](https://github.com/qdm12/gluetun/wiki/Mullvad-IPv6)
+    💡 [Mullvad IPv6 Wiki page](Mullvad)
 
     For **port forwarding**, obtain a port from [here](https://mullvad.net/en/account/#/ports) and add it to `FIREWALL_VPN_INPUT_PORTS`
 
@@ -63,7 +63,7 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your **service** username, found at the bottom of the [manual setup page](https://account.surfshark.com/setup/manual) |
     | 🏁 `OPENVPN_PASSWORD` | | | Your **service** password |
-    | `REGION` | | One of the [Surfshark regions](https://github.com/qdm12/gluetun/wiki/Surfshark-Servers) | VPN server region |
+    | `REGION` | | One of the [Surfshark regions](Surfshark-Servers) | VPN server region |
 
 - Cyberghost
 

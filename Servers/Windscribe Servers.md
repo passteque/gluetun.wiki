@@ -1,4 +1,4 @@
-The list of servers for PureVPN is shown below:
+The list of servers for Windscribe is shown below:
 
 | Region | City | Hostname |
 | --- | --- | --- |
