@@ -19,6 +19,7 @@
   - [Cyberghost Servers](Cyberghost-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
+  - [Windscribe Servers](Windscribe-Servers)
   - [Updating Servers](Updating-Servers)
 - Contributing
   - [Developement](Developement)
