@@ -91,7 +91,7 @@
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
     | `REGION` | | One of the [VyprVPN regions](https://www.vyprvpn.com/server-locations) | VPN server region |
 
-    For **port forwarding**, add a port you want to be accessible to `FIREWALL_VPN_INPUT_PORTS`
+    💡 [VPN port forwarding](Port-forwarding#VyprVPN)
 
 - NordVPN
 

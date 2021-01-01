@@ -12,6 +12,12 @@ You will keep the same forwarded port for 60 days as long as you bind mount the 
 
 You can also use the [HTTP control server](HTTP-Control-server#OpenVPN) to get the port forwarded.
 
+## VyprVPN
+
+VyprVPN forwards all ports to your machine when you connect to them.
+
+Therefore, you only need to allow these ports through the firewall by setting the ports you need in `FIREWALL_VPN_INPUT_PORTS`. For example `FIREWALL_VPN_INPUT_PORTS=8000,9000`.
+
 ## Other VPN providers
 
 Some of the VPN providers also support VPN server side port forwarding such as Mullvad and VyprVPN, but the port setup is usually done through their UI or all ports are forwarded.
