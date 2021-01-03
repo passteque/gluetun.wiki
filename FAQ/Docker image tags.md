@@ -9,7 +9,7 @@ If it happens to be **broken**, this page is for you.
 
 | Image | Github release | CPU architectures |
 | --- | --- | --- |
-| `qmcgaw/gluetun:v3.10.1` | [v3.10.1](https://github.com/qdm12/gluetun/releases/tag/v3.10.1) | 386, amd64, armv6, armv7, arm64 |
+| `qmcgaw/gluetun:v3.10.2` | [v3.10.2](https://github.com/qdm12/gluetun/releases/tag/v3.10.2) | 386, amd64, armv6, armv7, arm64 |
 | `qmcgaw/private-internet-access:v3.9.0` | [v3.9.0](https://github.com/qdm12/gluetun/releases/tag/v3.9.0) | 386, amd64, armv6, armv7, arm64 |
 | `qmcgaw/private-internet-access:v3.8.1` | [v3.8.1](https://github.com/qdm12/gluetun/releases/tag/v3.8.1) | 386, amd64, armv6, armv7, arm64 |
 | `qmcgaw/private-internet-access:v3.7.0` | [v3.7.0](https://github.com/qdm12/gluetun/releases/tag/v3.7.0) | 386, amd64, armv6, armv7, arm64 |
