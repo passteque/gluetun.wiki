@@ -22,5 +22,6 @@
   - [Windscribe Servers](Windscribe-Servers)
   - [Updating Servers](Updating-Servers)
 - Contributing
+  - [Contribute](Contribute)
   - [Developement](Developement)
 - [More information](More-information)
