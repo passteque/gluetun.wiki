@@ -2,15 +2,13 @@ The list of servers for NordVPN is shown below:
 
 | Region | Server number |
 | --- | --- |
-| Albania | 18 |
-| Albania | 19 |
-| Albania | 20 |
-| Albania | 21 |
 | Albania | 22 |
 | Albania | 23 |
 | Albania | 24 |
 | Albania | 25 |
 | Argentina | 29 |
+| Argentina | 30 |
+| Argentina | 31 |
 | Argentina | 32 |
 | Argentina | 33 |
 | Argentina | 34 |
@@ -25,8 +23,11 @@ The list of servers for NordVPN is shown below:
 | Argentina | 43 |
 | Argentina | 44 |
 | Argentina | 45 |
+| Argentina | 46 |
 | Argentina | 47 |
 | Argentina | 48 |
+| Argentina | 49 |
+| Australia | 119 |
 | Australia | 491 |
 | Australia | 517 |
 | Australia | 518 |
@@ -35,7 +36,6 @@ The list of servers for NordVPN is shown below:
 | Australia | 521 |
 | Australia | 522 |
 | Australia | 523 |
-| Australia | 524 |
 | Australia | 525 |
 | Australia | 526 |
 | Australia | 527 |
@@ -50,7 +50,6 @@ The list of servers for NordVPN is shown below:
 | Australia | 536 |
 | Australia | 537 |
 | Australia | 538 |
-| Australia | 539 |
 | Australia | 540 |
 | Australia | 541 |
 | Australia | 542 |
@@ -94,6 +93,7 @@ The list of servers for NordVPN is shown below:
 | Australia | 580 |
 | Australia | 581 |
 | Australia | 582 |
+| Australia | 583 |
 | Australia | 584 |
 | Australia | 585 |
 | Australia | 586 |
@@ -106,6 +106,8 @@ The list of servers for NordVPN is shown below:
 | Australia | 594 |
 | Australia | 595 |
 | Australia | 596 |
+| Australia | 597 |
+| Australia | 598 |
 | Australia | 599 |
 | Australia | 600 |
 | Australia | 601 |
@@ -130,6 +132,7 @@ The list of servers for NordVPN is shown below:
 | Australia | 620 |
 | Australia | 621 |
 | Australia | 622 |
+| Australia | 623 |
 | Australia | 624 |
 | Australia | 625 |
 | Australia | 626 |
@@ -217,20 +220,10 @@ The list of servers for NordVPN is shown below:
 | Australia | 708 |
 | Australia | 709 |
 | Australia | 710 |
-| Austria | 80 |
-| Austria | 86 |
-| Austria | 87 |
-| Austria | 88 |
-| Austria | 89 |
-| Austria | 90 |
-| Austria | 91 |
-| Austria | 92 |
-| Austria | 93 |
-| Austria | 95 |
-| Austria | 96 |
-| Austria | 97 |
-| Austria | 98 |
-| Austria | 99 |
+| Australia | 711 |
+| Australia | 712 |
+| Australia | 714 |
+| Australia | 716 |
 | Austria | 100 |
 | Austria | 101 |
 | Austria | 102 |
@@ -247,6 +240,23 @@ The list of servers for NordVPN is shown below:
 | Austria | 113 |
 | Austria | 114 |
 | Austria | 115 |
+| Austria | 116 |
+| Austria | 117 |
+| Austria | 118 |
+| Austria | 80 |
+| Austria | 86 |
+| Austria | 88 |
+| Austria | 89 |
+| Austria | 90 |
+| Austria | 91 |
+| Austria | 92 |
+| Austria | 93 |
+| Austria | 94 |
+| Austria | 95 |
+| Austria | 96 |
+| Austria | 97 |
+| Austria | 98 |
+| Austria | 99 |
 | Belgium | 148 |
 | Belgium | 149 |
 | Belgium | 150 |
@@ -259,9 +269,11 @@ The list of servers for NordVPN is shown below:
 | Belgium | 157 |
 | Belgium | 158 |
 | Belgium | 159 |
+| Belgium | 160 |
 | Belgium | 161 |
 | Belgium | 162 |
 | Belgium | 163 |
+| Belgium | 164 |
 | Belgium | 165 |
 | Belgium | 166 |
 | Belgium | 167 |
@@ -301,9 +313,9 @@ The list of servers for NordVPN is shown below:
 | Belgium | 201 |
 | Belgium | 202 |
 | Belgium | 203 |
-| Bosnia and Herzegovina | 9 |
-| Bosnia and Herzegovina | 10 |
 | Bosnia and Herzegovina | 11 |
+| Bosnia and Herzegovina | 10 |
+| Bosnia and Herzegovina | 9 |
 | Brazil | 45 |
 | Brazil | 46 |
 | Brazil | 47 |
@@ -313,19 +325,20 @@ The list of servers for NordVPN is shown below:
 | Brazil | 51 |
 | Brazil | 52 |
 | Brazil | 53 |
-| Brazil | 54 |
 | Brazil | 55 |
 | Brazil | 56 |
 | Brazil | 57 |
 | Brazil | 58 |
-| Brazil | 59 |
-| Brazil | 63 |
+| Brazil | 60 |
+| Brazil | 61 |
 | Brazil | 64 |
 | Brazil | 65 |
 | Brazil | 66 |
 | Brazil | 67 |
 | Brazil | 68 |
 | Brazil | 69 |
+| Brazil | 70 |
+| Brazil | 71 |
 | Bulgaria | 38 |
 | Bulgaria | 39 |
 | Bulgaria | 40 |
@@ -343,83 +356,6 @@ The list of servers for NordVPN is shown below:
 | Bulgaria | 52 |
 | Bulgaria | 53 |
 | Bulgaria | 54 |
-| Canada | 13 |
-| Canada | 14 |
-| Canada | 15 |
-| Canada | 16 |
-| Canada | 17 |
-| Canada | 18 |
-| Canada | 19 |
-| Canada | 20 |
-| Canada | 21 |
-| Canada | 22 |
-| Canada | 23 |
-| Canada | 24 |
-| Canada | 25 |
-| Canada | 26 |
-| Canada | 27 |
-| Canada | 28 |
-| Canada | 29 |
-| Canada | 30 |
-| Canada | 31 |
-| Canada | 32 |
-| Canada | 33 |
-| Canada | 34 |
-| Canada | 35 |
-| Canada | 36 |
-| Canada | 852 |
-| Canada | 897 |
-| Canada | 898 |
-| Canada | 899 |
-| Canada | 900 |
-| Canada | 901 |
-| Canada | 902 |
-| Canada | 903 |
-| Canada | 904 |
-| Canada | 905 |
-| Canada | 906 |
-| Canada | 907 |
-| Canada | 908 |
-| Canada | 944 |
-| Canada | 950 |
-| Canada | 951 |
-| Canada | 952 |
-| Canada | 953 |
-| Canada | 955 |
-| Canada | 956 |
-| Canada | 957 |
-| Canada | 958 |
-| Canada | 959 |
-| Canada | 960 |
-| Canada | 961 |
-| Canada | 962 |
-| Canada | 973 |
-| Canada | 974 |
-| Canada | 975 |
-| Canada | 976 |
-| Canada | 977 |
-| Canada | 978 |
-| Canada | 979 |
-| Canada | 980 |
-| Canada | 981 |
-| Canada | 982 |
-| Canada | 983 |
-| Canada | 984 |
-| Canada | 985 |
-| Canada | 986 |
-| Canada | 987 |
-| Canada | 988 |
-| Canada | 989 |
-| Canada | 990 |
-| Canada | 991 |
-| Canada | 992 |
-| Canada | 993 |
-| Canada | 994 |
-| Canada | 995 |
-| Canada | 996 |
-| Canada | 997 |
-| Canada | 998 |
-| Canada | 999 |
 | Canada | 1000 |
 | Canada | 1001 |
 | Canada | 1002 |
@@ -458,7 +394,6 @@ The list of servers for NordVPN is shown below:
 | Canada | 1035 |
 | Canada | 1036 |
 | Canada | 1037 |
-| Canada | 1038 |
 | Canada | 1039 |
 | Canada | 1040 |
 | Canada | 1041 |
@@ -543,6 +478,7 @@ The list of servers for NordVPN is shown below:
 | Canada | 1122 |
 | Canada | 1123 |
 | Canada | 1124 |
+| Canada | 1127 |
 | Canada | 1128 |
 | Canada | 1129 |
 | Canada | 1130 |
@@ -552,6 +488,7 @@ The list of servers for NordVPN is shown below:
 | Canada | 1134 |
 | Canada | 1135 |
 | Canada | 1136 |
+| Canada | 1137 |
 | Canada | 1138 |
 | Canada | 1139 |
 | Canada | 1140 |
@@ -661,6 +598,7 @@ The list of servers for NordVPN is shown below:
 | Canada | 1244 |
 | Canada | 1245 |
 | Canada | 1246 |
+| Canada | 1252 |
 | Canada | 1253 |
 | Canada | 1254 |
 | Canada | 1255 |
@@ -814,17 +752,106 @@ The list of servers for NordVPN is shown below:
 | Canada | 1412 |
 | Canada | 1413 |
 | Canada | 1414 |
-| Canada | 1415 |
-| Chile | 11 |
-| Chile | 12 |
-| Chile | 13 |
-| Chile | 15 |
-| Chile | 16 |
+| Canada | 1421 |
+| Canada | 1422 |
+| Canada | 1423 |
+| Canada | 1424 |
+| Canada | 1425 |
+| Canada | 1426 |
+| Canada | 1427 |
+| Canada | 1428 |
+| Canada | 1429 |
+| Canada | 1430 |
+| Canada | 1431 |
+| Canada | 1432 |
+| Canada | 1433 |
+| Canada | 1434 |
+| Canada | 1435 |
+| Canada | 1436 |
+| Canada | 852 |
+| Canada | 944 |
+| Canada | 950 |
+| Canada | 951 |
+| Canada | 952 |
+| Canada | 953 |
+| Canada | 955 |
+| Canada | 956 |
+| Canada | 957 |
+| Canada | 958 |
+| Canada | 959 |
+| Canada | 960 |
+| Canada | 961 |
+| Canada | 962 |
+| Canada | 973 |
+| Canada | 974 |
+| Canada | 975 |
+| Canada | 976 |
+| Canada | 977 |
+| Canada | 978 |
+| Canada | 979 |
+| Canada | 980 |
+| Canada | 981 |
+| Canada | 982 |
+| Canada | 983 |
+| Canada | 984 |
+| Canada | 985 |
+| Canada | 986 |
+| Canada | 987 |
+| Canada | 988 |
+| Canada | 989 |
+| Canada | 990 |
+| Canada | 991 |
+| Canada | 992 |
+| Canada | 993 |
+| Canada | 994 |
+| Canada | 995 |
+| Canada | 996 |
+| Canada | 997 |
+| Canada | 998 |
+| Canada | 999 |
+| Canada | 13 |
+| Canada | 14 |
+| Canada | 15 |
+| Canada | 16 |
+| Canada | 17 |
+| Canada | 18 |
+| Canada | 19 |
+| Canada | 20 |
+| Canada | 21 |
+| Canada | 22 |
+| Canada | 23 |
+| Canada | 24 |
+| Canada | 25 |
+| Canada | 26 |
+| Canada | 27 |
+| Canada | 28 |
+| Canada | 29 |
+| Canada | 30 |
+| Canada | 31 |
+| Canada | 32 |
+| Canada | 33 |
+| Canada | 34 |
+| Canada | 35 |
+| Canada | 36 |
+| Chile | 19 |
 | Chile | 20 |
-| Costa Rica | 12 |
-| Costa Rica | 13 |
+| Chile | 23 |
+| Chile | 24 |
+| Chile | 25 |
+| Chile | 26 |
+| Chile | 27 |
 | Costa Rica | 20 |
+| Costa Rica | 21 |
 | Costa Rica | 22 |
+| Costa Rica | 24 |
+| Costa Rica | 25 |
+| Costa Rica | 28 |
+| Costa Rica | 29 |
+| Costa Rica | 31 |
+| Costa Rica | 32 |
+| Costa Rica | 33 |
+| Costa Rica | 34 |
+| Costa Rica | 35 |
 | Croatia | 25 |
 | Croatia | 26 |
 | Croatia | 27 |
@@ -840,22 +867,19 @@ The list of servers for NordVPN is shown below:
 | Cyprus | 16 |
 | Cyprus | 17 |
 | Cyprus | 18 |
-| Czech Republic | 93 |
-| Czech Republic | 94 |
-| Czech Republic | 95 |
-| Czech Republic | 96 |
-| Czech Republic | 97 |
-| Czech Republic | 98 |
-| Czech Republic | 99 |
+| Cyprus | 19 |
 | Czech Republic | 100 |
 | Czech Republic | 101 |
 | Czech Republic | 102 |
 | Czech Republic | 103 |
+| Czech Republic | 104 |
 | Czech Republic | 105 |
 | Czech Republic | 106 |
 | Czech Republic | 107 |
 | Czech Republic | 108 |
 | Czech Republic | 109 |
+| Czech Republic | 110 |
+| Czech Republic | 111 |
 | Czech Republic | 112 |
 | Czech Republic | 113 |
 | Czech Republic | 114 |
@@ -870,6 +894,13 @@ The list of servers for NordVPN is shown below:
 | Czech Republic | 123 |
 | Czech Republic | 124 |
 | Czech Republic | 125 |
+| Czech Republic | 93 |
+| Czech Republic | 94 |
+| Czech Republic | 95 |
+| Czech Republic | 96 |
+| Czech Republic | 97 |
+| Czech Republic | 98 |
+| Czech Republic | 99 |
 | Denmark | 150 |
 | Denmark | 151 |
 | Denmark | 152 |
@@ -902,6 +933,7 @@ The list of servers for NordVPN is shown below:
 | Denmark | 190 |
 | Denmark | 191 |
 | Denmark | 192 |
+| Denmark | 193 |
 | Denmark | 194 |
 | Denmark | 195 |
 | Denmark | 196 |
@@ -947,6 +979,7 @@ The list of servers for NordVPN is shown below:
 | Estonia | 39 |
 | Estonia | 40 |
 | Estonia | 41 |
+| Estonia | 42 |
 | Estonia | 43 |
 | Estonia | 44 |
 | Estonia | 45 |
@@ -954,83 +987,50 @@ The list of servers for NordVPN is shown below:
 | Estonia | 47 |
 | Estonia | 48 |
 | Estonia | 49 |
-| Finland | 114 |
-| Finland | 115 |
-| Finland | 116 |
-| Finland | 117 |
-| Finland | 118 |
-| Finland | 119 |
-| Finland | 120 |
-| Finland | 121 |
-| Finland | 122 |
-| Finland | 123 |
-| Finland | 124 |
-| Finland | 125 |
-| Finland | 126 |
-| Finland | 127 |
-| Finland | 128 |
-| Finland | 129 |
-| Finland | 130 |
-| Finland | 131 |
-| Finland | 132 |
-| Finland | 133 |
-| Finland | 134 |
-| Finland | 135 |
-| Finland | 136 |
-| Finland | 137 |
-| Finland | 138 |
-| France | 4 |
-| France | 5 |
-| France | 6 |
-| France | 7 |
-| France | 8 |
-| France | 9 |
+| Finland | 139 |
+| Finland | 140 |
+| Finland | 141 |
+| Finland | 142 |
+| Finland | 143 |
+| Finland | 144 |
+| Finland | 145 |
+| Finland | 146 |
+| Finland | 147 |
+| Finland | 148 |
+| Finland | 149 |
+| Finland | 150 |
+| Finland | 151 |
+| Finland | 152 |
+| Finland | 153 |
+| Finland | 154 |
+| Finland | 155 |
+| Finland | 156 |
+| Finland | 157 |
+| Finland | 158 |
+| Finland | 159 |
+| Finland | 160 |
+| Finland | 161 |
+| Finland | 162 |
+| Finland | 163 |
+| Finland | 164 |
+| Finland | 165 |
+| Finland | 166 |
+| Finland | 167 |
+| Finland | 168 |
+| Finland | 169 |
+| Finland | 170 |
+| Finland | 171 |
+| Finland | 172 |
+| Finland | 173 |
+| Finland | 174 |
+| Finland | 175 |
+| Finland | 176 |
+| Finland | 177 |
+| Finland | 178 |
 | France | 399 |
 | France | 439 |
 | France | 440 |
 | France | 452 |
-| France | 457 |
-| France | 458 |
-| France | 459 |
-| France | 460 |
-| France | 461 |
-| France | 462 |
-| France | 463 |
-| France | 464 |
-| France | 465 |
-| France | 466 |
-| France | 467 |
-| France | 468 |
-| France | 469 |
-| France | 470 |
-| France | 471 |
-| France | 472 |
-| France | 473 |
-| France | 474 |
-| France | 475 |
-| France | 476 |
-| France | 477 |
-| France | 478 |
-| France | 479 |
-| France | 480 |
-| France | 481 |
-| France | 483 |
-| France | 484 |
-| France | 485 |
-| France | 486 |
-| France | 487 |
-| France | 488 |
-| France | 489 |
-| France | 490 |
-| France | 492 |
-| France | 493 |
-| France | 494 |
-| France | 495 |
-| France | 496 |
-| France | 497 |
-| France | 498 |
-| France | 499 |
-| France | 500 |
 | France | 517 |
 | France | 520 |
 | France | 521 |
@@ -1081,7 +1081,7 @@ The list of servers for NordVPN is shown below:
 | France | 571 |
 | France | 572 |
 | France | 573 |
-| France | 574 |
+| France | 575 |
 | France | 576 |
 | France | 577 |
 | France | 578 |
@@ -1092,7 +1092,9 @@ The list of servers for NordVPN is shown below:
 | France | 583 |
 | France | 584 |
 | France | 585 |
+| France | 586 |
 | France | 587 |
+| France | 588 |
 | France | 589 |
 | France | 590 |
 | France | 591 |
@@ -1102,6 +1104,20 @@ The list of servers for NordVPN is shown below:
 | France | 595 |
 | France | 596 |
 | France | 597 |
+| France | 598 |
+| France | 599 |
+| France | 600 |
+| France | 601 |
+| France | 602 |
+| France | 603 |
+| France | 604 |
+| France | 605 |
+| France | 606 |
+| France | 607 |
+| France | 608 |
+| France | 609 |
+| France | 610 |
+| France | 611 |
 | France | 612 |
 | France | 613 |
 | France | 614 |
@@ -1112,9 +1128,11 @@ The list of servers for NordVPN is shown below:
 | France | 619 |
 | France | 620 |
 | France | 621 |
+| France | 622 |
 | France | 623 |
 | France | 624 |
 | France | 625 |
+| France | 626 |
 | France | 627 |
 | France | 628 |
 | France | 629 |
@@ -1179,7 +1197,6 @@ The list of servers for NordVPN is shown below:
 | France | 688 |
 | France | 689 |
 | France | 690 |
-| France | 691 |
 | France | 692 |
 | France | 693 |
 | France | 694 |
@@ -1212,12 +1229,41 @@ The list of servers for NordVPN is shown below:
 | France | 721 |
 | France | 722 |
 | France | 723 |
-| France | 724 |
-| France | 725 |
-| France | 726 |
-| Georgia | 9 |
+| France | 738 |
+| France | 739 |
+| France | 740 |
+| France | 741 |
+| France | 742 |
+| France | 743 |
+| France | 744 |
+| France | 745 |
+| France | 746 |
+| France | 747 |
+| France | 748 |
+| France | 749 |
+| France | 750 |
+| France | 751 |
+| France | 752 |
+| France | 4 |
+| France | 5 |
+| France | 6 |
+| France | 7 |
+| France | 8 |
+| France | 9 |
 | Georgia | 10 |
 | Georgia | 12 |
+| Georgia | 9 |
+| Germany | 1000 |
+| Germany | 1001 |
+| Germany | 1002 |
+| Germany | 1003 |
+| Germany | 1004 |
+| Germany | 1005 |
+| Germany | 1006 |
+| Germany | 1007 |
+| Germany | 1008 |
+| Germany | 1009 |
+| Germany | 1011 |
 | Germany | 502 |
 | Germany | 507 |
 | Germany | 508 |
@@ -1227,21 +1273,9 @@ The list of servers for NordVPN is shown below:
 | Germany | 654 |
 | Germany | 655 |
 | Germany | 656 |
-| Germany | 670 |
-| Germany | 671 |
-| Germany | 672 |
-| Germany | 673 |
 | Germany | 675 |
 | Germany | 676 |
 | Germany | 695 |
-| Germany | 726 |
-| Germany | 727 |
-| Germany | 728 |
-| Germany | 729 |
-| Germany | 730 |
-| Germany | 731 |
-| Germany | 732 |
-| Germany | 733 |
 | Germany | 750 |
 | Germany | 759 |
 | Germany | 760 |
@@ -1256,8 +1290,6 @@ The list of servers for NordVPN is shown below:
 | Germany | 779 |
 | Germany | 780 |
 | Germany | 781 |
-| Germany | 782 |
-| Germany | 783 |
 | Germany | 784 |
 | Germany | 785 |
 | Germany | 786 |
@@ -1274,6 +1306,7 @@ The list of servers for NordVPN is shown below:
 | Germany | 797 |
 | Germany | 798 |
 | Germany | 799 |
+| Germany | 800 |
 | Germany | 801 |
 | Germany | 802 |
 | Germany | 803 |
@@ -1302,14 +1335,6 @@ The list of servers for NordVPN is shown below:
 | Germany | 826 |
 | Germany | 827 |
 | Germany | 828 |
-| Germany | 829 |
-| Germany | 830 |
-| Germany | 831 |
-| Germany | 832 |
-| Germany | 833 |
-| Germany | 834 |
-| Germany | 835 |
-| Germany | 836 |
 | Germany | 841 |
 | Germany | 842 |
 | Germany | 843 |
@@ -1328,12 +1353,17 @@ The list of servers for NordVPN is shown below:
 | Germany | 856 |
 | Germany | 857 |
 | Germany | 858 |
+| Germany | 859 |
 | Germany | 860 |
 | Germany | 861 |
 | Germany | 862 |
 | Germany | 863 |
+| Germany | 864 |
 | Germany | 865 |
 | Germany | 866 |
+| Germany | 867 |
+| Germany | 868 |
+| Germany | 869 |
 | Germany | 870 |
 | Germany | 871 |
 | Germany | 872 |
@@ -1350,12 +1380,12 @@ The list of servers for NordVPN is shown below:
 | Germany | 883 |
 | Germany | 884 |
 | Germany | 885 |
-| Germany | 891 |
 | Germany | 892 |
 | Germany | 893 |
 | Germany | 894 |
 | Germany | 895 |
 | Germany | 896 |
+| Germany | 897 |
 | Germany | 898 |
 | Germany | 899 |
 | Germany | 900 |
@@ -1458,18 +1488,7 @@ The list of servers for NordVPN is shown below:
 | Germany | 997 |
 | Germany | 998 |
 | Germany | 999 |
-| Germany | 1000 |
-| Germany | 1001 |
-| Germany | 1002 |
-| Germany | 1003 |
-| Germany | 1004 |
-| Germany | 1005 |
-| Germany | 1006 |
-| Germany | 1007 |
-| Germany | 1009 |
-| Germany | 1010 |
 | Greece | 23 |
-| Greece | 25 |
 | Greece | 26 |
 | Greece | 27 |
 | Greece | 28 |
@@ -1478,44 +1497,23 @@ The list of servers for NordVPN is shown below:
 | Greece | 31 |
 | Greece | 32 |
 | Greece | 33 |
-| Greece | 34 |
-| Greece | 35 |
 | Greece | 36 |
 | Greece | 37 |
 | Greece | 38 |
-| Greece | 39 |
 | Greece | 40 |
 | Greece | 41 |
-| Hong Kong | 1 |
-| Hong Kong | 168 |
-| Hong Kong | 169 |
-| Hong Kong | 170 |
-| Hong Kong | 171 |
-| Hong Kong | 172 |
-| Hong Kong | 173 |
-| Hong Kong | 174 |
-| Hong Kong | 175 |
-| Hong Kong | 176 |
-| Hong Kong | 177 |
-| Hong Kong | 178 |
-| Hong Kong | 179 |
-| Hong Kong | 180 |
-| Hong Kong | 181 |
-| Hong Kong | 182 |
-| Hong Kong | 183 |
-| Hong Kong | 184 |
-| Hong Kong | 185 |
-| Hong Kong | 186 |
-| Hong Kong | 187 |
 | Hong Kong | 192 |
 | Hong Kong | 193 |
 | Hong Kong | 194 |
+| Hong Kong | 196 |
+| Hong Kong | 197 |
 | Hong Kong | 198 |
 | Hong Kong | 199 |
 | Hong Kong | 200 |
 | Hong Kong | 201 |
 | Hong Kong | 202 |
 | Hong Kong | 203 |
+| Hong Kong | 204 |
 | Hong Kong | 205 |
 | Hong Kong | 206 |
 | Hong Kong | 207 |
@@ -1556,7 +1554,6 @@ The list of servers for NordVPN is shown below:
 | Hong Kong | 242 |
 | Hong Kong | 243 |
 | Hong Kong | 244 |
-| Hong Kong | 245 |
 | Hong Kong | 246 |
 | Hong Kong | 247 |
 | Hong Kong | 248 |
@@ -1569,9 +1566,9 @@ The list of servers for NordVPN is shown below:
 | Hong Kong | 255 |
 | Hong Kong | 256 |
 | Hong Kong | 257 |
-| Hong Kong | 258 |
-| Hong Kong | 259 |
+| Hong Kong | 1 |
 | Hungary | 47 |
+| Hungary | 48 |
 | Hungary | 49 |
 | Hungary | 50 |
 | Hungary | 51 |
@@ -1599,9 +1596,18 @@ The list of servers for NordVPN is shown below:
 | Iceland | 55 |
 | Iceland | 56 |
 | Iceland | 57 |
+| Iceland | 58 |
+| Iceland | 59 |
+| Iceland | 60 |
+| Iceland | 61 |
+| Iceland | 62 |
+| India | 100 |
+| India | 101 |
+| India | 102 |
+| India | 103 |
+| India | 61 |
 | India | 62 |
 | India | 63 |
-| India | 64 |
 | India | 65 |
 | India | 66 |
 | India | 67 |
@@ -1609,11 +1615,7 @@ The list of servers for NordVPN is shown below:
 | India | 69 |
 | India | 70 |
 | India | 71 |
-| India | 72 |
-| India | 73 |
 | India | 74 |
-| India | 75 |
-| India | 76 |
 | India | 77 |
 | India | 78 |
 | India | 79 |
@@ -1631,8 +1633,12 @@ The list of servers for NordVPN is shown below:
 | India | 91 |
 | India | 92 |
 | India | 93 |
-| Indonesia | 13 |
-| Indonesia | 14 |
+| India | 94 |
+| India | 95 |
+| India | 96 |
+| India | 97 |
+| India | 98 |
+| India | 99 |
 | Indonesia | 16 |
 | Indonesia | 17 |
 | Indonesia | 18 |
@@ -1640,37 +1646,16 @@ The list of servers for NordVPN is shown below:
 | Indonesia | 20 |
 | Indonesia | 21 |
 | Indonesia | 22 |
-| Indonesia | 24 |
 | Indonesia | 26 |
 | Indonesia | 27 |
 | Indonesia | 28 |
 | Indonesia | 29 |
-| Ireland | 62 |
-| Ireland | 63 |
-| Ireland | 79 |
-| Ireland | 80 |
-| Ireland | 81 |
-| Ireland | 82 |
-| Ireland | 83 |
-| Ireland | 84 |
-| Ireland | 85 |
-| Ireland | 86 |
-| Ireland | 87 |
-| Ireland | 88 |
-| Ireland | 89 |
-| Ireland | 90 |
-| Ireland | 91 |
-| Ireland | 92 |
-| Ireland | 93 |
-| Ireland | 94 |
-| Ireland | 95 |
-| Ireland | 96 |
-| Ireland | 97 |
-| Ireland | 98 |
-| Ireland | 99 |
-| Ireland | 100 |
-| Ireland | 101 |
-| Ireland | 102 |
+| Indonesia | 30 |
+| Indonesia | 31 |
+| Indonesia | 32 |
+| Indonesia | 33 |
+| Indonesia | 34 |
+| Indonesia | 35 |
 | Ireland | 103 |
 | Ireland | 104 |
 | Ireland | 105 |
@@ -1715,10 +1700,13 @@ The list of servers for NordVPN is shown below:
 | Ireland | 144 |
 | Ireland | 145 |
 | Ireland | 146 |
+| Ireland | 80 |
+| Ireland | 81 |
+| Ireland | 82 |
+| Ireland | 83 |
+| Israel | 19 |
 | Israel | 26 |
 | Israel | 33 |
-| Israel | 34 |
-| Israel | 37 |
 | Israel | 38 |
 | Israel | 39 |
 | Israel | 40 |
@@ -1726,15 +1714,16 @@ The list of servers for NordVPN is shown below:
 | Israel | 42 |
 | Israel | 43 |
 | Israel | 44 |
+| Israel | 45 |
 | Israel | 46 |
 | Israel | 47 |
 | Israel | 49 |
 | Israel | 50 |
 | Israel | 51 |
+| Israel | 52 |
+| Israel | 53 |
+| Israel | 54 |
 | Italy | 132 |
-| Italy | 137 |
-| Italy | 138 |
-| Italy | 140 |
 | Italy | 146 |
 | Italy | 147 |
 | Italy | 148 |
@@ -1753,6 +1742,7 @@ The list of servers for NordVPN is shown below:
 | Italy | 161 |
 | Italy | 162 |
 | Italy | 163 |
+| Italy | 164 |
 | Italy | 165 |
 | Italy | 166 |
 | Italy | 167 |
@@ -1796,21 +1786,8 @@ The list of servers for NordVPN is shown below:
 | Italy | 205 |
 | Italy | 206 |
 | Italy | 207 |
-| Italy | 208 |
 | Japan | 429 |
 | Japan | 454 |
-| Japan | 496 |
-| Japan | 497 |
-| Japan | 498 |
-| Japan | 499 |
-| Japan | 500 |
-| Japan | 501 |
-| Japan | 502 |
-| Japan | 503 |
-| Japan | 504 |
-| Japan | 505 |
-| Japan | 506 |
-| Japan | 507 |
 | Japan | 514 |
 | Japan | 515 |
 | Japan | 516 |
@@ -1889,11 +1866,13 @@ The list of servers for NordVPN is shown below:
 | Japan | 593 |
 | Japan | 594 |
 | Japan | 595 |
-| Japan | 596 |
 | Latvia | 41 |
+| Latvia | 42 |
+| Latvia | 43 |
 | Latvia | 44 |
 | Latvia | 45 |
 | Latvia | 46 |
+| Latvia | 47 |
 | Latvia | 48 |
 | Latvia | 49 |
 | Latvia | 50 |
@@ -1904,6 +1883,10 @@ The list of servers for NordVPN is shown below:
 | Latvia | 55 |
 | Latvia | 56 |
 | Latvia | 57 |
+| Luxembourg | 100 |
+| Luxembourg | 101 |
+| Luxembourg | 102 |
+| Luxembourg | 103 |
 | Luxembourg | 85 |
 | Luxembourg | 86 |
 | Luxembourg | 87 |
@@ -1919,10 +1902,6 @@ The list of servers for NordVPN is shown below:
 | Luxembourg | 97 |
 | Luxembourg | 98 |
 | Luxembourg | 99 |
-| Luxembourg | 100 |
-| Luxembourg | 101 |
-| Luxembourg | 102 |
-| Luxembourg | 103 |
 | Malaysia | 20 |
 | Malaysia | 23 |
 | Malaysia | 24 |
@@ -1938,6 +1917,9 @@ The list of servers for NordVPN is shown below:
 | Malaysia | 34 |
 | Malaysia | 35 |
 | Malaysia | 36 |
+| Malaysia | 37 |
+| Malaysia | 38 |
+| Malaysia | 39 |
 | Mexico | 50 |
 | Mexico | 51 |
 | Mexico | 52 |
@@ -1952,23 +1934,6 @@ The list of servers for NordVPN is shown below:
 | Moldova | 14 |
 | Moldova | 15 |
 | Moldova | 16 |
-| Netherlands | 2 |
-| Netherlands | 2 |
-| Netherlands | 3 |
-| Netherlands | 3 |
-| Netherlands | 3 |
-| Netherlands | 3 |
-| Netherlands | 4 |
-| Netherlands | 4 |
-| Netherlands | 4 |
-| Netherlands | 4 |
-| Netherlands | 5 |
-| Netherlands | 5 |
-| Netherlands | 5 |
-| Netherlands | 6 |
-| Netherlands | 6 |
-| Netherlands | 7 |
-| Netherlands | 388 |
 | Netherlands | 400 |
 | Netherlands | 401 |
 | Netherlands | 402 |
@@ -1979,58 +1944,31 @@ The list of servers for NordVPN is shown below:
 | Netherlands | 407 |
 | Netherlands | 408 |
 | Netherlands | 409 |
-| Netherlands | 646 |
-| Netherlands | 647 |
-| Netherlands | 648 |
-| Netherlands | 649 |
-| Netherlands | 650 |
-| Netherlands | 651 |
-| Netherlands | 652 |
-| Netherlands | 653 |
-| Netherlands | 658 |
-| Netherlands | 659 |
-| Netherlands | 660 |
-| Netherlands | 661 |
-| Netherlands | 662 |
-| Netherlands | 663 |
-| Netherlands | 664 |
-| Netherlands | 665 |
-| Netherlands | 666 |
-| Netherlands | 667 |
-| Netherlands | 668 |
-| Netherlands | 669 |
-| Netherlands | 711 |
 | Netherlands | 713 |
 | Netherlands | 714 |
-| Netherlands | 735 |
-| Netherlands | 736 |
-| Netherlands | 737 |
-| Netherlands | 738 |
-| Netherlands | 739 |
-| Netherlands | 740 |
-| Netherlands | 741 |
-| Netherlands | 742 |
-| Netherlands | 743 |
-| Netherlands | 744 |
-| Netherlands | 745 |
-| Netherlands | 746 |
-| Netherlands | 747 |
-| Netherlands | 748 |
-| Netherlands | 749 |
-| Netherlands | 750 |
-| Netherlands | 751 |
+| Netherlands | 716 |
+| Netherlands | 717 |
+| Netherlands | 718 |
+| Netherlands | 719 |
+| Netherlands | 720 |
+| Netherlands | 721 |
+| Netherlands | 722 |
+| Netherlands | 723 |
+| Netherlands | 724 |
+| Netherlands | 725 |
+| Netherlands | 726 |
+| Netherlands | 727 |
+| Netherlands | 728 |
+| Netherlands | 729 |
+| Netherlands | 730 |
+| Netherlands | 731 |
+| Netherlands | 732 |
+| Netherlands | 733 |
+| Netherlands | 734 |
 | Netherlands | 754 |
 | Netherlands | 755 |
 | Netherlands | 756 |
-| Netherlands | 758 |
-| Netherlands | 759 |
-| Netherlands | 760 |
-| Netherlands | 761 |
-| Netherlands | 762 |
-| Netherlands | 763 |
-| Netherlands | 764 |
-| Netherlands | 765 |
-| Netherlands | 766 |
+| Netherlands | 757 |
 | Netherlands | 767 |
 | Netherlands | 768 |
 | Netherlands | 769 |
@@ -2045,10 +1983,6 @@ The list of servers for NordVPN is shown below:
 | Netherlands | 778 |
 | Netherlands | 779 |
 | Netherlands | 780 |
-| Netherlands | 781 |
-| Netherlands | 782 |
-| Netherlands | 783 |
-| Netherlands | 784 |
 | Netherlands | 785 |
 | Netherlands | 786 |
 | Netherlands | 787 |
@@ -2064,15 +1998,9 @@ The list of servers for NordVPN is shown below:
 | Netherlands | 797 |
 | Netherlands | 798 |
 | Netherlands | 799 |
-| Netherlands | 800 |
-| Netherlands | 801 |
-| Netherlands | 802 |
-| Netherlands | 803 |
-| Netherlands | 804 |
-| Netherlands | 805 |
-| Netherlands | 806 |
 | Netherlands | 807 |
 | Netherlands | 808 |
+| Netherlands | 809 |
 | Netherlands | 810 |
 | Netherlands | 811 |
 | Netherlands | 812 |
@@ -2096,7 +2024,6 @@ The list of servers for NordVPN is shown below:
 | Netherlands | 830 |
 | Netherlands | 831 |
 | Netherlands | 832 |
-| Netherlands | 833 |
 | Netherlands | 834 |
 | Netherlands | 835 |
 | Netherlands | 836 |
@@ -2166,8 +2093,19 @@ The list of servers for NordVPN is shown below:
 | Netherlands | 901 |
 | Netherlands | 902 |
 | Netherlands | 903 |
-| Netherlands | 904 |
-| Netherlands | 905 |
+| Netherlands | 3 |
+| Netherlands | 4 |
+| Netherlands | 5 |
+| Netherlands | 6 |
+| Netherlands | 3 |
+| Netherlands | 4 |
+| Netherlands | 5 |
+| Netherlands | 6 |
+| Netherlands | 4 |
+| Netherlands | 5 |
+| Netherlands | 6 |
+| Netherlands | 7 |
+| Netherlands | 4 |
 | New Zealand | 66 |
 | New Zealand | 67 |
 | New Zealand | 68 |
@@ -2194,8 +2132,8 @@ The list of servers for NordVPN is shown below:
 | New Zealand | 89 |
 | New Zealand | 90 |
 | New Zealand | 91 |
-| North Macedonia | 9 |
 | North Macedonia | 10 |
+| North Macedonia | 9 |
 | Norway | 140 |
 | Norway | 141 |
 | Norway | 142 |
@@ -2218,9 +2156,9 @@ The list of servers for NordVPN is shown below:
 | Norway | 159 |
 | Norway | 160 |
 | Norway | 161 |
+| Norway | 162 |
 | Norway | 163 |
 | Norway | 164 |
-| Norway | 165 |
 | Norway | 166 |
 | Norway | 167 |
 | Norway | 168 |
@@ -2232,6 +2170,7 @@ The list of servers for NordVPN is shown below:
 | Norway | 174 |
 | Norway | 175 |
 | Norway | 176 |
+| Norway | 177 |
 | Norway | 178 |
 | Norway | 179 |
 | Norway | 180 |
@@ -2262,6 +2201,7 @@ The list of servers for NordVPN is shown below:
 | Poland | 130 |
 | Poland | 131 |
 | Poland | 132 |
+| Poland | 133 |
 | Poland | 134 |
 | Poland | 135 |
 | Poland | 136 |
@@ -2277,6 +2217,7 @@ The list of servers for NordVPN is shown below:
 | Poland | 146 |
 | Poland | 147 |
 | Poland | 148 |
+| Poland | 149 |
 | Poland | 150 |
 | Poland | 151 |
 | Poland | 152 |
@@ -2337,6 +2278,7 @@ The list of servers for NordVPN is shown below:
 | Portugal | 50 |
 | Portugal | 51 |
 | Portugal | 52 |
+| Portugal | 53 |
 | Portugal | 54 |
 | Portugal | 55 |
 | Portugal | 56 |
@@ -2344,17 +2286,17 @@ The list of servers for NordVPN is shown below:
 | Portugal | 58 |
 | Portugal | 59 |
 | Portugal | 60 |
+| Portugal | 61 |
 | Portugal | 62 |
 | Portugal | 63 |
 | Portugal | 64 |
 | Portugal | 65 |
 | Romania | 59 |
-| Romania | 60 |
-| Romania | 61 |
 | Romania | 62 |
 | Romania | 63 |
 | Romania | 64 |
 | Romania | 65 |
+| Romania | 66 |
 | Romania | 67 |
 | Romania | 68 |
 | Romania | 69 |
@@ -2387,71 +2329,6 @@ The list of servers for NordVPN is shown below:
 | Serbia | 63 |
 | Serbia | 64 |
 | Serbia | 65 |
-| Singapore | 237 |
-| Singapore | 241 |
-| Singapore | 242 |
-| Singapore | 243 |
-| Singapore | 256 |
-| Singapore | 260 |
-| Singapore | 261 |
-| Singapore | 262 |
-| Singapore | 263 |
-| Singapore | 264 |
-| Singapore | 265 |
-| Singapore | 267 |
-| Singapore | 268 |
-| Singapore | 269 |
-| Singapore | 270 |
-| Singapore | 271 |
-| Singapore | 272 |
-| Singapore | 273 |
-| Singapore | 274 |
-| Singapore | 275 |
-| Singapore | 277 |
-| Singapore | 278 |
-| Singapore | 284 |
-| Singapore | 285 |
-| Singapore | 286 |
-| Singapore | 287 |
-| Singapore | 288 |
-| Singapore | 289 |
-| Singapore | 290 |
-| Singapore | 292 |
-| Singapore | 293 |
-| Singapore | 294 |
-| Singapore | 295 |
-| Singapore | 296 |
-| Singapore | 298 |
-| Singapore | 299 |
-| Singapore | 300 |
-| Singapore | 301 |
-| Singapore | 302 |
-| Singapore | 303 |
-| Singapore | 304 |
-| Singapore | 305 |
-| Singapore | 306 |
-| Singapore | 307 |
-| Singapore | 308 |
-| Singapore | 309 |
-| Singapore | 310 |
-| Singapore | 311 |
-| Singapore | 312 |
-| Singapore | 313 |
-| Singapore | 314 |
-| Singapore | 315 |
-| Singapore | 316 |
-| Singapore | 317 |
-| Singapore | 318 |
-| Singapore | 319 |
-| Singapore | 320 |
-| Singapore | 325 |
-| Singapore | 326 |
-| Singapore | 327 |
-| Singapore | 328 |
-| Singapore | 332 |
-| Singapore | 360 |
-| Singapore | 371 |
-| Singapore | 372 |
 | Singapore | 455 |
 | Singapore | 456 |
 | Singapore | 457 |
@@ -2470,6 +2347,7 @@ The list of servers for NordVPN is shown below:
 | Singapore | 470 |
 | Singapore | 471 |
 | Singapore | 472 |
+| Singapore | 473 |
 | Singapore | 474 |
 | Singapore | 475 |
 | Singapore | 476 |
@@ -2483,6 +2361,7 @@ The list of servers for NordVPN is shown below:
 | Singapore | 485 |
 | Singapore | 486 |
 | Singapore | 487 |
+| Singapore | 489 |
 | Singapore | 490 |
 | Singapore | 491 |
 | Singapore | 492 |
@@ -2495,18 +2374,19 @@ The list of servers for NordVPN is shown below:
 | Singapore | 499 |
 | Singapore | 500 |
 | Singapore | 501 |
+| Singapore | 502 |
 | Singapore | 503 |
 | Singapore | 504 |
 | Singapore | 505 |
-| Singapore | 506 |
 | Singapore | 507 |
 | Singapore | 508 |
-| Singapore | 509 |
 | Slovakia | 34 |
 | Slovakia | 36 |
 | Slovakia | 37 |
 | Slovakia | 38 |
+| Slovakia | 39 |
 | Slovakia | 40 |
+| Slovakia | 41 |
 | Slovakia | 42 |
 | Slovakia | 43 |
 | Slovakia | 44 |
@@ -2520,11 +2400,32 @@ The list of servers for NordVPN is shown below:
 | Slovakia | 52 |
 | Slovakia | 53 |
 | Slovakia | 54 |
-| Slovenia | 9 |
 | Slovenia | 10 |
 | Slovenia | 11 |
 | Slovenia | 12 |
 | Slovenia | 13 |
+| Slovenia | 9 |
+| South Africa | 100 |
+| South Africa | 101 |
+| South Africa | 102 |
+| South Africa | 103 |
+| South Africa | 104 |
+| South Africa | 105 |
+| South Africa | 106 |
+| South Africa | 107 |
+| South Africa | 108 |
+| South Africa | 109 |
+| South Africa | 110 |
+| South Africa | 111 |
+| South Africa | 112 |
+| South Africa | 113 |
+| South Africa | 114 |
+| South Africa | 115 |
+| South Africa | 116 |
+| South Africa | 117 |
+| South Africa | 118 |
+| South Africa | 119 |
+| South Africa | 120 |
 | South Africa | 61 |
 | South Africa | 66 |
 | South Africa | 67 |
@@ -2541,6 +2442,8 @@ The list of servers for NordVPN is shown below:
 | South Africa | 78 |
 | South Africa | 79 |
 | South Africa | 80 |
+| South Africa | 81 |
+| South Africa | 82 |
 | South Africa | 83 |
 | South Africa | 84 |
 | South Africa | 85 |
@@ -2558,34 +2461,11 @@ The list of servers for NordVPN is shown below:
 | South Africa | 97 |
 | South Africa | 98 |
 | South Africa | 99 |
-| South Africa | 100 |
-| South Africa | 101 |
-| South Africa | 102 |
-| South Africa | 103 |
-| South Africa | 104 |
-| South Africa | 106 |
-| South Africa | 107 |
-| South Africa | 108 |
-| South Africa | 109 |
-| South Africa | 110 |
-| South Africa | 111 |
-| South Africa | 112 |
-| South Africa | 113 |
-| South Africa | 114 |
-| South Africa | 115 |
-| South Africa | 116 |
-| South Africa | 117 |
-| South Africa | 118 |
-| South Africa | 119 |
-| South Africa | 120 |
 | South Korea | 29 |
 | South Korea | 30 |
 | South Korea | 31 |
 | South Korea | 32 |
-| South Korea | 33 |
 | South Korea | 34 |
-| South Korea | 35 |
-| South Korea | 36 |
 | South Korea | 37 |
 | South Korea | 38 |
 | South Korea | 39 |
@@ -2593,6 +2473,8 @@ The list of servers for NordVPN is shown below:
 | South Korea | 41 |
 | South Korea | 42 |
 | South Korea | 43 |
+| South Korea | 44 |
+| South Korea | 45 |
 | Spain | 114 |
 | Spain | 122 |
 | Spain | 126 |
@@ -2610,6 +2492,8 @@ The list of servers for NordVPN is shown below:
 | Spain | 138 |
 | Spain | 139 |
 | Spain | 140 |
+| Spain | 141 |
+| Spain | 142 |
 | Spain | 143 |
 | Spain | 144 |
 | Spain | 145 |
@@ -2644,7 +2528,6 @@ The list of servers for NordVPN is shown below:
 | Spain | 175 |
 | Spain | 176 |
 | Spain | 177 |
-| Spain | 178 |
 | Spain | 179 |
 | Spain | 180 |
 | Spain | 181 |
@@ -2656,31 +2539,11 @@ The list of servers for NordVPN is shown below:
 | Spain | 187 |
 | Spain | 188 |
 | Spain | 189 |
-| Sweden | 3 |
-| Sweden | 3 |
-| Sweden | 4 |
-| Sweden | 4 |
-| Sweden | 5 |
-| Sweden | 5 |
-| Sweden | 6 |
-| Sweden | 6 |
-| Sweden | 372 |
-| Sweden | 373 |
-| Sweden | 374 |
-| Sweden | 375 |
-| Sweden | 376 |
-| Sweden | 377 |
-| Sweden | 378 |
-| Sweden | 379 |
-| Sweden | 380 |
-| Sweden | 381 |
-| Sweden | 382 |
-| Sweden | 383 |
-| Sweden | 389 |
 | Sweden | 391 |
 | Sweden | 392 |
 | Sweden | 393 |
 | Sweden | 394 |
+| Sweden | 395 |
 | Sweden | 396 |
 | Sweden | 397 |
 | Sweden | 398 |
@@ -2723,16 +2586,12 @@ The list of servers for NordVPN is shown below:
 | Sweden | 437 |
 | Sweden | 438 |
 | Sweden | 439 |
-| Sweden | 440 |
-| Sweden | 442 |
 | Sweden | 443 |
 | Sweden | 444 |
 | Sweden | 445 |
-| Sweden | 446 |
 | Sweden | 447 |
-| Sweden | 448 |
-| Sweden | 449 |
-| Sweden | 450 |
+| Sweden | 451 |
+| Sweden | 452 |
 | Sweden | 453 |
 | Sweden | 454 |
 | Sweden | 455 |
@@ -2741,7 +2600,6 @@ The list of servers for NordVPN is shown below:
 | Sweden | 458 |
 | Sweden | 459 |
 | Sweden | 460 |
-| Sweden | 461 |
 | Sweden | 463 |
 | Sweden | 464 |
 | Sweden | 465 |
@@ -2759,10 +2617,6 @@ The list of servers for NordVPN is shown below:
 | Sweden | 477 |
 | Sweden | 478 |
 | Sweden | 479 |
-| Sweden | 480 |
-| Sweden | 481 |
-| Sweden | 482 |
-| Sweden | 483 |
 | Sweden | 484 |
 | Sweden | 485 |
 | Sweden | 486 |
@@ -2796,6 +2650,7 @@ The list of servers for NordVPN is shown below:
 | Sweden | 514 |
 | Sweden | 515 |
 | Sweden | 516 |
+| Sweden | 517 |
 | Sweden | 518 |
 | Sweden | 519 |
 | Sweden | 520 |
@@ -2816,22 +2671,15 @@ The list of servers for NordVPN is shown below:
 | Sweden | 535 |
 | Sweden | 536 |
 | Sweden | 537 |
-| Sweden | 538 |
-| Switzerland | 1 |
-| Switzerland | 3 |
-| Switzerland | 3 |
-| Switzerland | 4 |
-| Switzerland | 4 |
-| Switzerland | 5 |
-| Switzerland | 5 |
-| Switzerland | 6 |
-| Switzerland | 6 |
-| Switzerland | 135 |
+| Sweden | 3 |
+| Sweden | 4 |
+| Sweden | 5 |
+| Sweden | 6 |
+| Sweden | 3 |
+| Sweden | 4 |
+| Sweden | 5 |
+| Sweden | 6 |
 | Switzerland | 198 |
-| Switzerland | 203 |
-| Switzerland | 204 |
-| Switzerland | 205 |
-| Switzerland | 206 |
 | Switzerland | 215 |
 | Switzerland | 216 |
 | Switzerland | 217 |
@@ -2852,6 +2700,7 @@ The list of servers for NordVPN is shown below:
 | Switzerland | 242 |
 | Switzerland | 243 |
 | Switzerland | 244 |
+| Switzerland | 245 |
 | Switzerland | 246 |
 | Switzerland | 247 |
 | Switzerland | 248 |
@@ -2862,6 +2711,7 @@ The list of servers for NordVPN is shown below:
 | Switzerland | 253 |
 | Switzerland | 254 |
 | Switzerland | 255 |
+| Switzerland | 256 |
 | Switzerland | 257 |
 | Switzerland | 258 |
 | Switzerland | 259 |
@@ -2921,65 +2771,15 @@ The list of servers for NordVPN is shown below:
 | Switzerland | 313 |
 | Switzerland | 314 |
 | Switzerland | 315 |
-| Switzerland | 316 |
-| Taiwan | 4 |
-| Taiwan | 39 |
-| Taiwan | 40 |
-| Taiwan | 41 |
-| Taiwan | 42 |
-| Taiwan | 43 |
-| Taiwan | 45 |
-| Taiwan | 46 |
-| Taiwan | 47 |
-| Taiwan | 48 |
-| Taiwan | 49 |
-| Taiwan | 50 |
-| Taiwan | 51 |
-| Taiwan | 52 |
-| Taiwan | 53 |
-| Taiwan | 54 |
-| Taiwan | 55 |
-| Taiwan | 56 |
-| Taiwan | 57 |
-| Taiwan | 58 |
-| Taiwan | 60 |
-| Taiwan | 61 |
-| Taiwan | 62 |
-| Taiwan | 63 |
-| Taiwan | 64 |
-| Taiwan | 65 |
-| Taiwan | 66 |
-| Taiwan | 67 |
-| Taiwan | 68 |
-| Taiwan | 69 |
-| Taiwan | 70 |
-| Taiwan | 71 |
-| Taiwan | 72 |
-| Taiwan | 73 |
-| Taiwan | 74 |
-| Taiwan | 76 |
-| Taiwan | 77 |
-| Taiwan | 78 |
-| Taiwan | 79 |
-| Taiwan | 80 |
-| Taiwan | 81 |
-| Taiwan | 82 |
-| Taiwan | 83 |
-| Taiwan | 84 |
-| Taiwan | 86 |
-| Taiwan | 87 |
-| Taiwan | 88 |
-| Taiwan | 89 |
-| Taiwan | 90 |
-| Taiwan | 91 |
-| Taiwan | 92 |
-| Taiwan | 93 |
-| Taiwan | 94 |
-| Taiwan | 95 |
-| Taiwan | 96 |
-| Taiwan | 97 |
-| Taiwan | 98 |
-| Taiwan | 99 |
+| Switzerland | 3 |
+| Switzerland | 4 |
+| Switzerland | 5 |
+| Switzerland | 6 |
+| Switzerland | 5 |
+| Switzerland | 3 |
+| Switzerland | 4 |
+| Switzerland | 6 |
+| Switzerland | 2 |
 | Taiwan | 100 |
 | Taiwan | 101 |
 | Taiwan | 102 |
@@ -3012,7 +2812,6 @@ The list of servers for NordVPN is shown below:
 | Taiwan | 129 |
 | Taiwan | 130 |
 | Taiwan | 131 |
-| Taiwan | 132 |
 | Taiwan | 133 |
 | Taiwan | 134 |
 | Taiwan | 135 |
@@ -3032,7 +2831,6 @@ The list of servers for NordVPN is shown below:
 | Taiwan | 149 |
 | Taiwan | 150 |
 | Taiwan | 151 |
-| Taiwan | 152 |
 | Taiwan | 153 |
 | Taiwan | 154 |
 | Taiwan | 155 |
@@ -3040,22 +2838,85 @@ The list of servers for NordVPN is shown below:
 | Taiwan | 157 |
 | Taiwan | 158 |
 | Taiwan | 159 |
+| Taiwan | 160 |
 | Taiwan | 161 |
 | Taiwan | 162 |
 | Taiwan | 163 |
-| Thailand | 8 |
-| Thailand | 9 |
+| Taiwan | 39 |
+| Taiwan | 40 |
+| Taiwan | 41 |
+| Taiwan | 42 |
+| Taiwan | 43 |
+| Taiwan | 44 |
+| Taiwan | 45 |
+| Taiwan | 46 |
+| Taiwan | 47 |
+| Taiwan | 48 |
+| Taiwan | 49 |
+| Taiwan | 50 |
+| Taiwan | 51 |
+| Taiwan | 52 |
+| Taiwan | 53 |
+| Taiwan | 54 |
+| Taiwan | 55 |
+| Taiwan | 56 |
+| Taiwan | 57 |
+| Taiwan | 58 |
+| Taiwan | 59 |
+| Taiwan | 60 |
+| Taiwan | 61 |
+| Taiwan | 62 |
+| Taiwan | 63 |
+| Taiwan | 64 |
+| Taiwan | 65 |
+| Taiwan | 66 |
+| Taiwan | 67 |
+| Taiwan | 68 |
+| Taiwan | 69 |
+| Taiwan | 70 |
+| Taiwan | 71 |
+| Taiwan | 72 |
+| Taiwan | 73 |
+| Taiwan | 74 |
+| Taiwan | 76 |
+| Taiwan | 77 |
+| Taiwan | 78 |
+| Taiwan | 80 |
+| Taiwan | 81 |
+| Taiwan | 82 |
+| Taiwan | 83 |
+| Taiwan | 84 |
+| Taiwan | 85 |
+| Taiwan | 86 |
+| Taiwan | 87 |
+| Taiwan | 88 |
+| Taiwan | 89 |
+| Taiwan | 90 |
+| Taiwan | 91 |
+| Taiwan | 92 |
+| Taiwan | 93 |
+| Taiwan | 94 |
+| Taiwan | 95 |
+| Taiwan | 96 |
+| Taiwan | 97 |
+| Taiwan | 98 |
+| Taiwan | 99 |
+| Taiwan | 4 |
 | Thailand | 12 |
-| Thailand | 13 |
 | Thailand | 14 |
 | Thailand | 15 |
-| Turkey | 26 |
-| Turkey | 28 |
+| Thailand | 16 |
+| Thailand | 17 |
+| Thailand | 18 |
 | Turkey | 29 |
 | Turkey | 30 |
 | Turkey | 31 |
+| Turkey | 32 |
+| Turkey | 33 |
+| Turkey | 34 |
+| Turkey | 35 |
+| Turkey | 36 |
 | Ukraine | 27 |
-| Ukraine | 28 |
 | Ukraine | 30 |
 | Ukraine | 31 |
 | Ukraine | 32 |
@@ -3077,116 +2938,18 @@ The list of servers for NordVPN is shown below:
 | Ukraine | 48 |
 | Ukraine | 49 |
 | Ukraine | 50 |
-| United Arab Emirates | 33 |
-| United Arab Emirates | 34 |
-| United Arab Emirates | 35 |
-| United Arab Emirates | 36 |
-| United Arab Emirates | 37 |
-| United Arab Emirates | 38 |
-| United Arab Emirates | 39 |
-| United Arab Emirates | 40 |
-| United Arab Emirates | 41 |
-| United Arab Emirates | 42 |
-| United Arab Emirates | 43 |
-| United Arab Emirates | 44 |
-| United Arab Emirates | 45 |
-| United Arab Emirates | 46 |
-| United Arab Emirates | 47 |
-| United Arab Emirates | 48 |
-| United Arab Emirates | 49 |
-| United Kingdom | 4 |
-| United Kingdom | 4 |
-| United Kingdom | 5 |
-| United Kingdom | 5 |
-| United Kingdom | 6 |
-| United Kingdom | 6 |
-| United Kingdom | 7 |
-| United Kingdom | 7 |
-| United Kingdom | 8 |
-| United Kingdom | 9 |
-| United Kingdom | 765 |
-| United Kingdom | 766 |
-| United Kingdom | 788 |
-| United Kingdom | 789 |
-| United Kingdom | 790 |
-| United Kingdom | 791 |
-| United Kingdom | 792 |
-| United Kingdom | 793 |
-| United Kingdom | 794 |
-| United Kingdom | 795 |
-| United Kingdom | 796 |
-| United Kingdom | 797 |
-| United Kingdom | 804 |
-| United Kingdom | 805 |
-| United Kingdom | 806 |
-| United Kingdom | 807 |
-| United Kingdom | 808 |
-| United Kingdom | 809 |
-| United Kingdom | 810 |
-| United Kingdom | 811 |
-| United Kingdom | 812 |
-| United Kingdom | 813 |
-| United Kingdom | 814 |
-| United Kingdom | 815 |
-| United Kingdom | 870 |
-| United Kingdom | 871 |
-| United Kingdom | 872 |
-| United Kingdom | 873 |
-| United Kingdom | 874 |
-| United Kingdom | 875 |
-| United Kingdom | 876 |
-| United Kingdom | 877 |
-| United Kingdom | 878 |
-| United Kingdom | 879 |
-| United Kingdom | 880 |
-| United Kingdom | 883 |
-| United Kingdom | 884 |
-| United Kingdom | 885 |
-| United Kingdom | 886 |
-| United Kingdom | 887 |
-| United Kingdom | 888 |
-| United Kingdom | 889 |
-| United Kingdom | 890 |
-| United Kingdom | 891 |
-| United Kingdom | 892 |
-| United Kingdom | 893 |
-| United Kingdom | 894 |
-| United Kingdom | 895 |
-| United Kingdom | 896 |
-| United Kingdom | 897 |
-| United Kingdom | 898 |
-| United Kingdom | 899 |
+| United Kingdom | 2187 |
 | United Kingdom | 1601 |
 | United Kingdom | 1602 |
 | United Kingdom | 1603 |
 | United Kingdom | 1604 |
-| United Kingdom | 1724 |
-| United Kingdom | 1725 |
-| United Kingdom | 1726 |
-| United Kingdom | 1727 |
-| United Kingdom | 1728 |
-| United Kingdom | 1729 |
-| United Kingdom | 1730 |
-| United Kingdom | 1731 |
-| United Kingdom | 1732 |
-| United Kingdom | 1733 |
-| United Kingdom | 1734 |
-| United Kingdom | 1735 |
-| United Kingdom | 1736 |
-| United Kingdom | 1737 |
-| United Kingdom | 1738 |
-| United Kingdom | 1739 |
-| United Kingdom | 1740 |
-| United Kingdom | 1741 |
-| United Kingdom | 1742 |
-| United Kingdom | 1743 |
-| United Kingdom | 1773 |
-| United Kingdom | 1778 |
+| United Kingdom | 1605 |
+| United Kingdom | 1779 |
 | United Kingdom | 1780 |
 | United Kingdom | 1782 |
 | United Kingdom | 1783 |
+| United Kingdom | 1784 |
 | United Kingdom | 1785 |
-| United Kingdom | 1786 |
 | United Kingdom | 1789 |
 | United Kingdom | 1790 |
 | United Kingdom | 1791 |
@@ -3220,11 +2983,12 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1831 |
 | United Kingdom | 1832 |
 | United Kingdom | 1833 |
-| United Kingdom | 1834 |
 | United Kingdom | 1835 |
 | United Kingdom | 1836 |
 | United Kingdom | 1837 |
 | United Kingdom | 1838 |
+| United Kingdom | 1839 |
+| United Kingdom | 1840 |
 | United Kingdom | 1841 |
 | United Kingdom | 1842 |
 | United Kingdom | 1843 |
@@ -3246,11 +3010,8 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1859 |
 | United Kingdom | 1860 |
 | United Kingdom | 1861 |
-| United Kingdom | 1862 |
-| United Kingdom | 1863 |
-| United Kingdom | 1864 |
-| United Kingdom | 1865 |
 | United Kingdom | 1866 |
+| United Kingdom | 1867 |
 | United Kingdom | 1868 |
 | United Kingdom | 1869 |
 | United Kingdom | 1870 |
@@ -3259,23 +3020,22 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1874 |
 | United Kingdom | 1875 |
 | United Kingdom | 1876 |
-| United Kingdom | 1877 |
 | United Kingdom | 1878 |
 | United Kingdom | 1879 |
 | United Kingdom | 1880 |
 | United Kingdom | 1881 |
+| United Kingdom | 1882 |
 | United Kingdom | 1883 |
 | United Kingdom | 1884 |
 | United Kingdom | 1885 |
 | United Kingdom | 1886 |
 | United Kingdom | 1887 |
+| United Kingdom | 1889 |
 | United Kingdom | 1890 |
-| United Kingdom | 1892 |
+| United Kingdom | 1891 |
 | United Kingdom | 1893 |
 | United Kingdom | 1894 |
 | United Kingdom | 1895 |
-| United Kingdom | 1896 |
-| United Kingdom | 1897 |
 | United Kingdom | 1898 |
 | United Kingdom | 1899 |
 | United Kingdom | 1900 |
@@ -3302,6 +3062,7 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1921 |
 | United Kingdom | 1924 |
 | United Kingdom | 1925 |
+| United Kingdom | 1926 |
 | United Kingdom | 1927 |
 | United Kingdom | 1928 |
 | United Kingdom | 1929 |
@@ -3311,7 +3072,6 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1933 |
 | United Kingdom | 1934 |
 | United Kingdom | 1935 |
-| United Kingdom | 1944 |
 | United Kingdom | 1945 |
 | United Kingdom | 1946 |
 | United Kingdom | 1947 |
@@ -3346,15 +3106,6 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 1976 |
 | United Kingdom | 1977 |
 | United Kingdom | 1978 |
-| United Kingdom | 1979 |
-| United Kingdom | 1980 |
-| United Kingdom | 1981 |
-| United Kingdom | 1982 |
-| United Kingdom | 1983 |
-| United Kingdom | 1984 |
-| United Kingdom | 1985 |
-| United Kingdom | 1986 |
-| United Kingdom | 1987 |
 | United Kingdom | 1988 |
 | United Kingdom | 1989 |
 | United Kingdom | 1990 |
@@ -3408,6 +3159,7 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 2038 |
 | United Kingdom | 2039 |
 | United Kingdom | 2040 |
+| United Kingdom | 2041 |
 | United Kingdom | 2042 |
 | United Kingdom | 2043 |
 | United Kingdom | 2044 |
@@ -3481,6 +3233,8 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 2112 |
 | United Kingdom | 2113 |
 | United Kingdom | 2114 |
+| United Kingdom | 2115 |
+| United Kingdom | 2116 |
 | United Kingdom | 2117 |
 | United Kingdom | 2118 |
 | United Kingdom | 2119 |
@@ -3512,12 +3266,12 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 2145 |
 | United Kingdom | 2146 |
 | United Kingdom | 2147 |
-| United Kingdom | 2148 |
 | United Kingdom | 2149 |
 | United Kingdom | 2150 |
 | United Kingdom | 2151 |
 | United Kingdom | 2152 |
 | United Kingdom | 2153 |
+| United Kingdom | 2154 |
 | United Kingdom | 2155 |
 | United Kingdom | 2156 |
 | United Kingdom | 2157 |
@@ -3532,7 +3286,6 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 2166 |
 | United Kingdom | 2167 |
 | United Kingdom | 2168 |
-| United Kingdom | 2169 |
 | United Kingdom | 2170 |
 | United Kingdom | 2171 |
 | United Kingdom | 2172 |
@@ -3545,31 +3298,79 @@ The list of servers for NordVPN is shown below:
 | United Kingdom | 2179 |
 | United Kingdom | 2180 |
 | United Kingdom | 2181 |
-| United Kingdom | 2182 |
-| United States | 12 |
-| United States | 13 |
-| United States | 14 |
-| United States | 15 |
-| United States | 16 |
-| United States | 17 |
-| United States | 18 |
-| United States | 19 |
-| United States | 20 |
-| United States | 21 |
-| United States | 22 |
-| United States | 23 |
-| United States | 24 |
-| United States | 25 |
-| United States | 26 |
-| United States | 27 |
-| United States | 28 |
-| United States | 29 |
-| United States | 30 |
-| United States | 31 |
-| United States | 32 |
-| United States | 33 |
-| United States | 34 |
-| United States | 35 |
+| United Kingdom | 2183 |
+| United Kingdom | 2184 |
+| United Kingdom | 2185 |
+| United Kingdom | 2186 |
+| United Kingdom | 2193 |
+| United Kingdom | 2194 |
+| United Kingdom | 2195 |
+| United Kingdom | 2196 |
+| United Kingdom | 2197 |
+| United Kingdom | 2198 |
+| United Kingdom | 2199 |
+| United Kingdom | 2200 |
+| United Kingdom | 2201 |
+| United Kingdom | 2202 |
+| United Kingdom | 2203 |
+| United Kingdom | 2204 |
+| United Kingdom | 2205 |
+| United Kingdom | 2206 |
+| United Kingdom | 2207 |
+| United Kingdom | 2208 |
+| United Kingdom | 2209 |
+| United Kingdom | 2210 |
+| United Kingdom | 2211 |
+| United Kingdom | 2212 |
+| United Kingdom | 2213 |
+| United Kingdom | 2214 |
+| United Kingdom | 2215 |
+| United Kingdom | 2216 |
+| United Kingdom | 2217 |
+| United Kingdom | 765 |
+| United Kingdom | 766 |
+| United Kingdom | 812 |
+| United Kingdom | 813 |
+| United Kingdom | 814 |
+| United Kingdom | 815 |
+| United Kingdom | 870 |
+| United Kingdom | 871 |
+| United Kingdom | 872 |
+| United Kingdom | 873 |
+| United Kingdom | 874 |
+| United Kingdom | 875 |
+| United Kingdom | 876 |
+| United Kingdom | 877 |
+| United Kingdom | 878 |
+| United Kingdom | 879 |
+| United Kingdom | 880 |
+| United Kingdom | 883 |
+| United Kingdom | 884 |
+| United Kingdom | 885 |
+| United Kingdom | 886 |
+| United Kingdom | 887 |
+| United Kingdom | 888 |
+| United Kingdom | 889 |
+| United Kingdom | 890 |
+| United Kingdom | 891 |
+| United Kingdom | 892 |
+| United Kingdom | 893 |
+| United Kingdom | 894 |
+| United Kingdom | 895 |
+| United Kingdom | 896 |
+| United Kingdom | 897 |
+| United Kingdom | 898 |
+| United Kingdom | 899 |
+| United Kingdom | 4 |
+| United Kingdom | 5 |
+| United Kingdom | 6 |
+| United Kingdom | 7 |
+| United Kingdom | 8 |
+| United Kingdom | 9 |
+| United Kingdom | 4 |
+| United Kingdom | 5 |
+| United Kingdom | 6 |
+| United Kingdom | 7 |
 | United States | 2722 |
 | United States | 2723 |
 | United States | 2852 |
@@ -3626,49 +3427,6 @@ The list of servers for NordVPN is shown below:
 | United States | 2948 |
 | United States | 2949 |
 | United States | 2950 |
-| United States | 4231 |
-| United States | 4233 |
-| United States | 4234 |
-| United States | 4235 |
-| United States | 4236 |
-| United States | 4237 |
-| United States | 4238 |
-| United States | 4322 |
-| United States | 4323 |
-| United States | 4324 |
-| United States | 4325 |
-| United States | 4326 |
-| United States | 4327 |
-| United States | 4328 |
-| United States | 4329 |
-| United States | 4331 |
-| United States | 4332 |
-| United States | 4333 |
-| United States | 4334 |
-| United States | 4335 |
-| United States | 4336 |
-| United States | 4359 |
-| United States | 4360 |
-| United States | 4361 |
-| United States | 4362 |
-| United States | 4363 |
-| United States | 4364 |
-| United States | 4365 |
-| United States | 4366 |
-| United States | 4367 |
-| United States | 4408 |
-| United States | 4410 |
-| United States | 4411 |
-| United States | 4412 |
-| United States | 4414 |
-| United States | 4415 |
-| United States | 4416 |
-| United States | 4417 |
-| United States | 4418 |
-| United States | 4419 |
-| United States | 4669 |
-| United States | 4670 |
-| United States | 4671 |
 | United States | 4672 |
 | United States | 4673 |
 | United States | 4674 |
@@ -3677,114 +3435,6 @@ The list of servers for NordVPN is shown below:
 | United States | 4677 |
 | United States | 4678 |
 | United States | 4735 |
-| United States | 4756 |
-| United States | 4757 |
-| United States | 4758 |
-| United States | 4759 |
-| United States | 4760 |
-| United States | 4761 |
-| United States | 4762 |
-| United States | 4763 |
-| United States | 4764 |
-| United States | 4765 |
-| United States | 4766 |
-| United States | 4767 |
-| United States | 4768 |
-| United States | 4769 |
-| United States | 4770 |
-| United States | 4771 |
-| United States | 4772 |
-| United States | 4773 |
-| United States | 4774 |
-| United States | 4775 |
-| United States | 4776 |
-| United States | 4777 |
-| United States | 4778 |
-| United States | 4779 |
-| United States | 4780 |
-| United States | 4781 |
-| United States | 4782 |
-| United States | 4783 |
-| United States | 4784 |
-| United States | 4785 |
-| United States | 4786 |
-| United States | 4787 |
-| United States | 4808 |
-| United States | 4809 |
-| United States | 4810 |
-| United States | 4811 |
-| United States | 4812 |
-| United States | 4813 |
-| United States | 4814 |
-| United States | 4815 |
-| United States | 4816 |
-| United States | 4817 |
-| United States | 4818 |
-| United States | 4819 |
-| United States | 4820 |
-| United States | 4821 |
-| United States | 4822 |
-| United States | 4823 |
-| United States | 4824 |
-| United States | 4825 |
-| United States | 4826 |
-| United States | 4827 |
-| United States | 4828 |
-| United States | 4829 |
-| United States | 4830 |
-| United States | 4831 |
-| United States | 4832 |
-| United States | 4833 |
-| United States | 4834 |
-| United States | 4835 |
-| United States | 4836 |
-| United States | 4837 |
-| United States | 4838 |
-| United States | 4839 |
-| United States | 4840 |
-| United States | 4841 |
-| United States | 4842 |
-| United States | 4843 |
-| United States | 4844 |
-| United States | 4845 |
-| United States | 4846 |
-| United States | 4847 |
-| United States | 4848 |
-| United States | 4849 |
-| United States | 4850 |
-| United States | 4851 |
-| United States | 4852 |
-| United States | 4853 |
-| United States | 4854 |
-| United States | 4855 |
-| United States | 4856 |
-| United States | 4857 |
-| United States | 4858 |
-| United States | 4859 |
-| United States | 4860 |
-| United States | 4861 |
-| United States | 4862 |
-| United States | 4863 |
-| United States | 4864 |
-| United States | 4865 |
-| United States | 4866 |
-| United States | 4867 |
-| United States | 4868 |
-| United States | 4869 |
-| United States | 4870 |
-| United States | 4871 |
-| United States | 4884 |
-| United States | 4885 |
-| United States | 4886 |
-| United States | 4887 |
-| United States | 4888 |
-| United States | 4889 |
-| United States | 4890 |
-| United States | 4891 |
-| United States | 4916 |
-| United States | 4917 |
-| United States | 4918 |
-| United States | 4919 |
 | United States | 4950 |
 | United States | 4951 |
 | United States | 4952 |
@@ -3796,15 +3446,15 @@ The list of servers for NordVPN is shown below:
 | United States | 4958 |
 | United States | 4959 |
 | United States | 4960 |
-| United States | 5032 |
+| United States | 4961 |
+| United States | 4962 |
+| United States | 4963 |
+| United States | 4965 |
 | United States | 5035 |
-| United States | 5036 |
 | United States | 5038 |
-| United States | 5040 |
 | United States | 5041 |
 | United States | 5042 |
 | United States | 5043 |
-| United States | 5053 |
 | United States | 5054 |
 | United States | 5055 |
 | United States | 5057 |
@@ -3835,6 +3485,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5084 |
 | United States | 5085 |
 | United States | 5086 |
+| United States | 5087 |
 | United States | 5088 |
 | United States | 5089 |
 | United States | 5090 |
@@ -3869,9 +3520,11 @@ The list of servers for NordVPN is shown below:
 | United States | 5165 |
 | United States | 5166 |
 | United States | 5167 |
+| United States | 5168 |
 | United States | 5169 |
 | United States | 5170 |
 | United States | 5171 |
+| United States | 5172 |
 | United States | 5173 |
 | United States | 5174 |
 | United States | 5175 |
@@ -3883,6 +3536,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5182 |
 | United States | 5183 |
 | United States | 5184 |
+| United States | 5185 |
 | United States | 5186 |
 | United States | 5187 |
 | United States | 5188 |
@@ -3890,6 +3544,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5223 |
 | United States | 5229 |
 | United States | 5230 |
+| United States | 5231 |
 | United States | 5232 |
 | United States | 5238 |
 | United States | 5239 |
@@ -3907,6 +3562,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5251 |
 | United States | 5252 |
 | United States | 5253 |
+| United States | 5254 |
 | United States | 5255 |
 | United States | 5256 |
 | United States | 5257 |
@@ -3920,35 +3576,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5265 |
 | United States | 5266 |
 | United States | 5267 |
-| United States | 5268 |
-| United States | 5269 |
-| United States | 5270 |
-| United States | 5271 |
-| United States | 5272 |
-| United States | 5273 |
-| United States | 5274 |
-| United States | 5275 |
-| United States | 5276 |
-| United States | 5277 |
-| United States | 5278 |
-| United States | 5279 |
-| United States | 5280 |
-| United States | 5281 |
-| United States | 5282 |
-| United States | 5283 |
-| United States | 5284 |
-| United States | 5285 |
-| United States | 5286 |
-| United States | 5287 |
-| United States | 5288 |
-| United States | 5290 |
-| United States | 5291 |
-| United States | 5292 |
-| United States | 5293 |
-| United States | 5294 |
-| United States | 5295 |
-| United States | 5296 |
-| United States | 5297 |
 | United States | 5299 |
 | United States | 5300 |
 | United States | 5301 |
@@ -3963,7 +3590,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5310 |
 | United States | 5311 |
 | United States | 5312 |
-| United States | 5313 |
 | United States | 5314 |
 | United States | 5315 |
 | United States | 5316 |
@@ -3974,7 +3600,9 @@ The list of servers for NordVPN is shown below:
 | United States | 5321 |
 | United States | 5322 |
 | United States | 5323 |
+| United States | 5324 |
 | United States | 5325 |
+| United States | 5326 |
 | United States | 5327 |
 | United States | 5328 |
 | United States | 5329 |
@@ -3992,39 +3620,19 @@ The list of servers for NordVPN is shown below:
 | United States | 5341 |
 | United States | 5342 |
 | United States | 5343 |
-| United States | 5345 |
-| United States | 5346 |
 | United States | 5347 |
+| United States | 5348 |
 | United States | 5349 |
 | United States | 5350 |
 | United States | 5351 |
 | United States | 5352 |
-| United States | 5353 |
-| United States | 5354 |
-| United States | 5355 |
 | United States | 5356 |
 | United States | 5357 |
 | United States | 5358 |
 | United States | 5359 |
 | United States | 5360 |
-| United States | 5361 |
-| United States | 5363 |
-| United States | 5364 |
-| United States | 5365 |
-| United States | 5366 |
-| United States | 5367 |
-| United States | 5369 |
-| United States | 5370 |
-| United States | 5371 |
-| United States | 5372 |
-| United States | 5373 |
-| United States | 5374 |
-| United States | 5375 |
-| United States | 5376 |
-| United States | 5377 |
-| United States | 5378 |
-| United States | 5380 |
 | United States | 5381 |
+| United States | 5382 |
 | United States | 5384 |
 | United States | 5385 |
 | United States | 5386 |
@@ -4034,6 +3642,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5390 |
 | United States | 5391 |
 | United States | 5392 |
+| United States | 5393 |
 | United States | 5396 |
 | United States | 5397 |
 | United States | 5398 |
@@ -4067,18 +3676,12 @@ The list of servers for NordVPN is shown below:
 | United States | 5426 |
 | United States | 5427 |
 | United States | 5428 |
-| United States | 5429 |
-| United States | 5430 |
 | United States | 5431 |
 | United States | 5432 |
 | United States | 5433 |
 | United States | 5434 |
-| United States | 5435 |
-| United States | 5436 |
-| United States | 5437 |
 | United States | 5438 |
 | United States | 5439 |
-| United States | 5440 |
 | United States | 5441 |
 | United States | 5442 |
 | United States | 5443 |
@@ -4091,7 +3694,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5450 |
 | United States | 5451 |
 | United States | 5452 |
-| United States | 5453 |
 | United States | 5454 |
 | United States | 5455 |
 | United States | 5456 |
@@ -4100,27 +3702,15 @@ The list of servers for NordVPN is shown below:
 | United States | 5459 |
 | United States | 5460 |
 | United States | 5461 |
-| United States | 5462 |
-| United States | 5463 |
-| United States | 5464 |
-| United States | 5465 |
-| United States | 5466 |
-| United States | 5467 |
-| United States | 5468 |
-| United States | 5469 |
-| United States | 5470 |
-| United States | 5471 |
-| United States | 5472 |
-| United States | 5473 |
-| United States | 5474 |
 | United States | 5477 |
 | United States | 5478 |
+| United States | 5479 |
 | United States | 5480 |
-| United States | 5481 |
 | United States | 5482 |
 | United States | 5483 |
 | United States | 5484 |
 | United States | 5485 |
+| United States | 5486 |
 | United States | 5487 |
 | United States | 5488 |
 | United States | 5489 |
@@ -4131,6 +3721,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5494 |
 | United States | 5495 |
 | United States | 5496 |
+| United States | 5497 |
 | United States | 5498 |
 | United States | 5499 |
 | United States | 5500 |
@@ -4145,14 +3736,8 @@ The list of servers for NordVPN is shown below:
 | United States | 5509 |
 | United States | 5510 |
 | United States | 5513 |
-| United States | 5514 |
-| United States | 5515 |
-| United States | 5516 |
-| United States | 5517 |
-| United States | 5519 |
 | United States | 5520 |
 | United States | 5521 |
-| United States | 5522 |
 | United States | 5523 |
 | United States | 5524 |
 | United States | 5525 |
@@ -4175,9 +3760,11 @@ The list of servers for NordVPN is shown below:
 | United States | 5548 |
 | United States | 5549 |
 | United States | 5550 |
+| United States | 5551 |
 | United States | 5552 |
 | United States | 5553 |
 | United States | 5554 |
+| United States | 5555 |
 | United States | 5556 |
 | United States | 5557 |
 | United States | 5558 |
@@ -4197,31 +3784,26 @@ The list of servers for NordVPN is shown below:
 | United States | 5577 |
 | United States | 5578 |
 | United States | 5579 |
-| United States | 5582 |
-| United States | 5584 |
-| United States | 5586 |
 | United States | 5587 |
 | United States | 5588 |
-| United States | 5589 |
-| United States | 5590 |
-| United States | 5591 |
-| United States | 5595 |
-| United States | 5596 |
+| United States | 5594 |
 | United States | 5597 |
-| United States | 5598 |
+| United States | 5600 |
+| United States | 5601 |
+| United States | 5602 |
+| United States | 5603 |
+| United States | 5604 |
 | United States | 5605 |
 | United States | 5606 |
-| United States | 5608 |
-| United States | 5609 |
 | United States | 5610 |
 | United States | 5611 |
 | United States | 5612 |
 | United States | 5613 |
 | United States | 5614 |
 | United States | 5615 |
-| United States | 5621 |
-| United States | 5625 |
-| United States | 5626 |
+| United States | 5616 |
+| United States | 5617 |
+| United States | 5620 |
 | United States | 5627 |
 | United States | 5628 |
 | United States | 5630 |
@@ -4235,6 +3817,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5638 |
 | United States | 5639 |
 | United States | 5640 |
+| United States | 5641 |
 | United States | 5642 |
 | United States | 5643 |
 | United States | 5644 |
@@ -4246,6 +3829,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5650 |
 | United States | 5651 |
 | United States | 5652 |
+| United States | 5653 |
 | United States | 5654 |
 | United States | 5655 |
 | United States | 5656 |
@@ -4269,7 +3853,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5674 |
 | United States | 5675 |
 | United States | 5676 |
-| United States | 5677 |
 | United States | 5678 |
 | United States | 5679 |
 | United States | 5680 |
@@ -4297,10 +3880,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5702 |
 | United States | 5703 |
 | United States | 5704 |
-| United States | 5705 |
-| United States | 5707 |
-| United States | 5708 |
-| United States | 5709 |
 | United States | 5712 |
 | United States | 5713 |
 | United States | 5714 |
@@ -4309,13 +3888,11 @@ The list of servers for NordVPN is shown below:
 | United States | 5717 |
 | United States | 5718 |
 | United States | 5724 |
+| United States | 5725 |
 | United States | 5726 |
 | United States | 5727 |
 | United States | 5728 |
 | United States | 5729 |
-| United States | 5730 |
-| United States | 5731 |
-| United States | 5732 |
 | United States | 5735 |
 | United States | 5736 |
 | United States | 5737 |
@@ -4326,6 +3903,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5742 |
 | United States | 5743 |
 | United States | 5744 |
+| United States | 5745 |
 | United States | 5746 |
 | United States | 5747 |
 | United States | 5748 |
@@ -4335,6 +3913,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5752 |
 | United States | 5753 |
 | United States | 5754 |
+| United States | 5755 |
 | United States | 5756 |
 | United States | 5757 |
 | United States | 5758 |
@@ -4342,21 +3921,9 @@ The list of servers for NordVPN is shown below:
 | United States | 5760 |
 | United States | 5761 |
 | United States | 5762 |
-| United States | 5766 |
-| United States | 5767 |
-| United States | 5768 |
-| United States | 5769 |
-| United States | 5770 |
-| United States | 5771 |
-| United States | 5772 |
-| United States | 5773 |
-| United States | 5774 |
 | United States | 5775 |
 | United States | 5776 |
 | United States | 5777 |
-| United States | 5778 |
-| United States | 5779 |
-| United States | 5780 |
 | United States | 5781 |
 | United States | 5782 |
 | United States | 5785 |
@@ -4372,6 +3939,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5795 |
 | United States | 5796 |
 | United States | 5797 |
+| United States | 5798 |
 | United States | 5799 |
 | United States | 5800 |
 | United States | 5801 |
@@ -4388,6 +3956,7 @@ The list of servers for NordVPN is shown below:
 | United States | 5812 |
 | United States | 5813 |
 | United States | 5814 |
+| United States | 5815 |
 | United States | 5818 |
 | United States | 5819 |
 | United States | 5820 |
@@ -4456,7 +4025,6 @@ The list of servers for NordVPN is shown below:
 | United States | 5885 |
 | United States | 5886 |
 | United States | 5887 |
-| United States | 5888 |
 | United States | 5889 |
 | United States | 5890 |
 | United States | 5891 |
@@ -4465,27 +4033,12 @@ The list of servers for NordVPN is shown below:
 | United States | 5894 |
 | United States | 5895 |
 | United States | 5896 |
-| United States | 5897 |
-| United States | 5898 |
-| United States | 5899 |
-| United States | 5900 |
-| United States | 5901 |
-| United States | 5902 |
-| United States | 5903 |
 | United States | 5904 |
 | United States | 5905 |
 | United States | 5906 |
 | United States | 5907 |
-| United States | 5911 |
-| United States | 5912 |
-| United States | 5913 |
-| United States | 5914 |
-| United States | 5915 |
-| United States | 5916 |
-| United States | 5917 |
-| United States | 5918 |
-| United States | 5919 |
-| United States | 5921 |
+| United States | 5922 |
+| United States | 5923 |
 | United States | 5924 |
 | United States | 5925 |
 | United States | 5926 |
@@ -4502,6 +4055,9 @@ The list of servers for NordVPN is shown below:
 | United States | 5937 |
 | United States | 5938 |
 | United States | 5939 |
+| United States | 5940 |
+| United States | 5941 |
+| United States | 5942 |
 | United States | 5943 |
 | United States | 5944 |
 | United States | 5945 |
@@ -4516,29 +4072,13 @@ The list of servers for NordVPN is shown below:
 | United States | 5954 |
 | United States | 5955 |
 | United States | 5956 |
-| United States | 5960 |
-| United States | 5961 |
-| United States | 5962 |
-| United States | 5964 |
-| United States | 5968 |
 | United States | 5970 |
 | United States | 5971 |
 | United States | 5972 |
-| United States | 5973 |
-| United States | 5975 |
-| United States | 5976 |
-| United States | 5977 |
-| United States | 5978 |
-| United States | 5979 |
-| United States | 5980 |
-| United States | 5981 |
-| United States | 5982 |
 | United States | 5983 |
 | United States | 5984 |
 | United States | 5985 |
 | United States | 5986 |
-| United States | 5987 |
-| United States | 5988 |
 | United States | 5989 |
 | United States | 5990 |
 | United States | 5991 |
@@ -4555,20 +4095,10 @@ The list of servers for NordVPN is shown below:
 | United States | 6002 |
 | United States | 6003 |
 | United States | 6004 |
-| United States | 6005 |
 | United States | 6006 |
 | United States | 6007 |
 | United States | 6008 |
-| United States | 6009 |
 | United States | 6010 |
-| United States | 6011 |
-| United States | 6012 |
-| United States | 6013 |
-| United States | 6014 |
-| United States | 6015 |
-| United States | 6016 |
-| United States | 6017 |
-| United States | 6018 |
 | United States | 6019 |
 | United States | 6020 |
 | United States | 6021 |
@@ -4576,9 +4106,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6023 |
 | United States | 6024 |
 | United States | 6025 |
-| United States | 6030 |
-| United States | 6031 |
-| United States | 6033 |
 | United States | 6037 |
 | United States | 6038 |
 | United States | 6039 |
@@ -4588,8 +4115,8 @@ The list of servers for NordVPN is shown below:
 | United States | 6043 |
 | United States | 6044 |
 | United States | 6045 |
-| United States | 6046 |
 | United States | 6047 |
+| United States | 6048 |
 | United States | 6049 |
 | United States | 6050 |
 | United States | 6051 |
@@ -4598,9 +4125,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6054 |
 | United States | 6055 |
 | United States | 6056 |
-| United States | 6057 |
-| United States | 6058 |
-| United States | 6062 |
 | United States | 6063 |
 | United States | 6064 |
 | United States | 6065 |
@@ -4633,11 +4157,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6092 |
 | United States | 6093 |
 | United States | 6094 |
-| United States | 6095 |
-| United States | 6096 |
-| United States | 6097 |
-| United States | 6098 |
-| United States | 6099 |
 | United States | 6100 |
 | United States | 6101 |
 | United States | 6102 |
@@ -4652,6 +4171,8 @@ The list of servers for NordVPN is shown below:
 | United States | 6111 |
 | United States | 6116 |
 | United States | 6117 |
+| United States | 6118 |
+| United States | 6119 |
 | United States | 6120 |
 | United States | 6122 |
 | United States | 6123 |
@@ -4665,16 +4186,14 @@ The list of servers for NordVPN is shown below:
 | United States | 6133 |
 | United States | 6134 |
 | United States | 6135 |
-| United States | 6136 |
-| United States | 6137 |
 | United States | 6138 |
 | United States | 6139 |
+| United States | 6140 |
 | United States | 6141 |
 | United States | 6142 |
 | United States | 6143 |
 | United States | 6144 |
 | United States | 6145 |
-| United States | 6146 |
 | United States | 6147 |
 | United States | 6148 |
 | United States | 6149 |
@@ -4684,17 +4203,13 @@ The list of servers for NordVPN is shown below:
 | United States | 6153 |
 | United States | 6154 |
 | United States | 6155 |
-| United States | 6157 |
-| United States | 6158 |
-| United States | 6159 |
-| United States | 6160 |
 | United States | 6161 |
 | United States | 6162 |
 | United States | 6163 |
 | United States | 6164 |
+| United States | 6165 |
 | United States | 6166 |
 | United States | 6167 |
-| United States | 6169 |
 | United States | 6170 |
 | United States | 6171 |
 | United States | 6172 |
@@ -4711,8 +4226,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6183 |
 | United States | 6184 |
 | United States | 6185 |
-| United States | 6186 |
-| United States | 6187 |
 | United States | 6190 |
 | United States | 6191 |
 | United States | 6192 |
@@ -4768,17 +4281,13 @@ The list of servers for NordVPN is shown below:
 | United States | 6246 |
 | United States | 6247 |
 | United States | 6248 |
-| United States | 6249 |
-| United States | 6250 |
-| United States | 6251 |
-| United States | 6252 |
-| United States | 6253 |
-| United States | 6254 |
 | United States | 6255 |
 | United States | 6256 |
 | United States | 6257 |
 | United States | 6258 |
+| United States | 6259 |
 | United States | 6260 |
+| United States | 6261 |
 | United States | 6262 |
 | United States | 6263 |
 | United States | 6264 |
@@ -4795,6 +4304,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6275 |
 | United States | 6276 |
 | United States | 6277 |
+| United States | 6278 |
 | United States | 6279 |
 | United States | 6280 |
 | United States | 6281 |
@@ -4813,6 +4323,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6294 |
 | United States | 6295 |
 | United States | 6296 |
+| United States | 6297 |
 | United States | 6298 |
 | United States | 6299 |
 | United States | 6300 |
@@ -4845,7 +4356,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6327 |
 | United States | 6328 |
 | United States | 6329 |
-| United States | 6330 |
 | United States | 6331 |
 | United States | 6332 |
 | United States | 6333 |
@@ -4856,10 +4366,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6338 |
 | United States | 6339 |
 | United States | 6340 |
-| United States | 6341 |
-| United States | 6343 |
-| United States | 6344 |
-| United States | 6345 |
 | United States | 6346 |
 | United States | 6347 |
 | United States | 6348 |
@@ -4875,12 +4381,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6361 |
 | United States | 6362 |
 | United States | 6363 |
-| United States | 6364 |
-| United States | 6365 |
-| United States | 6366 |
-| United States | 6367 |
-| United States | 6368 |
-| United States | 6369 |
 | United States | 6371 |
 | United States | 6372 |
 | United States | 6373 |
@@ -4900,14 +4400,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6387 |
 | United States | 6388 |
 | United States | 6389 |
-| United States | 6390 |
-| United States | 6391 |
-| United States | 6392 |
-| United States | 6393 |
-| United States | 6394 |
-| United States | 6395 |
-| United States | 6396 |
-| United States | 6397 |
 | United States | 6398 |
 | United States | 6399 |
 | United States | 6400 |
@@ -4929,7 +4421,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6416 |
 | United States | 6417 |
 | United States | 6418 |
-| United States | 6419 |
 | United States | 6420 |
 | United States | 6421 |
 | United States | 6422 |
@@ -4950,12 +4441,12 @@ The list of servers for NordVPN is shown below:
 | United States | 6439 |
 | United States | 6440 |
 | United States | 6441 |
-| United States | 6442 |
 | United States | 6443 |
 | United States | 6444 |
 | United States | 6445 |
 | United States | 6446 |
 | United States | 6447 |
+| United States | 6448 |
 | United States | 6449 |
 | United States | 6450 |
 | United States | 6451 |
@@ -5026,10 +4517,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6520 |
 | United States | 6521 |
 | United States | 6522 |
-| United States | 6523 |
-| United States | 6524 |
-| United States | 6525 |
-| United States | 6526 |
 | United States | 6527 |
 | United States | 6528 |
 | United States | 6529 |
@@ -5044,14 +4531,6 @@ The list of servers for NordVPN is shown below:
 | United States | 6538 |
 | United States | 6539 |
 | United States | 6540 |
-| United States | 6541 |
-| United States | 6542 |
-| United States | 6543 |
-| United States | 6544 |
-| United States | 6545 |
-| United States | 6546 |
-| United States | 6547 |
-| United States | 6548 |
 | United States | 6549 |
 | United States | 6550 |
 | United States | 6551 |
@@ -5090,17 +4569,12 @@ The list of servers for NordVPN is shown below:
 | United States | 6584 |
 | United States | 6585 |
 | United States | 6586 |
-| United States | 6587 |
 | United States | 6588 |
 | United States | 6589 |
 | United States | 6590 |
 | United States | 6591 |
 | United States | 6592 |
 | United States | 6593 |
-| United States | 6594 |
-| United States | 6595 |
-| United States | 6596 |
-| United States | 6597 |
 | United States | 6598 |
 | United States | 6599 |
 | United States | 6600 |
@@ -5147,16 +4621,10 @@ The list of servers for NordVPN is shown below:
 | United States | 6642 |
 | United States | 6643 |
 | United States | 6644 |
-| United States | 6645 |
-| United States | 6646 |
 | United States | 6647 |
 | United States | 6648 |
 | United States | 6649 |
 | United States | 6650 |
-| United States | 6651 |
-| United States | 6652 |
-| United States | 6653 |
-| United States | 6654 |
 | United States | 6655 |
 | United States | 6656 |
 | United States | 6657 |
@@ -5189,12 +4657,12 @@ The list of servers for NordVPN is shown below:
 | United States | 6684 |
 | United States | 6685 |
 | United States | 6686 |
+| United States | 6687 |
 | United States | 6688 |
 | United States | 6689 |
 | United States | 6690 |
 | United States | 6691 |
 | United States | 6692 |
-| United States | 6693 |
 | United States | 6694 |
 | United States | 6695 |
 | United States | 6696 |
@@ -5298,18 +4766,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6795 |
 | United States | 6796 |
 | United States | 6797 |
-| United States | 6798 |
-| United States | 6799 |
-| United States | 6800 |
 | United States | 6801 |
-| United States | 6802 |
-| United States | 6803 |
-| United States | 6804 |
-| United States | 6805 |
-| United States | 6806 |
-| United States | 6807 |
-| United States | 6808 |
-| United States | 6809 |
 | United States | 6810 |
 | United States | 6811 |
 | United States | 6812 |
@@ -5369,11 +4826,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6866 |
 | United States | 6867 |
 | United States | 6868 |
-| United States | 6869 |
-| United States | 6870 |
-| United States | 6871 |
 | United States | 6873 |
-| United States | 6874 |
 | United States | 6875 |
 | United States | 6876 |
 | United States | 6877 |
@@ -5430,19 +4883,19 @@ The list of servers for NordVPN is shown below:
 | United States | 6929 |
 | United States | 6930 |
 | United States | 6931 |
-| United States | 6932 |
-| United States | 6933 |
-| United States | 6934 |
-| United States | 6935 |
-| United States | 6936 |
-| United States | 6937 |
-| United States | 6938 |
-| United States | 6939 |
-| United States | 6940 |
-| United States | 6941 |
 | United States | 6942 |
 | United States | 6943 |
+| United States | 6944 |
 | United States | 6945 |
+| United States | 6946 |
+| United States | 6947 |
+| United States | 6948 |
+| United States | 6949 |
+| United States | 6950 |
+| United States | 6951 |
+| United States | 6952 |
+| United States | 6953 |
+| United States | 6954 |
 | United States | 6955 |
 | United States | 6956 |
 | United States | 6957 |
@@ -5453,6 +4906,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6962 |
 | United States | 6963 |
 | United States | 6964 |
+| United States | 6965 |
 | United States | 6966 |
 | United States | 6967 |
 | United States | 6968 |
@@ -5470,6 +4924,7 @@ The list of servers for NordVPN is shown below:
 | United States | 6980 |
 | United States | 6981 |
 | United States | 6982 |
+| United States | 6983 |
 | United States | 6984 |
 | United States | 6985 |
 | United States | 6986 |
@@ -5495,20 +4950,384 @@ The list of servers for NordVPN is shown below:
 | United States | 8006 |
 | United States | 8007 |
 | United States | 8008 |
+| United States | 8009 |
+| United States | 8010 |
+| United States | 8011 |
+| United States | 8012 |
+| United States | 8013 |
+| United States | 8014 |
 | United States | 8015 |
 | United States | 8016 |
 | United States | 8017 |
 | United States | 8018 |
 | United States | 8019 |
 | United States | 8020 |
-| United States | 8021 |
-| United States | 8022 |
-| United States | 8023 |
-| United States | 8024 |
-| United States | 8025 |
-| United States | 8026 |
-| United States | 8027 |
-| Vietnam | 18 |
+| United States | 8028 |
+| United States | 8029 |
+| United States | 8030 |
+| United States | 8031 |
+| United States | 8032 |
+| United States | 8033 |
+| United States | 8034 |
+| United States | 8035 |
+| United States | 8036 |
+| United States | 8037 |
+| United States | 8038 |
+| United States | 8039 |
+| United States | 8040 |
+| United States | 8041 |
+| United States | 8042 |
+| United States | 8043 |
+| United States | 8044 |
+| United States | 8046 |
+| United States | 8047 |
+| United States | 8048 |
+| United States | 8049 |
+| United States | 8050 |
+| United States | 8051 |
+| United States | 8052 |
+| United States | 8053 |
+| United States | 8054 |
+| United States | 8055 |
+| United States | 8056 |
+| United States | 8057 |
+| United States | 8058 |
+| United States | 8059 |
+| United States | 8060 |
+| United States | 8061 |
+| United States | 8062 |
+| United States | 8063 |
+| United States | 8064 |
+| United States | 8065 |
+| United States | 8066 |
+| United States | 8067 |
+| United States | 8068 |
+| United States | 8069 |
+| United States | 8070 |
+| United States | 8071 |
+| United States | 8072 |
+| United States | 8073 |
+| United States | 8074 |
+| United States | 8075 |
+| United States | 8076 |
+| United States | 8077 |
+| United States | 8078 |
+| United States | 8079 |
+| United States | 8080 |
+| United States | 8081 |
+| United States | 8082 |
+| United States | 8083 |
+| United States | 8084 |
+| United States | 8085 |
+| United States | 8086 |
+| United States | 8087 |
+| United States | 8095 |
+| United States | 8096 |
+| United States | 8097 |
+| United States | 8098 |
+| United States | 8099 |
+| United States | 8100 |
+| United States | 8101 |
+| United States | 8102 |
+| United States | 8103 |
+| United States | 8104 |
+| United States | 8105 |
+| United States | 8106 |
+| United States | 8107 |
+| United States | 8108 |
+| United States | 8109 |
+| United States | 8110 |
+| United States | 8111 |
+| United States | 8112 |
+| United States | 8113 |
+| United States | 8114 |
+| United States | 8115 |
+| United States | 8116 |
+| United States | 8117 |
+| United States | 8118 |
+| United States | 8119 |
+| United States | 8120 |
+| United States | 8121 |
+| United States | 8122 |
+| United States | 8123 |
+| United States | 8124 |
+| United States | 8125 |
+| United States | 8126 |
+| United States | 8127 |
+| United States | 8128 |
+| United States | 8129 |
+| United States | 8130 |
+| United States | 8131 |
+| United States | 8132 |
+| United States | 8133 |
+| United States | 8134 |
+| United States | 8142 |
+| United States | 8143 |
+| United States | 8144 |
+| United States | 8162 |
+| United States | 8163 |
+| United States | 8164 |
+| United States | 8165 |
+| United States | 8166 |
+| United States | 8167 |
+| United States | 8168 |
+| United States | 8169 |
+| United States | 8170 |
+| United States | 8171 |
+| United States | 8172 |
+| United States | 8173 |
+| United States | 8174 |
+| United States | 8175 |
+| United States | 8176 |
+| United States | 8192 |
+| United States | 8193 |
+| United States | 8194 |
+| United States | 8195 |
+| United States | 8196 |
+| United States | 8197 |
+| United States | 8198 |
+| United States | 8199 |
+| United States | 8200 |
+| United States | 8201 |
+| United States | 8202 |
+| United States | 8203 |
+| United States | 8204 |
+| United States | 8205 |
+| United States | 8206 |
+| United States | 8207 |
+| United States | 8208 |
+| United States | 8209 |
+| United States | 8210 |
+| United States | 8211 |
+| United States | 8212 |
+| United States | 8213 |
+| United States | 8214 |
+| United States | 8215 |
+| United States | 8216 |
+| United States | 8217 |
+| United States | 8218 |
+| United States | 8219 |
+| United States | 8220 |
+| United States | 8221 |
+| United States | 8222 |
+| United States | 8223 |
+| United States | 8224 |
+| United States | 8225 |
+| United States | 8226 |
+| United States | 8227 |
+| United States | 8228 |
+| United States | 8229 |
+| United States | 8230 |
+| United States | 8231 |
+| United States | 8232 |
+| United States | 8233 |
+| United States | 8234 |
+| United States | 8235 |
+| United States | 8236 |
+| United States | 8237 |
+| United States | 8238 |
+| United States | 8239 |
+| United States | 8240 |
+| United States | 8241 |
+| United States | 8242 |
+| United States | 8243 |
+| United States | 8244 |
+| United States | 8245 |
+| United States | 8246 |
+| United States | 8247 |
+| United States | 8248 |
+| United States | 8249 |
+| United States | 8250 |
+| United States | 8251 |
+| United States | 8252 |
+| United States | 8253 |
+| United States | 8254 |
+| United States | 8255 |
+| United States | 8256 |
+| United States | 8257 |
+| United States | 8258 |
+| United States | 8259 |
+| United States | 8260 |
+| United States | 8261 |
+| United States | 8262 |
+| United States | 8263 |
+| United States | 8264 |
+| United States | 8265 |
+| United States | 8266 |
+| United States | 8267 |
+| United States | 8268 |
+| United States | 8269 |
+| United States | 8270 |
+| United States | 8271 |
+| United States | 8272 |
+| United States | 8273 |
+| United States | 8274 |
+| United States | 8275 |
+| United States | 8276 |
+| United States | 8277 |
+| United States | 8278 |
+| United States | 8279 |
+| United States | 8280 |
+| United States | 8281 |
+| United States | 8282 |
+| United States | 8283 |
+| United States | 8284 |
+| United States | 8285 |
+| United States | 8286 |
+| United States | 8287 |
+| United States | 8288 |
+| United States | 8289 |
+| United States | 8290 |
+| United States | 8291 |
+| United States | 8292 |
+| United States | 8293 |
+| United States | 8294 |
+| United States | 8295 |
+| United States | 8296 |
+| United States | 8297 |
+| United States | 8298 |
+| United States | 8299 |
+| United States | 8300 |
+| United States | 8301 |
+| United States | 8302 |
+| United States | 8303 |
+| United States | 8304 |
+| United States | 8305 |
+| United States | 8306 |
+| United States | 8307 |
+| United States | 8308 |
+| United States | 8309 |
+| United States | 8310 |
+| United States | 8311 |
+| United States | 8312 |
+| United States | 8313 |
+| United States | 8314 |
+| United States | 8315 |
+| United States | 8316 |
+| United States | 8317 |
+| United States | 8318 |
+| United States | 8319 |
+| United States | 8320 |
+| United States | 8321 |
+| United States | 8322 |
+| United States | 8323 |
+| United States | 8324 |
+| United States | 8325 |
+| United States | 8326 |
+| United States | 8327 |
+| United States | 8328 |
+| United States | 8329 |
+| United States | 8330 |
+| United States | 8331 |
+| United States | 8332 |
+| United States | 8333 |
+| United States | 8334 |
+| United States | 8335 |
+| United States | 8336 |
+| United States | 8337 |
+| United States | 8338 |
+| United States | 8339 |
+| United States | 8340 |
+| United States | 8346 |
+| United States | 8347 |
+| United States | 8348 |
+| United States | 8349 |
+| United States | 8350 |
+| United States | 8351 |
+| United States | 8352 |
+| United States | 8353 |
+| United States | 8354 |
+| United States | 8355 |
+| United States | 8356 |
+| United States | 8357 |
+| United States | 8358 |
+| United States | 8359 |
+| United States | 8360 |
+| United States | 8361 |
+| United States | 8362 |
+| United States | 8363 |
+| United States | 8364 |
+| United States | 8365 |
+| United States | 8366 |
+| United States | 8367 |
+| United States | 8368 |
+| United States | 8369 |
+| United States | 8370 |
+| United States | 8371 |
+| United States | 8372 |
+| United States | 8373 |
+| United States | 8374 |
+| United States | 8375 |
+| United States | 8376 |
+| United States | 8377 |
+| United States | 8378 |
+| United States | 8379 |
+| United States | 8380 |
+| United States | 8381 |
+| United States | 8382 |
+| United States | 8383 |
+| United States | 8384 |
+| United States | 8385 |
+| United States | 8386 |
+| United States | 8387 |
+| United States | 8388 |
+| United States | 8389 |
+| United States | 8390 |
+| United States | 8391 |
+| United States | 8392 |
+| United States | 8393 |
+| United States | 8394 |
+| United States | 8395 |
+| United States | 8396 |
+| United States | 8397 |
+| United States | 8398 |
+| United States | 8399 |
+| United States | 8400 |
+| United States | 8401 |
+| United States | 8402 |
+| United States | 8403 |
+| United States | 8404 |
+| United States | 8405 |
+| United States | 8406 |
+| United States | 8407 |
+| United States | 8408 |
+| United States | 8409 |
+| United States | 8410 |
+| United States | 8411 |
+| United States | 8412 |
+| United States | 8413 |
+| United States | 8414 |
+| United States | 8415 |
+| United States | 8416 |
+| United States | 8417 |
+| United States | 8418 |
+| United States | 8421 |
+| United States | 8422 |
+| United States | 8423 |
+| United States | 12 |
+| United States | 13 |
+| United States | 14 |
+| United States | 15 |
+| United States | 16 |
+| United States | 17 |
+| United States | 18 |
+| United States | 19 |
+| United States | 20 |
+| United States | 21 |
+| United States | 22 |
+| United States | 23 |
+| United States | 24 |
+| United States | 25 |
+| United States | 26 |
+| United States | 27 |
+| United States | 28 |
+| United States | 29 |
+| United States | 30 |
+| United States | 31 |
+| United States | 32 |
+| United States | 33 |
+| United States | 34 |
+| United States | 35 |
 | Vietnam | 19 |
 | Vietnam | 20 |
 | Vietnam | 21 |
@@ -5517,7 +5336,6 @@ The list of servers for NordVPN is shown below:
 | Vietnam | 24 |
 | Vietnam | 25 |
 | Vietnam | 26 |
-| Vietnam | 27 |
 | Vietnam | 28 |
 | Vietnam | 29 |
 | Vietnam | 30 |
