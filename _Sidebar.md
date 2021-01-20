@@ -17,6 +17,7 @@
 - [HTTP Control server](HTTP-Control-server)
 - Servers
   - [Cyberghost Servers](Cyberghost-Servers)
+  - [Mullvad Servers](Mullvad-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Windscribe Servers](Windscribe-Servers)
