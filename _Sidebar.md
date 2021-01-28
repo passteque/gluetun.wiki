@@ -18,6 +18,7 @@
 - Servers
   - [Cyberghost Servers](Cyberghost-Servers)
   - [Mullvad Servers](Mullvad-Servers)
+  - [Private Internet Access Servers](Private-Internet-Access-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Windscribe Servers](Windscribe-Servers)
