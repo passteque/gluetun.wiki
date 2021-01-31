@@ -27,6 +27,7 @@
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
     | `REGION` | | Comma separated list of [regions](Private-Internet-Access-Servers) | VPN server regions |
     | `PIA_ENCRYPTION` | `strong` | `normal`, `strong` | Encryption preset |
+    | `PORT` | | An acceptable port for PIA | Custom VPN port to use |
     | `PORT_FORWARDING` | `off` | `on`, `off` | Enable port forwarding on the VPN server |
     | `PORT_FORWARDING_STATUS_FILE` | `/tmp/gluetun/forwarded_port` | Any filepath | Filepath to store the forwarded port number |
 
