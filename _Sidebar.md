@@ -19,6 +19,7 @@
   - [Cyberghost Servers](Cyberghost-Servers)
   - [Fastestvpn Servers](Fastestvpn-Servers)
   - [Mullvad Servers](Mullvad-Servers)
+  - [Nordvpn Servers](Nordvpn-Servers)
   - [Private Internet Access Servers](Private-Internet-Access-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
