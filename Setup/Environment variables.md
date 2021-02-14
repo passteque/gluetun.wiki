@@ -120,6 +120,15 @@
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
     | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Privado-servers) | VPN server hostname |
 
+- FastestVPN
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | Comma separated list of [FastestVPN countries](Fastestvpn-Servers) | VPN server country |
+    | `SERVER_HOSTNAME` | | Comma separated list of [FastestVPN hostnames](Fastestvpn-Servers) | VPN server hostname |
+
 ## DNS over TLS
 
 None of the following values are required.
