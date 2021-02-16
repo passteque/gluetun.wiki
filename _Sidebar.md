@@ -23,6 +23,7 @@
   - [Private Internet Access Servers](Private-Internet-Access-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
+  - [Torguard Servers](Torguard-Servers)
   - [Windscribe Servers](Windscribe-Servers)
   - [Updating Servers](Updating-Servers)
 - Contributing

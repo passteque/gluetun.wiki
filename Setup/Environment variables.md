@@ -129,6 +129,16 @@
     | `COUNTRY` | | Comma separated list of [FastestVPN countries](Fastestvpn-Servers) | VPN server country |
     | `SERVER_HOSTNAME` | | Comma separated list of [FastestVPN hostnames](Fastestvpn-Servers) | VPN server hostname |
 
+- Torguard
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | Comma separated list of [Torguard countries](Torguard-Servers) | VPN server country |
+    | `CITY` | | Comma separated list of [Torguard cities](Torguard-Servers) | VPN server city, if any |
+    | `SERVER_HOSTNAME` | | Comma separated list of [Torguard hostnames](Torguard-Servers) | VPN server hostname |
+
 ## DNS over TLS
 
 None of the following values are required.
