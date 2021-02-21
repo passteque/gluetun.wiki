@@ -139,6 +139,16 @@
     | `CITY` | | Comma separated list of [Torguard cities](Torguard-Servers) | VPN server city, if any |
     | `SERVER_HOSTNAME` | | Comma separated list of [Torguard hostnames](Torguard-Servers) | VPN server hostname |
 
+- Privatevpn
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | Comma separated list of [Privatevpn countries](Privatevpn-Servers) | VPN server country |
+    | `CITY` | | Comma separated list of [Privatevpn cities](Privatevpn-Servers) | VPN server city |
+    | `SERVER_HOSTNAME` | | Comma separated list of [Privatevpn hostnames](Privatevpn-Servers) | VPN server hostname |
+
 ## DNS over TLS
 
 None of the following values are required.

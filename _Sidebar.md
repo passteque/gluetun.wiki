@@ -22,6 +22,7 @@
   - [Nordvpn Servers](Nordvpn-Servers)
   - [Privado Servers](Privado-Servers)
   - [Private Internet Access Servers](Private-Internet-Access-Servers)
+  - [PrivateVPN Servers](Privatevpn-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Torguard Servers](Torguard-Servers)
