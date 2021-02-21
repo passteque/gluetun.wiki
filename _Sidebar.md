@@ -20,6 +20,7 @@
   - [Fastestvpn Servers](Fastestvpn-Servers)
   - [Mullvad Servers](Mullvad-Servers)
   - [Nordvpn Servers](Nordvpn-Servers)
+  - [Privado Servers](Privado-Servers)
   - [Private Internet Access Servers](Private-Internet-Access-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
