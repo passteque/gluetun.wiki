@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.nordvpn)
+
 The list of servers for NordVPN is shown below:
 
 | Region | Server number |

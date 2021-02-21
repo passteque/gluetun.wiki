@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.windscribe)
+
 The list of servers for Windscribe is shown below:
 
 | Region | City | Hostname |

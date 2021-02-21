@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.purevpn)
+
 The list of servers for PureVPN is shown below:
 
 | Country | Region | City |

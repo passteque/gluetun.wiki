@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.privado)
+
 The list of servers for Privado is shown below:
 
 | Hostname |

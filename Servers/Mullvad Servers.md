@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.mullvad)
+
 The list of servers for Mullvad is shown below:
 
 | Country | City | ISP | Owned |

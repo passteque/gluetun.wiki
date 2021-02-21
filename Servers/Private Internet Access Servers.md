@@ -1,3 +1,5 @@
+![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.servers.pia)
+
 The list of servers for Private Internet Access is shown below:
 
 | Region | Port forwarding available |
