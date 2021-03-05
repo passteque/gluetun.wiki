@@ -149,6 +149,17 @@
     | `CITY` | | Comma separated list of [Privatevpn cities](Privatevpn-Servers) | VPN server city |
     | `SERVER_HOSTNAME` | | Comma separated list of [Privatevpn hostnames](Privatevpn-Servers) | VPN server hostname |
 
+- HideMyAss
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | Comma separated list of [HideMyAss countries](HideMyAss-Servers) | VPN server country |
+    | `REGION` | | Comma separated list of [HideMyAss regions](HideMyAss-Servers) | VPN server region |
+    | `CITY` | | Comma separated list of [HideMyAss cities](HideMyAss-Servers) | VPN server city |
+    | `SERVER_HOSTNAME` | | Comma separated list of [HideMyAss hostnames](HideMyAss-Servers) | VPN server hostname |
+
 ## DNS over TLS
 
 None of the following values are required.

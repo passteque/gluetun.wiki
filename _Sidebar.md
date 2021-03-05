@@ -18,6 +18,7 @@
 - Servers
   - [Cyberghost Servers](Cyberghost-Servers)
   - [Fastestvpn Servers](Fastestvpn-Servers)
+  - [HideMyAss Servers](HideMyAss-Servers)
   - [Mullvad Servers](Mullvad-Servers)
   - [Nordvpn Servers](Nordvpn-Servers)
   - [Privado Servers](Privado-Servers)
