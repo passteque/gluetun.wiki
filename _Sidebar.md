@@ -9,6 +9,7 @@
   - [Connect to gluetun](Connect-to-gluetun)
   - [Port forwarding](Port-forwarding)
   - [Advanced setup](Advanced-setup)
+  - [Openvpn file](Openvpn-file)
 - FAQ
   - [Docker image tags](Docker-image-tags)
   - [Openvpn](Openvpn)
