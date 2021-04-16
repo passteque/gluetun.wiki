@@ -6,7 +6,7 @@
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `VPNSP` | `private internet access` | `private internet access`, `mullvad`, `windscribe`, `surfshark`, `vyprvpn`, `nordvpn`, `purevpn`, `privado` | VPN Service Provider |
+| 🏁 `VPNSP` | `private internet access` | `private internet access`, `mullvad`, `windscribe`, `surfshark`, `vyprvpn`, `nordvpn`, `purevpn`, `privado`, `protonvpn` | VPN Service Provider |
 | `PUBLICIP_FILE` | `/tmp/gluetun/ip` | Any filepath | Filepath to store the public IP address assigned |
 | `PROTOCOL` | `udp` | `udp` or `tcp` | Network protocol to use |
 | `OPENVPN_VERBOSITY` | `1` | `0` to `6` | Openvpn verbosity level |
@@ -159,6 +159,19 @@
     | `REGION` | | Comma separated list of [HideMyAss regions](HideMyAss-Servers) | VPN server region |
     | `CITY` | | Comma separated list of [HideMyAss cities](HideMyAss-Servers) | VPN server city |
     | `SERVER_HOSTNAME` | | Comma separated list of [HideMyAss hostnames](HideMyAss-Servers) | VPN server hostname |
+
+- Protonvpn
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | | Comma separated list of [countries](Protonvpn-Servers) to choose the VPN server |
+    | `REGION` | | | Comma separated list of [regions](Protonvpn-Servers) to choose the VPN server |
+    | `CITY` | | | Comma separated list of [cities](Protonvpn-Servers) to choose the VPN server |
+    | `SERVER_NAME` | | | Comma separated list of [server names](Protonvpn-Servers) to choose the VPN server |
+    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Protonvpn-Servers) to choose the VPN server |
+    | `PORT` | `1194` for UDP and `443` for TCP | For TCP: `443`, `5995` or `8443`; for UDP: `80`, `443`, `1194`, `4569`, `5060` | Custom VPN port to use |
 
 ## DNS over TLS
 

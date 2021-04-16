@@ -26,6 +26,7 @@
   - [Privado Servers](Privado-Servers)
   - [Private Internet Access Servers](Private-Internet-Access-Servers)
   - [PrivateVPN Servers](Privatevpn-Servers)
+  - [Protonvpn Servers](Protonvpn-Servers)
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Torguard Servers](Torguard-Servers)
