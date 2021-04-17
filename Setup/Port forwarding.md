@@ -22,6 +22,12 @@ Therefore, you only need to allow these ports through the firewall by setting th
 
 💡 [Using Deluge?](#Deluge)
 
+## Windscribe
+
+1. Follow the [Windscribe instructions](https://windscribe.com/support/article/37/what-is-ephemeral-port-forwarding-and-how-to-use-it)
+1. In your container configuration, set `FIREWALL_VPN_INPUT_PORTS` to the port you have been assigned, e.g. `FIREWALL_VPN_INPUT_PORTS=8099`
+1. Start/Restart the container and it should be ready
+
 ## Other VPN providers
 
 Some of the VPN providers also support VPN server side port forwarding such as Mullvad and VyprVPN, but the port setup is usually done through their UI or all ports are forwarded.
