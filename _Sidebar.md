@@ -17,7 +17,8 @@
   - [Mullvad](Mullvad)
   - [Raspberry Pi](Raspberry-Pi)
 - [HTTP Control server](HTTP-Control-server)
-- Servers
+- [Servers](Servers-Readme)
+  - [Servers Readme](Servers-Readme)
   - [Cyberghost Servers](Cyberghost-Servers)
   - [Fastestvpn Servers](Fastestvpn-Servers)
   - [HideMyAss Servers](HideMyAss-Servers)
