@@ -38,6 +38,7 @@
     | 🏁 `OPENVPN_USER` | | | Your user ID |
     | `COUNTRY` | | Comma separated list of [countries](Mullvad-Servers) | VPN server country |
     | `CITY` | | Comma separated list of [cities](Mullvad-Servers) | VPN server city |
+    | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Mullvad-Servers) | Server hostname(s) |
     | `ISP` | | Comma separated list of [ISPs](Mullvad-Servers) | VPN server ISP |
     | `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
     | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad. Note that `no` includes all servers |
