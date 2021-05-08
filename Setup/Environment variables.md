@@ -74,6 +74,7 @@
     | 🏁 | | | **See additional setup steps below** |
     | `REGION` | | Comma separated list of [Cyberghost regions](Cyberghost-Servers) | VPN server region(s) |
     | `CYBERGHOST_GROUP` | `Premium UDP Europe` | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
+    | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Cyberghost-Servers) | Server hostname(s) |
 
     **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secrets](#Docker-secrets) `openvpn_clientkey` and `openvpn_clientcrt`.
 
