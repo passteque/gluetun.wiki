@@ -122,6 +122,9 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `REGION` | | Comma separated list of [Privado regions](Privado-Servers) | VPN server region |
+    | `COUNTRY` | | Comma separated list of [Privado countries](Privado-Servers) | VPN server country |
+    | `CITY` | | Comma separated list of [Privado cities](Privado-Servers) | VPN server city |
     | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Privado-servers) | VPN server hostname |
 
 - FastestVPN
