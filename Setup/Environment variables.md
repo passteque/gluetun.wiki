@@ -67,6 +67,7 @@
     | 🏁 `OPENVPN_USER` | | | Your **service** username, found at the bottom of the [manual setup page](https://account.surfshark.com/setup/manual) |
     | 🏁 `OPENVPN_PASSWORD` | | | Your **service** password |
     | `REGION` | | Comma separated list of [Surfshark regions](Surfshark-Servers) | VPN server region |
+    | `SERVER_HOSTNAME` | | Comma separated list of [Surfshark hostnames](Surfshark-Servers) to choose the VPN server | VPN server hostname |
 
 - Cyberghost
 
