@@ -117,6 +117,7 @@
     | `REGION` | | Comma separated list of [PureVPN regions](Purevpn-Servers) | VPN server region |
     | `COUNTRY` | | Comma separated list of [PureVPN countries](Purevpn-Servers) | VPN server country |
     | `CITY` | | Comma separated list of [PureVPN cities](Purevpn-Servers) | VPN server city |
+    | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Purevpn-servers) | VPN server hostname |
 
 - Privado
 
