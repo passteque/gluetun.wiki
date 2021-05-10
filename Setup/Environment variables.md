@@ -94,7 +94,8 @@
     | --- | --- | --- | --- |
     | 🏁 `OPENVPN_USER` | | | Your username |
     | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [VyprVPN regions](https://www.vyprvpn.com/server-locations) | VPN server region(s) |
+    | `REGION` | | Comma separated list of [VyprVPN regions](Vyprvpn-Servers) | VPN server region(s) |
+    | `SERVER_HOSTNAME` | | Comma separated list of [VyprVPN hostnames](Vyprvpn-Servers) | VPN server hostname(s) |
 
     💡 [VPN port forwarding](Port-forwarding#VyprVPN)
 
