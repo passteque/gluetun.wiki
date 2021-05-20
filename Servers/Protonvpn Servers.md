@@ -8,7 +8,7 @@ Note 2: Every country, region and city are **exit** locations and not entry
 The list of servers for Protonvpn is shown below:
 
 | Country | Region | City | Server name | Server hostname |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Argentina | | | CH-AR#1 | ch-ar-01a.protonvpn.com |
 | Argentina | | | SE-AR#1 | se-ar-01a.protonvpn.com |
 | Argentina | | Buenos Aires | AR#1 | ar-01.protonvpn.com |
