@@ -6,7 +6,7 @@
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `VPNSP` | `cyberghost`, `fastestvpn`, `hidemyass`, `mullvad`, `nordvpn`, `privado`, `pia`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `vyprvpn`, `windscribe` | VPN Service Provider |
+| 🏁 `VPNSP` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `pia`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `vyprvpn`, `windscribe` | VPN Service Provider |
 | `PUBLICIP_FILE` | `/tmp/gluetun/ip` | Any filepath | Filepath to store the public IP address assigned |
 | `PROTOCOL` | `udp` | `udp` or `tcp` | Network protocol to use |
 | `OPENVPN_VERBOSITY` | `1` | `0` to `6` | Openvpn verbosity level |
@@ -171,6 +171,16 @@
     | `REGION` | | Comma separated list of [HideMyAss regions](HideMyAss-Servers) | VPN server region |
     | `CITY` | | Comma separated list of [HideMyAss cities](HideMyAss-Servers) | VPN server city |
     | `SERVER_HOSTNAME` | | Comma separated list of [HideMyAss hostnames](HideMyAss-Servers) | VPN server hostname |
+
+- Ivpn
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 `OPENVPN_USER` | | | Your username |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | `COUNTRY` | | Comma separated list of [Ivpn countries](Ivpn-Servers) | VPN server country |
+    | `CITY` | | Comma separated list of [Ivpn cities](Ivpn-Servers) | VPN server city |
+    | `SERVER_HOSTNAME` | | Comma separated list of [Ivpn hostnames](Ivpn-Servers) | VPN server hostname |
 
 - Protonvpn
 
