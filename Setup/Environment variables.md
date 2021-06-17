@@ -81,12 +81,12 @@
     | `CYBERGHOST_GROUP` | `Premium UDP Europe` | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
     | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Cyberghost-Servers) | Server hostname(s) |
 
-    **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secrets](#Docker-secrets) `openvpn_clientkey` and `openvpn_clientcrt`.
+    **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secrets](Docker-secrets) `openvpn_clientkey` and `openvpn_clientcrt`.
 
     Otherwise, bind mount your `client.key` and `client.crt` files with, for example:
 
     ```sh
-      - v /yourpath/client.key:/gluetun/client.key:ro -v /yourpath/client.crt:/gluetun/client.crt:ro
+      -v /yourpath/client.key:/gluetun/client.key:ro -v /yourpath/client.crt:/gluetun/client.crt:ro
     ```
 
 - Vyprvpn
