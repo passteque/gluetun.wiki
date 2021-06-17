@@ -32,6 +32,7 @@
   - [PureVPN Servers](Purevpn-Servers)
   - [Surfshark Servers](Surfshark-Servers)
   - [Torguard Servers](Torguard-Servers)
+  - [VPN Unlimited Servers](VPN-Unlimited-Servers)
   - [VyprVPN Servers](Vyprvpn-Servers)
   - [Windscribe Servers](Windscribe-Servers)
   - [Updating Servers](Updating-Servers)

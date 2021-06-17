@@ -6,7 +6,7 @@
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `VPNSP` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `pia`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `vyprvpn`, `windscribe` | VPN Service Provider |
+| 🏁 `VPNSP` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `pia`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `"vpn unlimited"`, `vyprvpn`, `windscribe` | VPN Service Provider |
 | `PUBLICIP_FILE` | `/tmp/gluetun/ip` | Any filepath | Filepath to store the public IP address assigned |
 | `PROTOCOL` | `udp` | `udp` or `tcp` | Network protocol to use |
 | `OPENVPN_VERSION` | `2.5` | `2.4` or `2.5` | Set the OpenVPN version to run |
@@ -196,6 +196,26 @@
     | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Protonvpn-Servers) to choose the VPN server |
     | `PORT` | `1194` for UDP and `443` for TCP | For TCP: `443`, `5995` or `8443`; for UDP: `80`, `443`, `1194`, `4569`, `5060` | Custom VPN port to use |
     | `FREE_ONLY` | `off` | `on` or `off` | Only use free tier servers |
+
+- VPN Unlimited (KeepSolid)
+
+    | Variable | Default | Choices | Description |
+    | --- | --- | --- | --- |
+    | 🏁 | | | **See additional setup steps below** |
+    | `COUNTRY` | | | Comma separated list of [countries](VPN-Unlimited-Servers) to choose the VPN server |
+    | `REGION` | | | Comma separated list of [regions](VPN-Unlimited-Servers) to choose the VPN server |
+    | `CITY` | | | Comma separated list of [cities](VPN-Unlimited-Servers) to choose the VPN server |
+    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](VPN-Unlimited-Servers) to choose the VPN server |
+
+    You need to have your Openvpn private key file accessible to Gluetun (starting with `<key>-----BEGIN PRIVATE KEY-----` and ending with `-----END PRIVATE KEY-----</key>`).
+
+    **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secret](Docker-secrets) `openvpn_clientkey`.
+
+    Otherwise, bind mount your `client.key` file with, for example:
+
+    ```sh
+      -v /yourpath/client.key:/gluetun/client.key:ro
+    ```
 
 ## DNS over TLS
 
