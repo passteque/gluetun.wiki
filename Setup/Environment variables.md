@@ -81,13 +81,7 @@
     | `CYBERGHOST_GROUP` | `Premium UDP Europe` | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
     | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Cyberghost-Servers) | Server hostname(s) |
 
-    **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secrets](Docker-secrets) `openvpn_clientkey` and `openvpn_clientcrt`.
-
-    Otherwise, bind mount your `client.key` and `client.crt` files with, for example:
-
-    ```sh
-      -v /yourpath/client.key:/gluetun/client.key:ro -v /yourpath/client.crt:/gluetun/client.crt:ro
-    ```
+    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
 
 - Vyprvpn
 
@@ -207,15 +201,7 @@
     | `CITY` | | | Comma separated list of [cities](VPN-Unlimited-Servers) to choose the VPN server |
     | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](VPN-Unlimited-Servers) to choose the VPN server |
 
-    You need to have your Openvpn private key file accessible to Gluetun (starting with `<key>-----BEGIN PRIVATE KEY-----` and ending with `-----END PRIVATE KEY-----</key>`).
-
-    **Additional setup steps**: If you use docker Swarm or docker-compose, you should use the [Docker secret](Docker-secrets) `openvpn_clientkey`.
-
-    Otherwise, bind mount your `client.key` file with, for example:
-
-    ```sh
-      -v /yourpath/client.key:/gluetun/client.key:ro
-    ```
+    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key)
 
 ## DNS over TLS
 

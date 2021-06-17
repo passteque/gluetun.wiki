@@ -12,7 +12,7 @@ The following secrets can be used:
 - `httpproxy_password`
 - `shadowsocks_password`
 
-By default, `openvpn_user` and `openvpn_password` are set in [docker-compose.yml](docker-compose.yml)
-
 Note that you can change the secret file path in the container by changing the environment variable in the form `<capitalizedSecretName>_SECRETFILE`.
 For example, `OPENVPN_PASSWORD_SECRETFILE` defaults to `/run/secrets/openvpn_password` which you can change.
+
+💁 This is really more of an option than a necessity, since all these sensitive inputs are read by gluetun and then written as files in the container, and gluetun already takes care of unsetting sensitive environment variables like `OPENVPN_USER` at start. It might be however useful in more advanced setup using Kubernetes for example.

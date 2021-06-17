@@ -3,13 +3,15 @@
 - [Home](/)
 - Setup
   - [Environment variables](Environment-variables)
-  - [Docker secrets](Docker-secrets)
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
   - [Port forwarding](Port-forwarding)
   - [Advanced setup](Advanced-setup)
   - [Openvpn file](Openvpn-file)
+  - [Client key](Client-key)
+  - [Client certificate](Client-certificate)
+  - [Docker secrets](Docker-secrets)
 - FAQ
   - [Docker image tags](Docker-image-tags)
   - [Openvpn](Openvpn)
