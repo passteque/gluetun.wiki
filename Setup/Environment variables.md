@@ -201,7 +201,7 @@
     | `CITY` | | | Comma separated list of [cities](VPN-Unlimited-Servers) to choose the VPN server |
     | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](VPN-Unlimited-Servers) to choose the VPN server |
 
-    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key)
+    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
 
 ## DNS over TLS
 
