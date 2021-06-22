@@ -3,6 +3,7 @@
 - [Home](/)
 - Setup
   - [Environment variables](Environment-variables)
+  - [32 bit setup](32-bit-setup)
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
