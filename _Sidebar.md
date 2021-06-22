@@ -13,6 +13,7 @@
   - [Client certificate](Client-certificate)
   - [Docker secrets](Docker-secrets)
 - FAQ
+  - [Explanations](Explanations)
   - [Docker image tags](Docker-image-tags)
   - [Openvpn](Openvpn)
   - [Portainer](Portainer)
