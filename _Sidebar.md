@@ -1,6 +1,6 @@
 # Table of content
 
-- [Home](/)
+- [Home](https://github.com/qdm12/gluetun/wiki)
 - Setup
   - [Environment variables](Environment-variables)
   - [32 bit setup](32-bit-setup)
