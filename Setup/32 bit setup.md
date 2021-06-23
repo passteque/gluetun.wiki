@@ -37,8 +37,6 @@ For Raspberry Pis running 32 bit operating systems (such as Raspbian), you can e
     rm /tmp/libseccomp2.deb
     sudo apt list libseccomp2
     # should show 2.5.1-1
-    scmp_sys_resolver -a arm clock_gettime64
-    # should return 403 to indicate success
     ```
 
 You can now restart gluetun and it should be working.
@@ -82,13 +80,6 @@ For x86 Debian operating systems, you can either:
     rm /tmp/libseccomp2.deb
     sudo apt list libseccomp2
     # should show 2.5.1-1
-    ```
-
-    Finally, test it works by running:
-
-    ```sh
-    scmp_sys_resolver -a x86 clock_gettime64
-    # should return 403 to indicate success
     ```
 
 You can now restart gluetun and it should be working.
