@@ -42,5 +42,5 @@
   - [Updating Servers](Updating-Servers)
 - Contributing
   - [Contribute](Contribute)
-  - [Developement](Developement)
+  - [Development](Development)
 - [More information](More-information)
