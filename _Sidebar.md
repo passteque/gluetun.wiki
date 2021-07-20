@@ -7,6 +7,7 @@
   - [Synology setup](Synology-setup)
   - [Test your setup](Test-your-setup)
   - [Connect to gluetun](Connect-to-gluetun)
+  - [Port mapping](Port-mapping)
   - [Port forwarding](Port-forwarding)
   - [Advanced setup](Advanced-setup)
   - [Openvpn file](Openvpn-file)

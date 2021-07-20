@@ -1,6 +1,6 @@
 ![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.setup.port-forwarding)
 
-⚠️ This is about VPN server side port forwarding and not port publishing for your Gluetun setup using Docker.
+⚠️ This is about VPN server side port forwarding and not port publishing for your Gluetun setup using Docker. If you are looking for port publishing, check [this page](Port-mapping) out.
 
 ## Private Internet Access
 

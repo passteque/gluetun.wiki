@@ -2,7 +2,7 @@
 
 There are various ways to connect a container or device to Gluetun, as described below.
 
-💡 If you are connecting containers to Gluetun's network stack, you might want to also check the section on how to [access ports of containers connected to Gluetun](#Access-ports-of-containers-connected-to-Gluetun)
+💡 If you are connecting containers to Gluetun's network stack, you might want to also check the [Port mapping page](Port-mapping) to know how to access ports of containers connected to Gluetun.
 
 ## Container in the same docker-compose.yml
 
@@ -48,38 +48,3 @@ This is useful for some clients such as Chrome, Firefox or Kodi.
     - Use the password you have set with `SHADOWSOCKS_PASSWORD`
     - Choose the encryption method/algorithm to the method you specified in `SHADOWSOCKS_METHOD`
 1. If you set `SHADOWSOCKS_LOG` to `on`, (a lot) more information will be logged in the Docker logs
-
-## Access ports of containers connected to Gluetun
-
-### General case
-
-In example, to access port `8000` of container `xyz`  and `9000` of container `abc` connected to Gluetun, publish ports `8000` and `9000` for the Gluetun container and access them as you would with any other container
-
-### Containers in the same docker-compose.yml
-
-In example, to access port `8000` of container `xyz`  and `9000` of container `abc` connected to Gluetun, publish port `8000` and `9000` for the Gluetun container.
-The docker-compose.yml file would look like:
-
-```yml
-version: "3.7"
-services:
-  gluetun:
-    image: qmcgaw/gluetun
-    container_name: gluetun
-    cap_add:
-      - NET_ADMIN
-    environment:
-      - OPENVPN_USER=js89ds7
-      - OPENVPN_PASSWORD=8fd9s239G
-    ports:
-      - 8000:8000/tcp
-      - 9000:9000/tcp
-  abc:
-    image: abc
-    container_name: abc
-    network_mode: "service:gluetun"
-  xyz:
-    image: xyz
-    container_name: xyz
-    network_mode: "service:gluetun"
-```
