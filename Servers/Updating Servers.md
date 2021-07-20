@@ -28,7 +28,7 @@ docker run -it --rm qmcgaw/gluetun update -help
 To update your servers.json file with, for example `mullvad`, use:
 
 ```sh
-docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -file -mullvad
+docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -enduser -mullvad
 ```
 
 Note that this operation is very quick 🚀 for some providers (`pia`, `mullvad`, `nordvpn`, ...) and very slow 🐢 for other providers (`cyberghost`, `windscribe`, ...).
