@@ -12,7 +12,7 @@ It also contains [a document describing how to update your server information lo
 ⚠️ The servers information in the Wiki might get outdated, so you have the following options to obtain up to date information:
 
 1. [Try environment variables](Try-environment-variables)
-1. [Check the source](Check-the-source)
+1. [Check the repository servers.json](Check-the-repository-servers.json)
 1. [Check your servers.json](Check-your-servers.json)
 
 #### Try environment variables
@@ -30,25 +30,13 @@ ERROR environment variable "CITY": invalid values found: value "dummy" at positi
 INFO Shutdown successful
 ```
 
-#### Check the source
+#### Check the repository servers.json
 
-There is an `internal/constants` directory containing coded server information for each VPN service provider.
+There is a [`internal/constants/servers.json`](https://raw.githubusercontent.com/qdm12/gluetun/master/internal/constants/servers.json) file containing all the server information for each VPN service provider in JSON format.
 
-For example there is [`internal/constants/mullvad.go`](https://github.com/qdm12/gluetun/blob/master/internal/constants/mullvad.go) containing server information for Mullvad.
-
-```go
-func MullvadServers() []models.MullvadServer {
-	return []models.MullvadServer{
-		{Country: "Albania", City: "Tirana", ISP: "iRegister", Owned: false, IPs: []net.IP{{31, 171, 154, 210}}, IPsV6: []net.IP{{0x2a, 0x4, 0x27, 0xc0, 0xff, 0xff, 0xff, 0xff, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1f}}},
-    // ...
-    // ...
-		{Country: "United Arab Emirates", City: "Dubai", ISP: "M247", Owned: false, IPs: []net.IP{{45, 9, 249, 34}}, IPsV6: []net.IP{{0x20, 0x1, 0xa, 0xc8, 0x0, 0x81, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1f}}},
-	}
-}
-```
-
-- For the latest image `qmcgaw/gluetun`, you can check the master branch in [its constants directory](https://github.com/qdm12/gluetun/tree/master/internal/constants)
-- For tagged images `qmcgaw/gluetun:v3.x.x`, you can check the constants directory in the corresponding tree for example at [github.com/qdm12/gluetun/tree/v3.17.0/internal/constants](https://github.com/qdm12/gluetun/tree/v3.17.0/internal/constants) for release image tag `v3.17.0`
+- For the latest image `qmcgaw/gluetun`, you can check the [master branch servers.json](https://raw.githubusercontent.com/qdm12/gluetun/master/internal/constants/servers.json)
+- For tagged images `qmcgaw/gluetun:v3.x.x` after `v3.20.0`, you can check the servers.json in the corresponding tree. For example at [raw.githubusercontent.com/qdm12/gluetun/v3.20.0/internal/constants/servers.json](https://raw.githubusercontent.com/qdm12/gluetun/v3.20.0/internal/constants/servers.json) for release image tag `v3.21.0`
+- For tagged images `qmcgaw/gluetun:v3.x.x` before `v3.21.0`, you can check the Go files in the constants directory in the corresponding tree for example at [github.com/qdm12/gluetun/tree/v3.17.0/internal/constants](https://github.com/qdm12/gluetun/tree/v3.20.0/internal/constants/servers.json) for release image tag `v3.17.0`
 
 ⚠️ Note that if you update the server information yourself more recently than the server information in the source code, this approach does not work and your `servers.json` file takes precedence. See the section below in this case.
 
