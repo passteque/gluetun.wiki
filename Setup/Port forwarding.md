@@ -2,7 +2,13 @@
 
 ⚠️ This is about VPN server side port forwarding and not port publishing for your Gluetun setup using Docker. If you are looking for port publishing, check [this page](Port-mapping) out.
 
-## Private Internet Access
+## Providers
+
+⚠️ not all VPN providers support VPN server side port forwarding.
+
+### Private Internet Access
+
+⚠️ port forwarding with PIA is not really working for some reason. This is not a gluetun issue, but a PIA one. It seems to only work for port forwarding for torrenting applications, not sure why, maybe they run deep packet inspection on the forwarded port.
 
 When `PORT_FORWARDING=on`, a port will be forwarded on the VPN server side and written to the file specified by `PORT_FORWARDING_STATUS_FILE=/tmp/gluetun/forwarded_port`.
 
@@ -12,29 +18,32 @@ You will keep the same forwarded port for 60 days as long as you bind mount the 
 
 You can also use the [HTTP control server](HTTP-Control-server#OpenVPN) to get the port forwarded.
 
-💡 [Using Deluge?](#Deluge)
+### VyprVPN
 
-## VyprVPN
+By default, VyprVPN does not forward any port.
 
-VyprVPN forwards all ports to your machine when you connect to them.
+You need to disable the NAT firewall in the Manage services section of your account at [account.vyprvpn.com](https://account.vyprvpn.com/) ([source](https://support.vyprvpn.com/hc/en-us/articles/360039668472-Does-VyprVPN-support-Port-Forwarding-)).
 
-Therefore, you only need to allow these ports through the firewall by setting the ports you need in `FIREWALL_VPN_INPUT_PORTS`. For example `FIREWALL_VPN_INPUT_PORTS=8000,9000`.
+All the ports will then be forwarded to you, so it's like you are running alone on the VPN server.
 
-💡 [Using Deluge?](#Deluge)
+Therefore, you only need to allow these ports through the gluetun firewall by setting the ports you need in `FIREWALL_VPN_INPUT_PORTS`.
+For example `FIREWALL_VPN_INPUT_PORTS=8000,9000`.
 
-## Windscribe
+### Windscribe
 
 1. Follow the [Windscribe instructions](https://windscribe.com/support/article/37/what-is-ephemeral-port-forwarding-and-how-to-use-it)
 1. In your container configuration, set `FIREWALL_VPN_INPUT_PORTS` to the port you have been assigned, e.g. `FIREWALL_VPN_INPUT_PORTS=8099`
 1. Start/Restart the container and it should be ready
 
-## Other VPN providers
+### Mullvad
 
-Some of the VPN providers also support VPN server side port forwarding such as Mullvad and VyprVPN, but the port setup is usually done through their UI or all ports are forwarded.
+1. Assign a port to be forwarded through their web user interface
+1. In your container configuration, set `FIREWALL_VPN_INPUT_PORTS` to the port you have been assigned, e.g. `FIREWALL_VPN_INPUT_PORTS=8099`
+1. Start/Restart the container and it should be ready
 
-You have however to set the environment variable `FIREWALL_VPN_INPUT_PORTS` to the ports you want to be accessible from the VPN incoming traffic. For example `FIREWALL_VPN_INPUT_PORTS=2000,8080`.
+### Other
 
-💡 [Using Deluge?](#Deluge)
+I am not aware, feel free to create a Github issue or discussion so I can document it here!
 
 ## Deluge
 
