@@ -21,6 +21,7 @@
   - [Portainer](Portainer)
   - [Mullvad](Mullvad)
   - [Raspberry Pi](Raspberry-Pi)
+  - [Bandwidth speeds](Bandwidth-speeds)
 - [HTTP Control server](HTTP-Control-server)
 - [Servers](Servers-Readme)
   - [Servers Readme](Servers-Readme)
