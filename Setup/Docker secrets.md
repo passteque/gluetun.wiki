@@ -8,7 +8,7 @@ The following secrets can be used:
 - `openvpn_password`
 - `openvpn_clientkey`
 - `openvpn_clientcrt`
-- `httpproxy_username`
+- `httpproxy_user`
 - `httpproxy_password`
 - `shadowsocks_password`
 
