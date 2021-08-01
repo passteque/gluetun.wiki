@@ -48,3 +48,10 @@ This is useful for some clients such as Chrome, Firefox or Kodi.
     - Use the password you have set with `SHADOWSOCKS_PASSWORD`
     - Choose the encryption method/algorithm to the method you specified in `SHADOWSOCKS_METHOD`
 1. If you set `SHADOWSOCKS_LOG` to `on`, (a lot) more information will be logged in the Docker logs
+
+## Access your LAN through Gluetun
+
+You first need to set your LAN CIDR in `FIREWALL_OUTBOUND_SUBNETS`.
+For example with `-e FIREWALL_OUTBOUND_SUBNETS=192.168.1.0/24`.
+
+You can then use any of the proxy servers built-in Gluetun (such as Shadowsocks) to access your LAN.
