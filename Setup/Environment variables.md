@@ -55,8 +55,8 @@
 
     | Variable | Default | Choices | Description |
     | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
+    | 🏁 `OPENVPN_USER` | | | Your username (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
+    | 🏁 `OPENVPN_PASSWORD` | | | Your password (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
     | `REGION` | | | Comma separated list of [regions](Windscribe-Servers) to choose the VPN server |
     | `CITY` | | | Comma separated list of [cities](Windscribe-Servers) to choose the VPN server |
     | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Windscribe-Servers) to choose the VPN server |
