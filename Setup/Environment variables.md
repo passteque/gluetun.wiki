@@ -6,7 +6,7 @@
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `VPNSP` | `private internet access` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `"vpn unlimited"`, `vyprvpn`, `windscribe` | VPN Service Provider |
+| 🏁 `VPNSP` | `private internet access` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `"vpn unlimited"`, `vyprvpn`, `windscribe` | VPN Service Provider. 💁 Note this is more restricted if you use Wireguard |
 | `VPN_TYPE` | `openvpn` | `openvpn` or `wireguard` | VPN type to connect to the VPN server |
 | `PUBLICIP_FILE` | `/tmp/gluetun/ip` | Any filepath | Filepath to store the public IP address assigned |
 
@@ -26,6 +26,18 @@
 | `OPENVPN_MSSFIX` | `0` | `0` to `9999` | Set the MSS fix parameter. Set to `0` to use the defaults. |
 | `OPENVPN_INTERFACE` | `tun0` | Any interface name | Specify a custom network interface name to use |
 
+### Wireguard
+
+Note Wireguard is only supported for some VPN service providers.
+More Wireguard variables are available depending on the VPN service provider.
+The common Wireguard variables are described below.
+
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| `WIREGUARD_PRESHARED_KEY` | | 32 bytes key in base64 format | Optional Wireguard pre-shared key |
+| `WIREGUARD_PORT` | | `1` to `65535` | Optional Wireguard custom server endpoint port |
+| `WIREGUARD_INTERFACE` | `wg0` | Any interface name | Specify a custom network interface name to use |
+
 ## VPN service providers
 
 *For all providers below, server location parameters are all optional. By default a random server is picked using the filter settings provided.*
@@ -34,13 +46,15 @@
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `OPENVPN_USER` | | | Your user ID |
+| 🏁 `OPENVPN_USER` | | | Your user ID, only required if `VPN_TYPE=openvpn` |
 | `COUNTRY` | | Comma separated list of [countries](Mullvad-Servers) | VPN server country |
 | `CITY` | | Comma separated list of [cities](Mullvad-Servers) | VPN server city |
 | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Mullvad-Servers) | Server hostname(s) |
 | `ISP` | | Comma separated list of [ISPs](Mullvad-Servers) | VPN server ISP |
 | `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
 | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad. Note that `no` includes all servers |
+| 🏁 `WIREGUARD_PRIVATE_KEY` | | 32 bytes key in base64 format | Wireguard private key, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
+| 🏁 `WIREGUARD_ADDRESS` | | IP network in the format `xx.xx.xx.xx/xx` | Wireguard interface address, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
 
 💡 [Mullvad IPv6 Wiki page](Mullvad)
 
@@ -206,12 +220,14 @@ You need to have your Openvpn private key file accessible to Gluetun, see [Clien
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `OPENVPN_USER` | | | Your username (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
-| 🏁 `OPENVPN_PASSWORD` | | | Your password (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
+| 🏁 `OPENVPN_USER` | | | Your username (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)), only required if `VPN_TYPE=openvpn` |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)), only required if `VPN_TYPE=openvpn` |
 | `REGION` | | | Comma separated list of [regions](Windscribe-Servers) to choose the VPN server |
 | `CITY` | | | Comma separated list of [cities](Windscribe-Servers) to choose the VPN server |
 | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Windscribe-Servers) to choose the VPN server |
 | `PORT` | | One from the [this list of ports](https://windscribe.com/getconfig/openvpn) | Custom VPN port to use |
+| 🏁 `WIREGUARD_PRIVATE_KEY` | | 32 bytes key in base64 format | Wireguard private key, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
+| 🏁 `WIREGUARD_ADDRESS` | | IP network in the format `xx.xx.xx.xx/xx` | Wireguard interface address, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
 
 ## DNS over TLS
 
