@@ -7,7 +7,13 @@
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
 | 🏁 `VPNSP` | `private internet access` | `cyberghost`, `fastestvpn`, `hidemyass`, `ivpn`, `mullvad`, `nordvpn`, `privado`, `private internet access`, `privatevpn`, `protonvpn`, `purevpn`, `surfshark`, `torguard`, `"vpn unlimited"`, `vyprvpn`, `windscribe` | VPN Service Provider |
+| `VPN_TYPE` | `openvpn` | `openvpn` or `wireguard` | VPN type to connect to the VPN server |
 | `PUBLICIP_FILE` | `/tmp/gluetun/ip` | Any filepath | Filepath to store the public IP address assigned |
+
+### OpenVPN
+
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
 | `PROTOCOL` | `udp` | `udp` or `tcp` | Network protocol to use |
 | `OPENVPN_VERSION` | `2.5` | `2.4` or `2.5` | Set the OpenVPN version to run |
 | `OPENVPN_VERBOSITY` | `1` | `0` to `6` | Openvpn verbosity level |
@@ -20,190 +26,192 @@
 | `OPENVPN_MSSFIX` | `0` | `0` to `9999` | Set the MSS fix parameter. Set to `0` to use the defaults. |
 | `OPENVPN_INTERFACE` | `tun0` | Any interface name | Specify a custom network interface name to use |
 
+## VPN service providers
+
 *For all providers below, server location parameters are all optional. By default a random server is picked using the filter settings provided.*
 
-- Private Internet Access
+### Private Internet Access
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [regions](Private-Internet-Access-Servers) | VPN server regions |
-    | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Private-Internet-Access-Servers) | Server hostname(s) |
-    | `SERVER_NAME` | | Comma separated list of [server names](Private-Internet-Access-Servers) | Server name(s) |
-    | `PIA_ENCRYPTION` | `strong` | `normal`, `strong` or `none` | Encryption preset. ⚠️ `none` disables the `cipher` and `auth` openvpn instructions |
-    | `PORT` | | An acceptable port for PIA | Custom VPN port to use |
-    | `PORT_FORWARDING` | `off` | `on`, `off` | Enable port forwarding on the VPN server |
-    | `PORT_FORWARDING_STATUS_FILE` | `/tmp/gluetun/forwarded_port` | Any filepath | Filepath to store the forwarded port number |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `REGION` | | Comma separated list of [regions](Private-Internet-Access-Servers) | VPN server regions |
+| `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Private-Internet-Access-Servers) | Server hostname(s) |
+| `SERVER_NAME` | | Comma separated list of [server names](Private-Internet-Access-Servers) | Server name(s) |
+| `PIA_ENCRYPTION` | `strong` | `normal`, `strong` or `none` | Encryption preset. ⚠️ `none` disables the `cipher` and `auth` openvpn instructions |
+| `PORT` | | An acceptable port for PIA | Custom VPN port to use |
+| `PORT_FORWARDING` | `off` | `on`, `off` | Enable port forwarding on the VPN server |
+| `PORT_FORWARDING_STATUS_FILE` | `/tmp/gluetun/forwarded_port` | Any filepath | Filepath to store the forwarded port number |
 
-- Mullvad
+### Mullvad
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your user ID |
-    | `COUNTRY` | | Comma separated list of [countries](Mullvad-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [cities](Mullvad-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Mullvad-Servers) | Server hostname(s) |
-    | `ISP` | | Comma separated list of [ISPs](Mullvad-Servers) | VPN server ISP |
-    | `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
-    | `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad. Note that `no` includes all servers |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your user ID |
+| `COUNTRY` | | Comma separated list of [countries](Mullvad-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [cities](Mullvad-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Mullvad-Servers) | Server hostname(s) |
+| `ISP` | | Comma separated list of [ISPs](Mullvad-Servers) | VPN server ISP |
+| `PORT` | | `80`, `443` or `1401` for TCP; `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400` for UDP. Defaults to TCP `443` and UDP `1194` | Custom VPN port to use |
+| `OWNED` | `no` | `yes` or `no` | If the VPN server is owned by Mullvad. Note that `no` includes all servers |
 
-    💡 [Mullvad IPv6 Wiki page](Mullvad)
+💡 [Mullvad IPv6 Wiki page](Mullvad)
 
-    For **port forwarding**, obtain a port from [here](https://mullvad.net/en/account/#/ports) and add it to `FIREWALL_VPN_INPUT_PORTS`
+For **port forwarding**, obtain a port from [here](https://mullvad.net/en/account/#/ports) and add it to `FIREWALL_VPN_INPUT_PORTS`
 
-- Windscribe
+### Windscribe
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
-    | `REGION` | | | Comma separated list of [regions](Windscribe-Servers) to choose the VPN server |
-    | `CITY` | | | Comma separated list of [cities](Windscribe-Servers) to choose the VPN server |
-    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Windscribe-Servers) to choose the VPN server |
-    | `PORT` | | One from the [this list of ports](https://windscribe.com/getconfig/openvpn) | Custom VPN port to use |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password (get it from a generated config file from [fra.windscribe.com/getconfig/openvpn](https://fra.windscribe.com/getconfig/openvpn)) |
+| `REGION` | | | Comma separated list of [regions](Windscribe-Servers) to choose the VPN server |
+| `CITY` | | | Comma separated list of [cities](Windscribe-Servers) to choose the VPN server |
+| `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Windscribe-Servers) to choose the VPN server |
+| `PORT` | | One from the [this list of ports](https://windscribe.com/getconfig/openvpn) | Custom VPN port to use |
 
-- Surfshark
+### Surfshark
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your **service** username, found at the bottom of the [manual setup page](https://account.surfshark.com/setup/manual) |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your **service** password |
-    | `REGION` | | Comma separated list of [Surfshark regions](Surfshark-Servers) | VPN server region |
-    | `SERVER_HOSTNAME` | | Comma separated list of [Surfshark hostnames](Surfshark-Servers) to choose the VPN server | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your **service** username, found at the bottom of the [manual setup page](https://account.surfshark.com/setup/manual) |
+| 🏁 `OPENVPN_PASSWORD` | | | Your **service** password |
+| `REGION` | | Comma separated list of [Surfshark regions](Surfshark-Servers) | VPN server region |
+| `SERVER_HOSTNAME` | | Comma separated list of [Surfshark hostnames](Surfshark-Servers) to choose the VPN server | VPN server hostname |
 
-- Cyberghost
+### Cyberghost
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | 🏁 | | | **See additional setup steps below** |
-    | `REGION` | | Comma separated list of [Cyberghost regions](Cyberghost-Servers) | VPN server region(s) |
-    | `CYBERGHOST_GROUP` | | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
-    | `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Cyberghost-Servers) | Server hostname(s) |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| 🏁 | | | **See additional setup steps below** |
+| `REGION` | | Comma separated list of [Cyberghost regions](Cyberghost-Servers) | VPN server region(s) |
+| `CYBERGHOST_GROUP` | | Comma separated list of [server groups](Cyberghost-Servers) | Server group(s) |
+| `SERVER_HOSTNAME` | | Comma separated list of [server hostnames](Cyberghost-Servers) | Server hostname(s) |
 
-    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
+You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
 
-- Vyprvpn
+### Vyprvpn
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [VyprVPN regions](Vyprvpn-Servers) | VPN server region(s) |
-    | `SERVER_HOSTNAME` | | Comma separated list of [VyprVPN hostnames](Vyprvpn-Servers) | VPN server hostname(s) |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `REGION` | | Comma separated list of [VyprVPN regions](Vyprvpn-Servers) | VPN server region(s) |
+| `SERVER_HOSTNAME` | | Comma separated list of [VyprVPN hostnames](Vyprvpn-Servers) | VPN server hostname(s) |
 
-    💡 [VPN port forwarding](Port-forwarding#VyprVPN)
+💡 [VPN port forwarding](Port-forwarding#VyprVPN)
 
-- NordVPN
+### NordVPN
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [NordVPN server countries](Nordvpn-servers) | VPN server country |
-    | `SERVER_NAME` | | | Comma separated list of [server names](Nordvpn-Servers) to choose the VPN server |
-    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Nordvpn-Servers) to choose the VPN server |
-    | `SERVER_NUMBER` | | Comma separated list of [server numbers](Nordvpn-servers) | Optional server number. For example `251` for `Italy #251` |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `REGION` | | Comma separated list of [NordVPN server countries](Nordvpn-servers) | VPN server country |
+| `SERVER_NAME` | | | Comma separated list of [server names](Nordvpn-Servers) to choose the VPN server |
+| `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Nordvpn-Servers) to choose the VPN server |
+| `SERVER_NUMBER` | | Comma separated list of [server numbers](Nordvpn-servers) | Optional server number. For example `251` for `Italy #251` |
 
-- PureVPN
+### PureVPN
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [PureVPN regions](Purevpn-Servers) | VPN server region |
-    | `COUNTRY` | | Comma separated list of [PureVPN countries](Purevpn-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [PureVPN cities](Purevpn-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Purevpn-servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `REGION` | | Comma separated list of [PureVPN regions](Purevpn-Servers) | VPN server region |
+| `COUNTRY` | | Comma separated list of [PureVPN countries](Purevpn-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [PureVPN cities](Purevpn-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Purevpn-servers) | VPN server hostname |
 
-- Privado
+### Privado
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `REGION` | | Comma separated list of [Privado regions](Privado-Servers) | VPN server region |
-    | `COUNTRY` | | Comma separated list of [Privado countries](Privado-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [Privado cities](Privado-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Privado-servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `REGION` | | Comma separated list of [Privado regions](Privado-Servers) | VPN server region |
+| `COUNTRY` | | Comma separated list of [Privado countries](Privado-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [Privado cities](Privado-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [hostnames](Privado-servers) | VPN server hostname |
 
-- FastestVPN
+### FastestVPN
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | Comma separated list of [FastestVPN countries](Fastestvpn-Servers) | VPN server country |
-    | `SERVER_HOSTNAME` | | Comma separated list of [FastestVPN hostnames](Fastestvpn-Servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | Comma separated list of [FastestVPN countries](Fastestvpn-Servers) | VPN server country |
+| `SERVER_HOSTNAME` | | Comma separated list of [FastestVPN hostnames](Fastestvpn-Servers) | VPN server hostname |
 
-- Torguard
+### Torguard
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | Comma separated list of [Torguard countries](Torguard-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [Torguard cities](Torguard-Servers) | VPN server city, if any |
-    | `SERVER_HOSTNAME` | | Comma separated list of [Torguard hostnames](Torguard-Servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | Comma separated list of [Torguard countries](Torguard-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [Torguard cities](Torguard-Servers) | VPN server city, if any |
+| `SERVER_HOSTNAME` | | Comma separated list of [Torguard hostnames](Torguard-Servers) | VPN server hostname |
 
-- Privatevpn
+### Privatevpn
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | Comma separated list of [Privatevpn countries](Privatevpn-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [Privatevpn cities](Privatevpn-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [Privatevpn hostnames](Privatevpn-Servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | Comma separated list of [Privatevpn countries](Privatevpn-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [Privatevpn cities](Privatevpn-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [Privatevpn hostnames](Privatevpn-Servers) | VPN server hostname |
 
-- HideMyAss
+### HideMyAss
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | Comma separated list of [HideMyAss countries](HideMyAss-Servers) | VPN server country |
-    | `REGION` | | Comma separated list of [HideMyAss regions](HideMyAss-Servers) | VPN server region |
-    | `CITY` | | Comma separated list of [HideMyAss cities](HideMyAss-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [HideMyAss hostnames](HideMyAss-Servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | Comma separated list of [HideMyAss countries](HideMyAss-Servers) | VPN server country |
+| `REGION` | | Comma separated list of [HideMyAss regions](HideMyAss-Servers) | VPN server region |
+| `CITY` | | Comma separated list of [HideMyAss cities](HideMyAss-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [HideMyAss hostnames](HideMyAss-Servers) | VPN server hostname |
 
-- Ivpn
+### Ivpn
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | Comma separated list of [Ivpn countries](Ivpn-Servers) | VPN server country |
-    | `CITY` | | Comma separated list of [Ivpn cities](Ivpn-Servers) | VPN server city |
-    | `SERVER_HOSTNAME` | | Comma separated list of [Ivpn hostnames](Ivpn-Servers) | VPN server hostname |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | Comma separated list of [Ivpn countries](Ivpn-Servers) | VPN server country |
+| `CITY` | | Comma separated list of [Ivpn cities](Ivpn-Servers) | VPN server city |
+| `SERVER_HOSTNAME` | | Comma separated list of [Ivpn hostnames](Ivpn-Servers) | VPN server hostname |
 
-- Protonvpn
+### Protonvpn
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 `OPENVPN_USER` | | | Your username |
-    | 🏁 `OPENVPN_PASSWORD` | | | Your password |
-    | `COUNTRY` | | | Comma separated list of [countries](Protonvpn-Servers) to choose the VPN server |
-    | `REGION` | | | Comma separated list of [regions](Protonvpn-Servers) to choose the VPN server |
-    | `CITY` | | | Comma separated list of [cities](Protonvpn-Servers) to choose the VPN server |
-    | `SERVER_NAME` | | | Comma separated list of [server names](Protonvpn-Servers) to choose the VPN server |
-    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Protonvpn-Servers) to choose the VPN server |
-    | `PORT` | `1194` for UDP and `443` for TCP | For TCP: `443`, `5995` or `8443`; for UDP: `80`, `443`, `1194`, `4569`, `5060` | Custom VPN port to use |
-    | `FREE_ONLY` | `off` | `on` or `off` | Only use free tier servers |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 `OPENVPN_USER` | | | Your username |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| `COUNTRY` | | | Comma separated list of [countries](Protonvpn-Servers) to choose the VPN server |
+| `REGION` | | | Comma separated list of [regions](Protonvpn-Servers) to choose the VPN server |
+| `CITY` | | | Comma separated list of [cities](Protonvpn-Servers) to choose the VPN server |
+| `SERVER_NAME` | | | Comma separated list of [server names](Protonvpn-Servers) to choose the VPN server |
+| `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](Protonvpn-Servers) to choose the VPN server |
+| `PORT` | `1194` for UDP and `443` for TCP | For TCP: `443`, `5995` or `8443`; for UDP: `80`, `443`, `1194`, `4569`, `5060` | Custom VPN port to use |
+| `FREE_ONLY` | `off` | `on` or `off` | Only use free tier servers |
 
-- VPN Unlimited (KeepSolid)
+### VPN Unlimited (KeepSolid)
 
-    | Variable | Default | Choices | Description |
-    | --- | --- | --- | --- |
-    | 🏁 | | | **See additional setup steps below** |
-    | `COUNTRY` | | | Comma separated list of [countries](VPN-Unlimited-Servers) to choose the VPN server |
-    | `REGION` | | | Comma separated list of [regions](VPN-Unlimited-Servers) to choose the VPN server |
-    | `CITY` | | | Comma separated list of [cities](VPN-Unlimited-Servers) to choose the VPN server |
-    | `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](VPN-Unlimited-Servers) to choose the VPN server |
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| 🏁 | | | **See additional setup steps below** |
+| `COUNTRY` | | | Comma separated list of [countries](VPN-Unlimited-Servers) to choose the VPN server |
+| `REGION` | | | Comma separated list of [regions](VPN-Unlimited-Servers) to choose the VPN server |
+| `CITY` | | | Comma separated list of [cities](VPN-Unlimited-Servers) to choose the VPN server |
+| `SERVER_HOSTNAME` | | | Comma separated list of [hostnames](VPN-Unlimited-Servers) to choose the VPN server |
 
-    You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
+You need to have your Openvpn private key file accessible to Gluetun, see [Client key](Client-key); and your Openvpn client certificate, see [Client certificate](Client-certificate)
 
 ## DNS over TLS
 
