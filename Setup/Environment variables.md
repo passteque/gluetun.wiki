@@ -101,6 +101,7 @@ You need to have your Openvpn private key file accessible to Gluetun, see [Clien
 | 🏁 `OPENVPN_PASSWORD` | | | Your password |
 | `COUNTRY` | | Comma separated list of [Ivpn countries](Ivpn-Servers) | VPN server country |
 | `CITY` | | Comma separated list of [Ivpn cities](Ivpn-Servers) | VPN server city |
+| `ISP` | | Comma separated list of [Ivpn ISPs](Ivpn-Servers) | VPN server ISP |
 | `SERVER_HOSTNAME` | | Comma separated list of [Ivpn hostnames](Ivpn-Servers) | VPN server hostname |
 
 ### NordVPN
