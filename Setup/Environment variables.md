@@ -97,12 +97,15 @@ You need to have your Openvpn private key file accessible to Gluetun, see [Clien
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
-| 🏁 `OPENVPN_USER` | | | Your username |
-| 🏁 `OPENVPN_PASSWORD` | | | Your password |
+| 🏁 `OPENVPN_USER` | | | Your username, only required if `VPN_TYPE=openvpn` |
+| 🏁 `OPENVPN_PASSWORD` | | | Your password, only required if `VPN_TYPE=openvpn` |
 | `COUNTRY` | | Comma separated list of [Ivpn countries](Ivpn-Servers) | VPN server country |
 | `CITY` | | Comma separated list of [Ivpn cities](Ivpn-Servers) | VPN server city |
 | `ISP` | | Comma separated list of [Ivpn ISPs](Ivpn-Servers) | VPN server ISP |
 | `SERVER_HOSTNAME` | | Comma separated list of [Ivpn hostnames](Ivpn-Servers) | VPN server hostname |
+| 🏁 `WIREGUARD_PRIVATE_KEY` | | 32 bytes key in base64 format | Wireguard private key, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
+| 🏁 `WIREGUARD_ADDRESS` | | IP network in the format `xx.xx.xx.xx/xx` | Wireguard interface address, only required if `VPN_TYPE=wireguard`. Note this is usually specific by user and the same for all servers. |
+| `WIREGUARD_PORT` | | `2049`, `2050`, `53`, `30587`, `41893`, `48574`, `58237` | Wireguard server endpoint port to use |
 
 ### NordVPN
 
