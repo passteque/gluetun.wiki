@@ -18,6 +18,7 @@
   - [Explanations](Explanations)
   - [Docker image tags](Docker-image-tags)
   - [Openvpn](Openvpn)
+  - [Wireguard](Wireguard)
   - [Portainer](Portainer)
   - [Mullvad](Mullvad)
   - [Raspberry Pi](Raspberry-Pi)
