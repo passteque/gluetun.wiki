@@ -74,7 +74,7 @@ pull-filter ignore "auth-token"
   - `data-ciphers` and `data-ciphers-fallback` for OpenVPN 2.5
 - `OPENVPN_AUTH`, if set, adds or overrides `auth`.
 - `OPENVPN_MSSFIX`, if set, adds or overrides `mssfix`.
-- `PORT`, if set, overrides the port of the remote connection found in the file.
+- `OPENVPN_PORT`, if set, overrides the port of the remote connection found in the file.
 
 #### Ignored variables
 
