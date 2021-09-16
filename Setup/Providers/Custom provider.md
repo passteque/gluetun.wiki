@@ -1,0 +1,66 @@
+## TLDR
+
+```sh
+# OpenVPN
+docker run -it --rm --cap-add=NET_ADMIN \
+-e VPNSP=custom -e VPN_TYPE=openvpn \
+-v /yourpath/yourconfig.conf:/gluetun/config.conf \
+-e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf:ro \
+-e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc qmcgaw/gluetun
+```
+
+💁 See the [Openvpn configuration file page]((Openvpn-configuration-file)) for information on how to set this up.
+
+```sh
+# Wireguard
+docker run -it --rm --cap-add=NET_ADMIN \
+-e VPNSP=custom -e VPN_TYPE=wireguard \
+-e WIREGUARD_ENDPOINT_IP=1.2.3.4 \
+-e WIREGUARD_ENDPOINT_PORT=51820 \
+-e WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0= \
+-e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
+-e WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
+-e WIREGUARD_ADDRESS="10.64.222.21/32" \
+qmcgaw/gluetun
+```
+
+```yml
+version: "3"
+services:
+  gluetun:
+    image: qmcgaw/gluetun
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./yourovpnconfig.conf:/gluetun/config.conf:ro
+    environment:
+      - VPNSP=custom
+      - VPN_TYPE=wireguard
+
+      # For OpenVPN
+      #- OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf
+
+      # For Wireguard
+      - WIREGUARD_ENDPOINT_IP=1.2.3.4
+      - WIREGUARD_ENDPOINT_PORT=51820
+      - WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0=
+      - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
+      - WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
+      - WIREGUARD_ADDRESS=10.64.222.21/32
+```
+
+## Required environment variables
+
+- `VPNSP=custom`
+
+### OpenVPN only
+
+- `OPENVPN_CUSTOM_CONFIG`: Path to your custom configuration file.
+
+### Wireguard only
+
+- `WIREGUARD_ENDPOINT_IP`: the server endpoint IP address
+- `WIREGUARD_ENDPOINT_PORT`: the server endpoint port
+- `WIREGUARD_PUBLIC_KEY` is the server 32 bytes public key in base64 format.
+- `WIREGUARD_PRIVATE_KEY` is your 32 bytes private key in base64 format.
+- `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`.

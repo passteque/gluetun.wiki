@@ -38,7 +38,6 @@ I ran multiple tests using different clients, servers and regions to clarify all
     | --- | --- | --- | --- | --- | --- |
     | `windows` | Windows | Docker desktop on WSL2 | AMD 5900x | `amd64` | `24` |
     | `arch` | Arch Linux | Docker | AMD 2600x | `amd64` | `12` |
-    | `rpi4` | Raspbian 32 bit | Docker | Raspberry Pi 4 A72 | `arm64` | `4` |
 
 - We use `speedtest-cli` to test the bandwidth on all speedtest hosts with:
 

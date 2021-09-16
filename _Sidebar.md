@@ -1,49 +1,68 @@
 # Table of content
 
-- [Home](https://github.com/qdm12/gluetun/wiki)
-- Setup
-  - [Environment variables](Environment-variables)
-  - [32 bit setup](32-bit-setup)
-  - [Synology setup](Synology-setup)
-  - [Test your setup](Test-your-setup)
-  - [Connect to gluetun](Connect-to-gluetun)
-  - [Port mapping](Port-mapping)
-  - [Port forwarding](Port-forwarding)
-  - [Advanced setup](Advanced-setup)
-  - [Openvpn file](Openvpn-file)
-  - [Client key](Client-key)
-  - [Client certificate](Client-certificate)
-  - [Docker secrets](Docker-secrets)
-- FAQ
-  - [Explanations](Explanations)
-  - [Docker image tags](Docker-image-tags)
-  - [Openvpn](Openvpn)
-  - [Wireguard](Wireguard)
-  - [Portainer](Portainer)
+🐛 [Found a bug in the Wiki?!](https://github.com/qdm12/gluetun/issues/new?assignees=&labels=%F0%9F%93%84+Wiki+issue&template=wiki+issue.md&title=Wiki+issue%3A+)
+
+## [Home](https://github.com/qdm12/gluetun/wiki)
+
+## Setup
+
+- Prerequisites
+  - [32 bit prerequisites](32-bit-prerequisites)
+  - [Synology prerequisites](Synology-prerequisites)
+- Providers
+  - [Custom provider](Custom-provider)
+  - [Cyberghost](Cyberghost)
+  - [FastestVPN](FastestVPN)
+  - [Hidemyass](Hidemyass)
+  - [IVPN](IVPN)
   - [Mullvad](Mullvad)
-  - [Raspberry Pi](Raspberry-Pi)
-  - [Bandwidth speeds](Bandwidth-speeds)
-- [HTTP Control server](HTTP-Control-server)
-- [Servers](Servers-Readme)
-  - [Servers Readme](Servers-Readme)
-  - [Cyberghost Servers](Cyberghost-Servers)
-  - [Fastestvpn Servers](Fastestvpn-Servers)
-  - [HideMyAss Servers](HideMyAss-Servers)
-  - [Ivpn Servers](Ivpn-Servers)
-  - [Mullvad Servers](Mullvad-Servers)
-  - [Nordvpn Servers](Nordvpn-Servers)
-  - [Privado Servers](Privado-Servers)
-  - [Private Internet Access Servers](Private-Internet-Access-Servers)
-  - [PrivateVPN Servers](Privatevpn-Servers)
-  - [Protonvpn Servers](Protonvpn-Servers)
-  - [PureVPN Servers](Purevpn-Servers)
-  - [Surfshark Servers](Surfshark-Servers)
-  - [Torguard Servers](Torguard-Servers)
-  - [VPN Unlimited Servers](VPN-Unlimited-Servers)
-  - [VyprVPN Servers](Vyprvpn-Servers)
-  - [Windscribe Servers](Windscribe-Servers)
-  - [Updating Servers](Updating-Servers)
-- Contributing
-  - [Contribute](Contribute)
-  - [Development](Development)
-- [More information](More-information)
+  - [NordVPN](NordVPN)
+  - [Privado](Privado)
+  - [Private internet access](Private-internet-access)
+  - [PrivateVPN](PrivateVPN)
+  - [ProtonVPN](ProtonVPN)
+  - [PureVPN](PureVPN)
+  - [Surfshark](Surfshark)
+  - [Torguard](Torguard)
+  - [VPN Unlimited](VPN-Unlimited)
+  - [VyprVPN](VyprVPN)
+  - [WeVPN](WeVPN)
+  - [Windscribe](Windscribe)
+- [Connect a container to gluetun](Connect-a-container-to-gluetun)
+- [Connect a LAN device to gluetun](Connect-a-LAN-device-to-gluetun)
+- [Port mapping](Port-mapping)
+- [Wireguard](Wireguard)
+- [Test your setup (optional)](Test-your-setup)
+- [Docker image tags](Docker-image-tags)
+
+## Advanced setup
+
+- [OpenVPN options](OpenVPN-options)
+- [VPN server port forwarding](VPN-server-port-forwarding)
+- [Shadowsocks options](Shadowsocks-options)
+- [HTTP proxy options](HTTP-proxy-options)
+- [Firewall options](Firewall-options)
+- [DNS options](DNS-options)
+- [HTTP control server options](HTTP-control-server-options)
+- [Outdated servers](Outdated-servers)
+- [Updating servers](Updating-servers)
+- [Docker secrets](Docker-secrets)
+- [OpenVPN configuration file](OpenVPN-configuration-file)
+- [Other options](Other-options)
+
+## FAQ
+
+- [Iptables errors](Iptables)
+- [OpenVPN errors](OpenVPN)
+- [Bandwidth speeds](Bandwidth-speeds)
+- [Explanations](Explanations)
+
+## Contributing
+
+- [Contribute](Contribute)
+- [Development](Development)
+
+## Other pages referenced
+
+- [Setup: OpenVPN client certificate](OpenVPN-client-certificate)
+- [Setup: OpenVPN client key](OpenVPN-client-key)
