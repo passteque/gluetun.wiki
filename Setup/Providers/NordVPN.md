@@ -30,8 +30,6 @@ services:
 
 - `REGION`: Comma separated list of [regions](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
-- `SERVER_NAME`: Comma separated list of [server names](#Servers)
-- `SERVER_NUMBER`: Comma separated list of [server numbers](#Servers). For example `251` for `Italy #251` |
 
 ## Servers
 
