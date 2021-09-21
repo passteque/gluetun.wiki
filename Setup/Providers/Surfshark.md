@@ -52,164 +52,170 @@ Simply set the `REGION` environment variable using one of the following:
 
 ⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
 
-| Region | Hostname |
-| --- | --- |
-| Albania | `al-tia.prod.surfshark.com` |
-| Argentina Buenos Aires | `ar-bua.prod.surfshark.com` |
-| Australia Adelaide | `au-adl.prod.surfshark.com` |
-| Australia Brisbane | `au-bne.prod.surfshark.com` |
-| Australia Melbourne | `au-mel.prod.surfshark.com` |
-| Australia Perth | `au-per.prod.surfshark.com` |
-| Australia Sydney | `au-syd.prod.surfshark.com` |
-| Australia US | `au-us.prod.surfshark.com` |
-| Austria | `at-vie.prod.surfshark.com` |
-| Azerbaijan | `az-bak.prod.surfshark.com` |
-| Belgium | `be-bru.prod.surfshark.com` |
-| Bosnia and Herzegovina | `ba-sjj.prod.surfshark.com` |
-| Brazil | `br-sao.prod.surfshark.com` |
-| Bulgaria | `bg-sof.prod.surfshark.com` |
-| Canada Montreal | `ca-mon.prod.surfshark.com` |
-| Canada Toronto | `ca-tor.prod.surfshark.com` |
-| Canada Toronto mp001 | `ca-tor-mp001.prod.surfshark.com` |
-| Canada US | `ca-us.prod.surfshark.com` |
-| Canada Vancouver | `ca-van.prod.surfshark.com` |
-| Chile | `cl-san.prod.surfshark.com` |
-| Colombia | `co-bog.prod.surfshark.com` |
-| Costa Rica | `cr-sjn.prod.surfshark.com` |
-| Croatia | `hr-zag.prod.surfshark.com` |
-| Cyprus | `cy-nic.prod.surfshark.com` |
-| Czech Republic | `cz-prg.prod.surfshark.com` |
-| Denmark | `dk-cph.prod.surfshark.com` |
-| Estonia | `ee-tll.prod.surfshark.com` |
-| Finland | `fi-hel.prod.surfshark.com` |
-| France Bordeaux | `fr-bod.prod.surfshark.com` |
-| France Marseilles | `fr-mrs.prod.surfshark.com` |
-| France Paris | `fr-par.prod.surfshark.com` |
-| France Sweden | `fr-se.prod.surfshark.com` |
-| Germany Berlin | `de-ber.prod.surfshark.com` |
-| Germany Frankfurt am Main | `de-fra.prod.surfshark.com` |
-| Germany Frankfurt am Main st001 | `de-fra-st001.prod.surfshark.com` |
-| Germany Frankfurt am Main st002 | `de-fra-st002.prod.surfshark.com` |
-| Germany Frankfurt am Main st003 | `de-fra-st003.prod.surfshark.com` |
-| Germany Frankfurt am Main st004 | `de-fra-st004.prod.surfshark.com` |
-| Germany Frankfurt am Main st005 | `de-fra-st005.prod.surfshark.com` |
-| Germany Frankfurt mp001 | `de-fra-mp001.prod.surfshark.com` |
-| Germany Munich | `de-muc.prod.surfshark.com` |
-| Germany Nuremberg | `de-nue.prod.surfshark.com` |
-| Germany Singapour | `de-sg.prod.surfshark.com` |
-| Greece | `gr-ath.prod.surfshark.com` |
-| Hong Kong | `hk-hkg.prod.surfshark.com` |
-| Hungary | `hu-bud.prod.surfshark.com` |
-| Iceland | `is-rkv.prod.surfshark.com` |
-| India Chennai | `in-chn.prod.surfshark.com` |
-| India Indore | `in-idr.prod.surfshark.com` |
-| India Mumbai | `in-mum.prod.surfshark.com` |
-| India UK | `in-uk.prod.surfshark.com` |
-| Indonesia | `id-jak.prod.surfshark.com` |
-| Ireland | `ie-dub.prod.surfshark.com` |
-| Israel | `il-tlv.prod.surfshark.com` |
-| Italy Milan | `it-mil.prod.surfshark.com` |
-| Italy Rome | `it-rom.prod.surfshark.com` |
-| Japan Tokyo | `jp-tok.prod.surfshark.com` |
-| Japan Tokyo st001 | `jp-tok-st001.prod.surfshark.com` |
-| Japan Tokyo st002 | `jp-tok-st002.prod.surfshark.com` |
-| Japan Tokyo st003 | `jp-tok-st003.prod.surfshark.com` |
-| Japan Tokyo st004 | `jp-tok-st004.prod.surfshark.com` |
-| Japan Tokyo st005 | `jp-tok-st005.prod.surfshark.com` |
-| Japan Tokyo st006 | `jp-tok-st006.prod.surfshark.com` |
-| Japan Tokyo st007 | `jp-tok-st007.prod.surfshark.com` |
-| Japan Tokyo st008 | `jp-tok-st008.prod.surfshark.com` |
-| Japan Tokyo st009 | `jp-tok-st009.prod.surfshark.com` |
-| Japan Tokyo st010 | `jp-tok-st010.prod.surfshark.com` |
-| Japan Tokyo st011 | `jp-tok-st011.prod.surfshark.com` |
-| Japan Tokyo st012 | `jp-tok-st012.prod.surfshark.com` |
-| Japan Tokyo st013 | `jp-tok-st013.prod.surfshark.com` |
-| Kazakhstan | `kz-ura.prod.surfshark.com` |
-| Korea | `kr-seo.prod.surfshark.com` |
-| Latvia | `lv-rig.prod.surfshark.com` |
-| Luxembourg | `lu-ste.prod.surfshark.com` |
-| Malaysia | `my-kul.prod.surfshark.com` |
-| Mexico City Mexico | `mx-mex.prod.surfshark.com` |
-| Moldova | `md-chi.prod.surfshark.com` |
-| Netherlands Amsterdam | `nl-ams.prod.surfshark.com` |
-| Netherlands Amsterdam mp001 | `nl-ams-mp001.prod.surfshark.com` |
-| Netherlands Amsterdam st001 | `nl-ams-st001.prod.surfshark.com` |
-| Netherlands US | `nl-us.prod.surfshark.com` |
-| New Zealand | `nz-akl.prod.surfshark.com` |
-| Nigeria | `ng-lag.prod.surfshark.com` |
-| North Macedonia | `mk-skp.prod.surfshark.com` |
-| Norway | `no-osl.prod.surfshark.com` |
-| Paraguay | `py-asu.prod.surfshark.com` |
-| Philippines | `ph-mnl.prod.surfshark.com` |
-| Poland Gdansk | `pl-gdn.prod.surfshark.com` |
-| Poland Warsaw | `pl-waw.prod.surfshark.com` |
-| Portugal Lisbon | `pt-lis.prod.surfshark.com` |
-| Portugal Porto | `pt-opo.prod.surfshark.com` |
-| Romania | `ro-buc.prod.surfshark.com` |
-| Russia Moscow | `ru-mos.prod.surfshark.com` |
-| Serbia | `rs-beg.prod.surfshark.com` |
-| Singapore | `sg-sng.prod.surfshark.com` |
-| Singapore Hong Kong | `sg-hk.prod.surfshark.com` |
-| Singapore Netherlands | `sg-nl.prod.surfshark.com` |
-| Singapore in | `sg-in.prod.surfshark.com` |
-| Singapore mp001 | `sg-sng-mp001.prod.surfshark.com` |
-| Singapore st001 | `sg-sng-st001.prod.surfshark.com` |
-| Singapore st002 | `sg-sng-st002.prod.surfshark.com` |
-| Singapore st003 | `sg-sng-st003.prod.surfshark.com` |
-| Singapore st004 | `sg-sng-st004.prod.surfshark.com` |
-| Slovekia | `sk-bts.prod.surfshark.com` |
-| Slovenia | `si-lju.prod.surfshark.com` |
-| South Africa | `za-jnb.prod.surfshark.com` |
-| Spain Barcelona | `es-bcn.prod.surfshark.com` |
-| Spain Madrid | `es-mad.prod.surfshark.com` |
-| Spain Valencia | `es-vlc.prod.surfshark.com` |
-| Sweden | `se-sto.prod.surfshark.com` |
-| Switzerland | `ch-zur.prod.surfshark.com` |
-| Taiwan | `tw-tai.prod.surfshark.com` |
-| Thailand | `th-bkk.prod.surfshark.com` |
-| Turkey Istanbul | `tr-ist.prod.surfshark.com` |
-| UK France | `uk-fr.prod.surfshark.com` |
-| UK Germany | `uk-de.prod.surfshark.com` |
-| UK Glasgow | `uk-gla.prod.surfshark.com` |
-| UK London | `uk-lon.prod.surfshark.com` |
-| UK London mp001 | `uk-lon-mp001.prod.surfshark.com` |
-| UK London st001 | `uk-lon-st001.prod.surfshark.com` |
-| UK London st002 | `uk-lon-st002.prod.surfshark.com` |
-| UK London st003 | `uk-lon-st003.prod.surfshark.com` |
-| UK London st004 | `uk-lon-st004.prod.surfshark.com` |
-| UK London st005 | `uk-lon-st005.prod.surfshark.com` |
-| UK Manchester | `uk-man.prod.surfshark.com` |
-| US Atlanta | `us-atl.prod.surfshark.com` |
-| US Bend | `us-bdn.prod.surfshark.com` |
-| US Boston | `us-bos.prod.surfshark.com` |
-| US Buffalo | `us-buf.prod.surfshark.com` |
-| US Charlotte | `us-clt.prod.surfshark.com` |
-| US Chicago | `us-chi.prod.surfshark.com` |
-| US Dallas | `us-dal.prod.surfshark.com` |
-| US Denver | `us-den.prod.surfshark.com` |
-| US Gahanna | `us-dtw.prod.surfshark.com` |
-| US Houston | `us-hou.prod.surfshark.com` |
-| US Kansas City | `us-kan.prod.surfshark.com` |
-| US Las Vegas | `us-las.prod.surfshark.com` |
-| US Latham | `us-ltm.prod.surfshark.com` |
-| US Los Angeles | `us-lax.prod.surfshark.com` |
-| US Maryland | `us-mnz.prod.surfshark.com` |
-| US Miami | `us-mia.prod.surfshark.com` |
-| US New York City | `us-nyc.prod.surfshark.com` |
-| US New York City mp001 | `us-nyc-mp001.prod.surfshark.com` |
-| US New York City st001 | `us-nyc-st001.prod.surfshark.com` |
-| US New York City st002 | `us-nyc-st002.prod.surfshark.com` |
-| US New York City st003 | `us-nyc-st003.prod.surfshark.com` |
-| US New York City st004 | `us-nyc-st004.prod.surfshark.com` |
-| US New York City st005 | `us-nyc-st005.prod.surfshark.com` |
-| US Orlando | `us-orl.prod.surfshark.com` |
-| US Phoenix | `us-phx.prod.surfshark.com` |
-| US Saint Louis | `us-stl.prod.surfshark.com` |
-| US Salt Lake City | `us-slc.prod.surfshark.com` |
-| US San Francisco | `us-sfo.prod.surfshark.com` |
-| US San Francisco mp001 | `us-sfo-mp001.prod.surfshark.com` |
-| US Seatle | `us-sea.prod.surfshark.com` |
-| US Tampa | `us-tpa.prod.surfshark.com` |
-| Ukraine | `ua-iev.prod.surfshark.com` |
-| United Arab Emirates | `ae-dub.prod.surfshark.com` |
-| Vietnam | `vn-hcm.prod.surfshark.com` |
+| Region | Country | City | Hostname | Multi-hop | TCP | UDP |
+| --- | --- | --- | --- | --- | --- | --- |
+| Asia Pacific | Australia | Adelaide | `au-adl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Australia | Brisbane | `au-bne.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Australia | Melbourne | `au-mel.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Australia | Perth | `au-per.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Australia | Sydney | `au-syd.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Azerbaijan | Baku | `az-bak.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Hong Kong | Hong Kong | `hk-hkg.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | India | Chennai | `in-chn.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | India | Indore | `in-idr.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | India | Mumbai | `in-mum.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Indonesia | Jakarta | `id-jak.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st002.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st003.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st004.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st005.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st006.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st007.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st008.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st009.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st010.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st011.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st012.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok-st013.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Japan | Tokyo | `jp-tok.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Kazakhstan | Oral | `kz-ura.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Malaysia | Kuala Lumpur | `my-kul.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | New Zealand | Auckland | `nz-akl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Philippines | Manila | `ph-mnl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng-st002.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng-st003.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng-st004.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore | Singapore | `sg-sng.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore Hong Kong | Hong Kong | `sg-hk.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Singapore in |  | `sg-in.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | South Korea | Seoul | `kr-seo.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Taiwan | Taichung City | `tw-tai.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Thailand | Bangkok | `th-bkk.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Asia Pacific | Vietnam | Ho Chi Minh City | `vn-hcm.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Albania | Tirana | `al-tia.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Austria | Vienna | `at-vie.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Belgium | Brussels | `be-bru.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Bosnia and Herzegovina | Sarajevo | `ba-sjj.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Bulgaria | Sofia | `bg-sof.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Croatia | Zagreb | `hr-zag.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Cyprus | Nicosia | `cy-nic.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Czech Republic | Prague | `cz-prg.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Denmark | Copenhagen | `dk-cph.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Estonia | Tallinn | `ee-tll.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Finland | Helsinki | `fi-hel.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | France | Bordeaux | `fr-bod.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | France | Marseille | `fr-mrs.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | France | Paris | `fr-par.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | France Sweden |  | `fr-se.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Georgia | Tbilisi | `ge-tbs.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Berlin | `de-ber.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-st002.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-st003.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-st004.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra-st005.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany | Frankfurt am Main | `de-fra.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany Singapour |  | `de-sg.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Germany UK |  | `de-uk.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Greece | Athens | `gr-ath.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Hungary | Budapest | `hu-bud.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Iceland | Reykjavik | `is-rkv.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | India UK |  | `in-uk.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Ireland | Dublin | `ie-dub.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Italy | Milan | `it-mil.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Italy | Rome | `it-rom.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Latvia | Riga | `lv-rig.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Luxembourg | Luxembourg | `lu-ste.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Malta | Valletta | `mt-mla.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Moldova | Chisinau | `md-chi.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Netherlands | Amsterdam | `nl-ams-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Netherlands | Amsterdam | `nl-ams-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Netherlands | Amsterdam | `nl-ams.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | North Macedonia | Skopje | `mk-skp.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Norway | Oslo | `no-osl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Poland | Gdansk | `pl-gdn.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Poland | Warsaw | `pl-waw.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Portugal | Lisbon | `pt-lis.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Portugal | Porto | `pt-opo.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Romania | Bucharest | `ro-buc.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Russia | Moscow | `ru-mos.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Serbia | Belgrade | `rs-beg.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Singapore Netherlands |  | `sg-nl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Slovakia | Bratislava | `sk-bts.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Slovenia | Ljubljana | `si-lju.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Spain | Barcelona | `es-bcn.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Spain | Madrid | `es-mad.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Spain | Valencia | `es-vlc.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Sweden | Stockholm | `se-sto.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Switzerland | Zurich | `ch-zur.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Turkey | Istanbul | `tr-ist.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | UK France |  | `uk-fr.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | UK Germany |  | `uk-de.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | US Netherlands |  | `us-nl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | US Portugal |  | `us-pt.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | Ukraine | Kyiv | `ua-iev.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | Glasgow | `uk-gla.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-st002.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-st003.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-st004.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon-st005.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | London | `uk-lon.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Europe | United Kingdom | Manchester | `uk-man.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Middle East and Africa | Israel | Tel Aviv | `il-tlv.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Middle East and Africa | Nigeria | Lagos | `ng-lag.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Middle East and Africa | South Africa | Johannesburg | `za-jnb.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| Middle East and Africa | United Arab Emirates | Dubai | `ae-dub.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Argentina | Buenos Aires | `ar-bua.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Australia US |  | `au-us.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Brazil | Sao Paulo | `br-sao.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Canada | Montreal | `ca-mon.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Canada | Toronto | `ca-tor-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Canada | Toronto | `ca-tor.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Canada | Vancouver | `ca-van.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Canada US |  | `ca-us.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Chile | Santiago | `cl-san.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Colombia | Bogota | `co-bog.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Costa Rica | San Jose | `cr-sjn.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Mexico | Mexico City | `mx-mex.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Netherlands US |  | `nl-us.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Panama | Panama | `pa-pac.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Peru | Lima | `pe-lim.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Ashburn | `us-ash.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Atlanta | `us-atl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Bend | `us-bdn.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Boston | `us-bos.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Buffalo | `us-buf.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Charlotte | `us-clt.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Chicago | `us-chi.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Dallas | `us-dal.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Denver | `us-den.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Detroit | `us-dtw.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Houston | `us-hou.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Kansas City | `us-kan.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Las Vegas | `us-las.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Latham | `us-ltm.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Los Angeles | `us-lax.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Manassas | `us-mnz.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Miami | `us-mia.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-st001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-st002.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-st003.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-st004.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc-st005.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | New York | `us-nyc.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Orlando | `us-orl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Phoenix | `us-phx.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Salt Lake City | `us-slc.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | San Francisco | `us-sfo-mp001.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | San Francisco | `us-sfo.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Seattle | `us-sea.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | St. Louis | `us-stl.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | United States | Tampa | `us-tpa.prod.surfshark.com` | ❎ | ✅ | ✅ |
+| The Americas | Venezuela | Caracas | `ve-car.prod.surfshark.com` | ❎ | ✅ | ✅ |
