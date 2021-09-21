@@ -88,48 +88,81 @@ If you want to tunnel IPv6 with Mullvad using OpenVPN:
 
 ⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
 
-| Country | City | Hostname |
-| --- | --- | --- |
-| Australia |  | `au-nsw.gw.ivpn.net` |
-| Austria |  | `at.gw.ivpn.net` |
-| Belgium |  | `be.gw.ivpn.net` |
-| Brazil |  | `br.gw.ivpn.net` |
-| Canada | Montreal | `ca-qc.gw.ivpn.net` |
-| Canada | Toronto | `ca.gw.ivpn.net` |
-| Czech Republic |  | `cz.gw.ivpn.net` |
-| Denmark |  | `dk.gw.ivpn.net` |
-| Finland |  | `fi.gw.ivpn.net` |
-| France |  | `fr.gw.ivpn.net` |
-| Germany |  | `de.gw.ivpn.net` |
-| Hong Kong |  | `hk.gw.ivpn.net` |
-| Hungary |  | `hu.gw.ivpn.net` |
-| Iceland |  | `is.gw.ivpn.net` |
-| Israel |  | `il.gw.ivpn.net` |
-| Italy |  | `it.gw.ivpn.net` |
-| Japan |  | `jp.gw.ivpn.net` |
-| Luxembourg |  | `lu.gw.ivpn.net` |
-| Netherlands |  | `nl.gw.ivpn.net` |
-| Norway |  | `no.gw.ivpn.net` |
-| Poland |  | `pl.gw.ivpn.net` |
-| Portugal |  | `pt.gw.ivpn.net` |
-| Romania |  | `ro.gw.ivpn.net` |
-| Serbia |  | `rs.gw.ivpn.net` |
-| Singapore |  | `sg.gw.ivpn.net` |
-| Slovakia |  | `sk.gw.ivpn.net` |
-| Sweden |  | `se.gw.ivpn.net` |
-| Switzerland |  | `ch.gw.ivpn.net` |
-| USA | Atlanta | `us-ga.gw.ivpn.net` |
-| USA | Chicago | `us-il.gw.ivpn.net` |
-| USA | Dallas | `us-tx.gw.ivpn.net` |
-| USA | Las Vegas | `us-nv.gw.ivpn.net` |
-| USA | Los Angeles | `us-ca.gw.ivpn.net` |
-| USA | Miami | `us-fl.gw.ivpn.net` |
-| USA | New Jersey | `us-nj.gw.ivpn.net` |
-| USA | New York | `us-ny.gw.ivpn.net` |
-| USA | Phoenix | `us-az.gw.ivpn.net` |
-| USA | Salt Lake City | `us-ut.gw.ivpn.net` |
-| USA | Seattle | `us-wa.gw.ivpn.net` |
-| USA | Washington | `us-dc.gw.ivpn.net` |
-| Ukraine |  | `ua.gw.ivpn.net` |
-| United Kingdom | London | `gb.gw.ivpn.net` |
-| United Kingdom | Manchester | `gb-man.gw.ivpn.net` |
+| Country | City | ISP | Hostname | VPN | TCP | UDP |
+| --- | --- | --- | --- | --- | --- | --- |
+| Australia | Sydney | M247 | `au-nsw1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Austria | Vienna | M247 | `at1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Belgium | Brussels | M247 | `be1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Brazil | Franca | Qnax | `br1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Bulgaria | Sofia | M247 | `bg1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Canada | Montreal | M247 | `ca-qc1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Canada | Montreal | M247 | `ca1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Canada | Toronto | Amanah | `ca1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Canada | Toronto | Amanah | `ca2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Czech Republic | Prague | Datapacket | `cz1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Denmark | Copenhagen | M247 | `dk1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Finland | Helsinki | Creanova | `fi1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| France | Paris | Datapacket | `fr1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Germany | Frankfurt | Leaseweb | `de1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Germany | Frankfurt | Datapacket | `de1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Germany | Frankfurt | Leaseweb | `de2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Hong Kong | Hong Kong | Leaseweb | `hk1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Hong Kong | Hong Kong | Leaseweb | `hk2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Hungary | Budapest | M247 | `hu1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Iceland | Reykjavik | Advania | `is1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Israel | Holon, Tel Aviv | HQServ | `il1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Italy | Milan | SEFlow | `it1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Italy | Milan | M247 | `it1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Japan | Tokyo | M247 | `jp1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Luxembourg | Luxembourg | Evoluso | `lu1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Datapacket | `nl1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl3.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl4.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl5.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl6.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl7.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Netherlands | Amsterdam | Leaseweb | `nl8.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Norway | Oslo | Servethewrld | `no1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Poland | Warsaw | Datapacket | `pl1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Portugal | Lisbon | Hostwebis | `pt1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Romania | Bucharest | M247 | `ro1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Serbia | Belgrade | M247 | `rs1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Singapore | Singapore | M247 | `sg1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Singapore | Singapore | M247 | `sg1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Slovakia | Bratislava | M247 | `sk1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Spain | Madrid | Datapacket | `es1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Sweden | Stockholm | GleSyS | `se1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Sweden | Stockholm | M247 | `se1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Switzerland | Zurich | M247 | `ch1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Switzerland | Zurich | Privatelayer | `ch1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| Switzerland | Zurich | Privatelayer | `ch3.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| Ukraine | Kharkiv | Xservers | `ua1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United Kingdom | London | Datapacket | `gb1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United Kingdom | London | M247 | `gb1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United Kingdom | London | Datapacket | `gb2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United Kingdom | Manchester | M247 | `gb-man1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Atlanta, GA | Quadranet | `us-ga1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Atlanta, GA | Datapacket | `us-ga1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United States | Atlanta, GA | Quadranet | `us-ga2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Chicago, IL | Quadranet | `us-il1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Chicago, IL | Datapacket | `us-il1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United States | Chicago, IL | Quadranet | `us-il2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Dallas, TX | Quadranet | `us-tx1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Dallas, TX | Quadranet | `us-tx1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United States | Dallas, TX | Quadranet | `us-tx2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Las Vegas, NV | M247 | `us-nv1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Los Angeles, CA | Quadranet | `us-ca1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Los Angeles, CA | Datapacket | `us-ca1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United States | Los Angeles, CA | Quadranet | `us-ca2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Los Angeles, CA | Leaseweb | `us-ca3.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Los Angeles, CA | Quadranet | `us-ca4.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Miami, FL | Quadranet | `us-fl1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | New Jersey, NJ | Quadranet | `us-nj3.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | New Jersey, NJ | M247 | `us-nj4.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | New York, NY | Leaseweb | `us-ny1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | New York, NY | M247 | `us-ny1.wg.ivpn.net` | wireguard | ❎ | ✅ |
+| United States | New York, NY | Leaseweb | `us-ny2.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Phoenix, AZ | M247 | `us-az1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Salt Lake City, UT | 100TB | `us-ut1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Seattle, WA | Leaseweb | `us-wa1.gw.ivpn.net` | openvpn | ✅ | ✅ |
+| United States | Washington, DC | Leaseweb | `us-dc1.gw.ivpn.net` | openvpn | ✅ | ✅ |
