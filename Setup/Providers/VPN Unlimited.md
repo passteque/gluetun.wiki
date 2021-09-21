@@ -44,59 +44,81 @@ services:
 
 ⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
 
-| Country | City | Hostname |
-| --- | --- | --- |
-| Australia | Sydney | au.vpn unlimitedvpnaccess.com |
-| Austria | | aus.vpn unlimitedvpnaccess.com |
-| Belarus | | bl.vpn unlimitedvpnaccess.com |
-| Belgium | | bg.vpn unlimitedvpnaccess.com |
-| Brazil | | br.vpn unlimitedvpnaccess.com |
-| Bulgaria | | bul.vpn unlimitedvpnaccess.com |
-| Canada | Toronto | ca.vpn unlimitedvpnaccess.com |
-| Canada | Vancouver | vanc.ca.west.vpn unlimitedvpnaccess.com |
-| Chile | | chil.vpn unlimitedvpnaccess.com |
-| Cyprus | | cp.vpn unlimitedvpnaccess.com |
-| Czech | | czech.vpn unlimitedvpnaccess.com |
-| Denmark | | den.vpn unlimitedvpnaccess.com |
-| Finland | | fin.vpn unlimitedvpnaccess.com |
-| France | | fr.vpn unlimitedvpnaccess.com |
-| Germany | | gr.vpn unlimitedvpnaccess.com |
-| Greece | | gre.vpn unlimitedvpnaccess.com |
-| Hong | Kong | hk.vpn unlimitedvpnaccess.com |
-| Hungary | | hg.vpn unlimitedvpnaccess.com |
-| Iceland | | ice.vpn unlimitedvpnaccess.com |
-| India | Bangalore | in.vpn unlimitedvpnaccess.com |
-| Ireland | | ire.vpn unlimitedvpnaccess.com |
-| Israel | | isr.vpn unlimitedvpnaccess.com |
-| Italy | | it.vpn unlimitedvpnaccess.com |
-| Japan | | jp.vpn unlimitedvpnaccess.com |
-| Latvia | | lv.vpn unlimitedvpnaccess.com |
-| Luxembourg | | lux.vpn unlimitedvpnaccess.com |
-| Mexico | | mx.vpn unlimitedvpnaccess.com |
-| Moldova | | md.vpn unlimitedvpnaccess.com |
-| Netherlands | | nl.vpn unlimitedvpnaccess.com |
-| New | Zealand | nz.vpn unlimitedvpnaccess.com |
-| Norway | | no.vpn unlimitedvpnaccess.com |
-| Poland | | pl.vpn unlimitedvpnaccess.com |
-| Portugal | | por.vpn unlimitedvpnaccess.com |
-| Romania | | ro.vpn unlimitedvpnaccess.com |
-| Singapore | | singp.vpn unlimitedvpnaccess.com |
-| Slovakia | | slk.vpn unlimitedvpnaccess.com |
-| South | Korea | sk.vpn unlimitedvpnaccess.com |
-| Spain | | sp.vpn unlimitedvpnaccess.com |
-| Sweden | | swe.vpn unlimitedvpnaccess.com |
-| Switzerland | | swiss.vpn unlimitedvpnaccess.com |
-| Taiwan | | tw.vpn unlimitedvpnaccess.com |
-| Thailand | | thai.vpn unlimitedvpnaccess.com |
-| UAE | | uae.secureconnect.me |
-| UK | London | uk.vpn unlimitedvpnaccess.com |
-| USA | Atlanta | atl.east.usa.vpn unlimitedvpnaccess.com |
-| USA | Chicago | chi.central.usa.vpn unlimitedvpnaccess.com |
-| USA | Dallas | dal.central.usa.vpn unlimitedvpnaccess.com |
-| USA | Las Vegas | lv.west.usa.vpn unlimitedvpnaccess.com |
-| USA | Los Angeles | la.west.usa.vpn unlimitedvpnaccess.com |
-| USA | Miami | fl.east.usa.vpn unlimitedvpnaccess.com |
-| USA | New Jersey | nj.east.usa.vpn unlimitedvpnaccess.com |
-| USA | New York | ny.east.usa.vpn unlimitedvpnaccess.com |
-| USA | San Francisco | sf.west.usa.vpn unlimitedvpnaccess.com |
-| USA | Seattle | sa.west.usa.vpn unlimitedvpnaccess.com |
+| Country | City | Hostname | Free tier | Streaming | TCP | UDP |
+| --- | --- | --- | --- | --- | --- | --- |
+| Argentina |  | `ar.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Australia | Sydney | `au-syd.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Austria |  | `at.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Belarus |  | `by.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Belgium |  | `be.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Bosnia and Herzegovina |  | `ba.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Brazil |  | `br.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Bulgaria |  | `bg.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Canada |  | `ca.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Canada | Toronto | `ca-tr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Canada | Vancouver | `ca-vn.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Costa Rica |  | `cr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Croatia |  | `hr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Cyprus |  | `cy.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Czech Republic |  | `cz.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Denmark |  | `dk.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Estonia |  | `ee.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Finland |  | `fi.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| France |  | `fr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| France | Roubaix | `fr-rbx.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Germany |  | `de.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Germany | Düsseldorf | `de-dus.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Greece |  | `gr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Hungary |  | `hu.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Iceland |  | `is.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| India |  | `in.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| India | Karnataka | `in-ka.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Ireland | Dublin | `ie-dub.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Isle of Man |  | `im.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Israel |  | `il.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Italy | Milan | `it-mil.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Japan |  | `jp.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Korea |  | `kr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Kuala Lumpur |  | `mys.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Latvia |  | `lv.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Libya |  | `ly.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Lithuania |  | `lt.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Mexico |  | `mx.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Moldova |  | `md.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Netherlands |  | `nl.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| New Zealand |  | `nz.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Norway |  | `no.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Oman |  | `om.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Poland |  | `pl.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Portugal |  | `pt.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Romania |  | `ro.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Serbia |  | `rs.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Singapore |  | `sg-free.vpnunlimitedapp.com` | ✅ | ❎ | ❎ | ✅ |
+| Singapore |  | `sg.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Slovakia |  | `sk.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Slovenia |  | `si.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| South Africa |  | `za.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Spain |  | `es.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Sweden |  | `se.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Switzerland |  | `ch.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Thailand |  | `th.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Turkey |  | `tr.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United Arab Emirates |  | `ae.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United Kingdom |  | `uk.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United Kingdom | London | `uk-cv.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United Kingdom | London | `uk-lon.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States |  | `us-stream.vpnunlimitedapp.com` | ❎ | ✅ | ❎ | ✅ |
+| United States |  | `us.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Chicago | `us-chi.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Dallas | `us-dal.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Denver | `us-den.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Houston | `us-hou.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Las Vegas | `us-lv.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Los Angeles | `us-la.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Miami | `us-mia.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | New York | `us-ny-free.vpnunlimitedapp.com` | ✅ | ❎ | ❎ | ✅ |
+| United States | New York | `us-ny.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Saint Louis | `us-sl.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Salt Lake City | `us-slc.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| United States | Seattle | `us-sea.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
+| Vietnam |  | `vn.vpnunlimitedapp.com` | ❎ | ❎ | ❎ | ✅ |
