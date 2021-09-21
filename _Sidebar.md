@@ -14,6 +14,7 @@
   - [Cyberghost](Cyberghost)
   - [FastestVPN](FastestVPN)
   - [Hidemyass](Hidemyass)
+  - [IPVanish](IPVanish)
   - [IVPN](IVPN)
   - [Mullvad](Mullvad)
   - [NordVPN](NordVPN)

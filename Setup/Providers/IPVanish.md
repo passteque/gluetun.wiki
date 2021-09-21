@@ -1,0 +1,39 @@
+## TLDR
+
+```sh
+docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=ipvanish \
+-e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
+-e COUNTRY=Netherlands qmcgaw/gluetun
+```
+
+```yml
+version: "3"
+services:
+  gluetun:
+    image: qmcgaw/gluetun
+    cap_add:
+      - NET_ADMIN
+    environment:
+      - VPNSP=ipvanish
+      - OPENVPN_USER=abc
+      - OPENVPN_PASSWORD=abc
+      - COUNTRY=Netherlands
+```
+
+## Required environment variables
+
+- `VPNSP=ipvanish`
+- `OPENVPN_USER`
+- `OPENVPN_PASSWORD`
+
+## Optional environment variables
+
+- `COUNTRY`: Comma separated list of [countries](#Servers)
+- `CITY`: Comma separated list of [countries](#Servers)
+- `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+
+## Servers
+
+⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
+
+See [this page](IPVanish-servers) (⚠️ it loads slowly).
