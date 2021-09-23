@@ -12,6 +12,7 @@
 - Providers
   - [Custom provider](Custom-provider)
   - [Cyberghost](Cyberghost)
+  - [ExpressVPN](ExpressVPN)
   - [FastestVPN](FastestVPN)
   - [Hidemyass](Hidemyass)
   - [IPVanish](IPVanish)
