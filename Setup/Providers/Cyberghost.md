@@ -21,7 +21,7 @@ services:
       - VPNSP=cyberghost
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - REGION=Netherlands
+      - COUNTRY=Netherlands
     volumes:
       ./gluetun:/gluetun
 ```
@@ -34,148 +34,196 @@ services:
 
 ## Optional environment variables
 
-- `REGION`: Comma separated list of [regions](#Servers)
-- `CYBERGHOST_GROUP`: Comma separated list of [groups](#Servers)
+- `COUNTRY`: Comma separated list of [countries](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 
 ## Servers
 
 ⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
 
-| Region | Group | Hostname |
-| --- | --- | --- |
-| Albania | Premium TCP Europe | `97-1-al.cg-dialup.net` |
-| Albania | Premium UDP Europe | `87-1-al.cg-dialup.net` |
-| Algeria | Premium TCP Europe | `97-1-dz.cg-dialup.net` |
-| Andorra | Premium UDP Europe | `87-1-ad.cg-dialup.net` |
-| Argentina | Premium TCP USA | `93-1-ar.cg-dialup.net` |
-| Argentina | Premium UDP USA | `94-1-ar.cg-dialup.net` |
-| Armenia | Premium TCP Europe | `97-1-am.cg-dialup.net` |
-| Armenia | Premium UDP Europe | `87-1-am.cg-dialup.net` |
-| Australia | Premium TCP Asia | `96-1-au.cg-dialup.net` |
-| Australia | Premium UDP Asia | `95-1-au.cg-dialup.net` |
-| Austria | Premium TCP Europe | `97-1-at.cg-dialup.net` |
-| Austria | Premium UDP Europe | `87-1-at.cg-dialup.net` |
-| Bahamas | Premium TCP USA | `93-1-bs.cg-dialup.net` |
-| Bahamas | Premium UDP USA | `94-1-bs.cg-dialup.net` |
-| Bangladesh | Premium TCP Asia | `96-1-bd.cg-dialup.net` |
-| Bangladesh | Premium UDP Asia | `95-1-bd.cg-dialup.net` |
-| Belarus | Premium TCP Europe | `97-1-by.cg-dialup.net` |
-| Belarus | Premium UDP Europe | `87-1-by.cg-dialup.net` |
-| Belgium | Premium TCP Europe | `97-1-be.cg-dialup.net` |
-| Bosnia and Herzegovina | Premium UDP Europe | `87-1-ba.cg-dialup.net` |
-| Brazil | Premium TCP USA | `93-1-br.cg-dialup.net` |
-| Bulgaria | Premium UDP Europe | `87-1-bg.cg-dialup.net` |
-| Canada | Premium UDP USA | `94-1-ca.cg-dialup.net` |
-| Chile | Premium TCP USA | `93-1-cl.cg-dialup.net` |
-| Chile | Premium UDP USA | `94-1-cl.cg-dialup.net` |
-| China | Premium TCP Asia | `96-1-cn.cg-dialup.net` |
-| Colombia | Premium TCP USA | `93-1-co.cg-dialup.net` |
-| Costa Rica | Premium TCP USA | `93-1-cr.cg-dialup.net` |
-| Costa Rica | Premium UDP USA | `94-1-cr.cg-dialup.net` |
-| Croatia | Premium TCP Europe | `97-1-hr.cg-dialup.net` |
-| Cyprus | Premium TCP Europe | `97-1-cy.cg-dialup.net` |
-| Czech Republic | Premium TCP Europe | `97-1-cz.cg-dialup.net` |
-| Czech Republic | Premium UDP Europe | `87-1-cz.cg-dialup.net` |
-| Denmark | Premium TCP Europe | `97-1-dk.cg-dialup.net` |
-| Denmark | Premium UDP Europe | `87-1-dk.cg-dialup.net` |
-| Egypt | Premium TCP Europe | `97-1-eg.cg-dialup.net` |
-| Egypt | Premium UDP Europe | `87-1-eg.cg-dialup.net` |
-| Estonia | Premium UDP Europe | `87-1-ee.cg-dialup.net` |
-| Finland | Premium TCP Europe | `97-1-fi.cg-dialup.net` |
-| Finland | Premium UDP Europe | `87-1-fi.cg-dialup.net` |
-| France | Premium TCP Europe | `97-1-fr.cg-dialup.net` |
-| France | Premium UDP Europe | `87-1-fr.cg-dialup.net` |
-| Georgia | Premium TCP Europe | `97-1-ge.cg-dialup.net` |
-| Greece | Premium TCP Europe | `97-1-gr.cg-dialup.net` |
-| Greece | Premium UDP Europe | `87-1-gr.cg-dialup.net` |
-| Greenland | Premium TCP Europe | `97-1-gl.cg-dialup.net` |
-| Greenland | Premium UDP Europe | `87-1-gl.cg-dialup.net` |
-| Hong Kong | Premium TCP Asia | `96-1-hk.cg-dialup.net` |
-| Hong Kong | Premium UDP Asia | `95-1-hk.cg-dialup.net` |
-| Hungary | Premium TCP Europe | `97-1-hu.cg-dialup.net` |
-| Hungary | Premium UDP Europe | `87-1-hu.cg-dialup.net` |
-| Iceland | Premium TCP Europe | `97-1-is.cg-dialup.net` |
-| Iceland | Premium UDP Europe | `87-1-is.cg-dialup.net` |
-| India | Premium TCP Europe | `97-1-in.cg-dialup.net` |
-| Indonesia | Premium TCP Asia | `96-1-id.cg-dialup.net` |
-| Indonesia | Premium UDP Asia | `95-1-id.cg-dialup.net` |
-| Ireland | Premium TCP Europe | `97-1-ie.cg-dialup.net` |
-| Ireland | Premium UDP Europe | `87-1-ie.cg-dialup.net` |
-| Isle of Man | Premium TCP Europe | `97-1-im.cg-dialup.net` |
-| Israel | Premium UDP Europe | `87-1-il.cg-dialup.net` |
-| Italy | Premium TCP Europe | `97-1-it.cg-dialup.net` |
-| Italy | Premium UDP Europe | `87-1-it.cg-dialup.net` |
-| Japan | Premium TCP Asia | `96-1-jp.cg-dialup.net` |
-| Japan | Premium UDP Asia | `95-1-jp.cg-dialup.net` |
-| Kazakhstan | Premium TCP Europe | `97-1-kz.cg-dialup.net` |
-| Kazakhstan | Premium UDP Europe | `87-1-kz.cg-dialup.net` |
-| Korea | Premium TCP Asia | `96-1-kr.cg-dialup.net` |
-| Korea | Premium UDP Asia | `95-1-kr.cg-dialup.net` |
-| Latvia | Premium TCP Europe | `97-1-lv.cg-dialup.net` |
-| Latvia | Premium UDP Europe | `87-1-lv.cg-dialup.net` |
-| Liechtenstein | Premium TCP Europe | `97-1-li.cg-dialup.net` |
-| Liechtenstein | Premium UDP Europe | `87-1-li.cg-dialup.net` |
-| Lithuania | Premium TCP Europe | `97-1-lt.cg-dialup.net` |
-| Lithuania | Premium UDP Europe | `87-1-lt.cg-dialup.net` |
-| Luxembourg | Premium UDP Europe | `87-1-lu.cg-dialup.net` |
-| Macao | Premium TCP Asia | `96-1-mo.cg-dialup.net` |
-| Macedonia | Premium UDP Europe | `87-1-mk.cg-dialup.net` |
-| Malaysia | Premium UDP Asia | `95-1-my.cg-dialup.net` |
-| Malta | Premium TCP Europe | `97-1-mt.cg-dialup.net` |
-| Malta | Premium UDP Europe | `87-1-mt.cg-dialup.net` |
-| Mexico | Premium TCP USA | `93-1-mx.cg-dialup.net` |
-| Mexico | Premium UDP USA | `94-1-mx.cg-dialup.net` |
-| Moldova | Premium TCP Europe | `97-1-md.cg-dialup.net` |
-| Moldova | Premium UDP Europe | `87-1-md.cg-dialup.net` |
-| Monaco | Premium TCP Europe | `97-1-mc.cg-dialup.net` |
-| Monaco | Premium UDP Europe | `87-1-mc.cg-dialup.net` |
-| Mongolia | Premium UDP Asia | `95-1-mn.cg-dialup.net` |
-| Montenegro | Premium UDP Europe | `87-1-me.cg-dialup.net` |
-| Morocco | Premium TCP Europe | `97-1-ma.cg-dialup.net` |
-| Morocco | Premium UDP Europe | `87-1-ma.cg-dialup.net` |
-| Netherlands | Premium TCP Europe | `97-1-nl.cg-dialup.net` |
-| Netherlands | Premium UDP Europe | `87-1-nl.cg-dialup.net` |
-| New Zealand | Premium TCP Asia | `96-1-nz.cg-dialup.net` |
-| New Zealand | Premium UDP Asia | `95-1-nz.cg-dialup.net` |
-| Nigeria | Premium TCP Europe | `97-1-ng.cg-dialup.net` |
-| Nigeria | Premium UDP Europe | `87-1-ng.cg-dialup.net` |
-| Norway | Premium TCP Europe | `97-1-no.cg-dialup.net` |
-| Norway | Premium UDP Europe | `87-1-no.cg-dialup.net` |
-| Pakistan | Premium UDP Asia | `95-1-pk.cg-dialup.net` |
-| Philippines | Premium TCP Asia | `96-1-ph.cg-dialup.net` |
-| Philippines | Premium UDP Asia | `95-1-ph.cg-dialup.net` |
-| Poland | Premium UDP Europe | `87-1-pl.cg-dialup.net` |
-| Portugal | Premium TCP Europe | `97-1-pt.cg-dialup.net` |
-| Portugal | Premium UDP Europe | `87-1-pt.cg-dialup.net` |
-| Qatar | Premium TCP Europe | `97-1-qa.cg-dialup.net` |
-| Qatar | Premium UDP Europe | `87-1-qa.cg-dialup.net` |
-| Russian Federation | Premium UDP Europe | `87-1-ru.cg-dialup.net` |
-| Saudi Arabia | Premium TCP Europe | `97-1-sa.cg-dialup.net` |
-| Serbia | Premium TCP Europe | `97-1-rs.cg-dialup.net` |
-| Serbia | Premium UDP Europe | `87-1-rs.cg-dialup.net` |
-| Singapore | Premium TCP Asia | `96-1-sg.cg-dialup.net` |
-| Slovakia | Premium UDP Europe | `87-1-sk.cg-dialup.net` |
-| Slovenia | Premium TCP Europe | `97-1-si.cg-dialup.net` |
-| South Africa | Premium TCP Asia | `96-1-za.cg-dialup.net` |
-| South Africa | Premium TCP Europe | `97-1-za.cg-dialup.net` |
-| South Africa | Premium UDP Asia | `95-1-za.cg-dialup.net` |
-| Spain | Premium TCP Europe | `97-1-es.cg-dialup.net` |
-| Spain | Premium UDP Europe | `87-1-es.cg-dialup.net` |
-| Sri Lanka | Premium UDP Europe | `87-1-lk.cg-dialup.net` |
-| Sweden | Premium TCP Europe | `97-1-se.cg-dialup.net` |
-| Switzerland | Premium TCP Europe | `97-1-ch.cg-dialup.net` |
-| Switzerland | Premium UDP Europe | `87-1-ch.cg-dialup.net` |
-| Taiwan | Premium TCP Asia | `96-1-tw.cg-dialup.net` |
-| Taiwan | Premium UDP Asia | `95-1-tw.cg-dialup.net` |
-| Thailand | Premium TCP Asia | `96-1-th.cg-dialup.net` |
-| Turkey | Premium UDP Europe | `87-1-tr.cg-dialup.net` |
-| Ukraine | Premium TCP Europe | `97-1-ua.cg-dialup.net` |
-| Ukraine | Premium UDP Europe | `87-1-ua.cg-dialup.net` |
-| United Arab Emirates | Premium TCP Europe | `97-1-ae.cg-dialup.net` |
-| United Arab Emirates | Premium UDP Europe | `87-1-ae.cg-dialup.net` |
-| United Kingdom | Premium UDP Europe | `87-1-gb.cg-dialup.net` |
-| United States | Premium UDP USA | `94-1-us.cg-dialup.net` |
-| Venezuela | Premium UDP USA | `94-1-ve.cg-dialup.net` |
-| Vietnam | Premium TCP Asia | `96-1-vn.cg-dialup.net` |
-| Vietnam | Premium UDP Asia | `95-1-vn.cg-dialup.net` |
+| Country | Hostname | TCP | UDP |
+| --- | --- | --- | --- |
+| Albania | `87-1-al.cg-dialup.net` | ❎ | ✅ |
+| Albania | `97-1-al.cg-dialup.net` | ✅ | ❎ |
+| Algeria | `87-1-dz.cg-dialup.net` | ❎ | ✅ |
+| Algeria | `97-1-dz.cg-dialup.net` | ✅ | ❎ |
+| Andorra | `87-1-ad.cg-dialup.net` | ❎ | ✅ |
+| Andorra | `97-1-ad.cg-dialup.net` | ✅ | ❎ |
+| Argentina | `87-1-ar.cg-dialup.net` | ❎ | ✅ |
+| Argentina | `97-1-ar.cg-dialup.net` | ✅ | ❎ |
+| Armenia | `87-1-am.cg-dialup.net` | ❎ | ✅ |
+| Armenia | `97-1-am.cg-dialup.net` | ✅ | ❎ |
+| Australia | `87-1-au.cg-dialup.net` | ❎ | ✅ |
+| Australia | `97-1-au.cg-dialup.net` | ✅ | ❎ |
+| Austria | `87-1-at.cg-dialup.net` | ❎ | ✅ |
+| Austria | `97-1-at.cg-dialup.net` | ✅ | ❎ |
+| Bahamas | `87-1-bs.cg-dialup.net` | ❎ | ✅ |
+| Bahamas | `97-1-bs.cg-dialup.net` | ✅ | ❎ |
+| Bangladesh | `87-1-bd.cg-dialup.net` | ❎ | ✅ |
+| Bangladesh | `97-1-bd.cg-dialup.net` | ✅ | ❎ |
+| Belarus | `87-1-by.cg-dialup.net` | ❎ | ✅ |
+| Belarus | `97-1-by.cg-dialup.net` | ✅ | ❎ |
+| Belgium | `87-1-be.cg-dialup.net` | ❎ | ✅ |
+| Belgium | `97-1-be.cg-dialup.net` | ✅ | ❎ |
+| Bosnia and Herzegovina | `87-1-ba.cg-dialup.net` | ❎ | ✅ |
+| Bosnia and Herzegovina | `97-1-ba.cg-dialup.net` | ✅ | ❎ |
+| Brazil | `87-1-br.cg-dialup.net` | ❎ | ✅ |
+| Brazil | `97-1-br.cg-dialup.net` | ✅ | ❎ |
+| Bulgaria | `87-1-bg.cg-dialup.net` | ❎ | ✅ |
+| Bulgaria | `97-1-bg.cg-dialup.net` | ✅ | ❎ |
+| Cambodia | `87-1-kh.cg-dialup.net` | ❎ | ✅ |
+| Cambodia | `97-1-kh.cg-dialup.net` | ✅ | ❎ |
+| Canada | `87-1-ca.cg-dialup.net` | ❎ | ✅ |
+| Canada | `97-1-ca.cg-dialup.net` | ✅ | ❎ |
+| Chile | `87-1-cl.cg-dialup.net` | ❎ | ✅ |
+| Chile | `97-1-cl.cg-dialup.net` | ✅ | ❎ |
+| China | `87-1-cn.cg-dialup.net` | ❎ | ✅ |
+| China | `97-1-cn.cg-dialup.net` | ✅ | ❎ |
+| Colombia | `87-1-co.cg-dialup.net` | ❎ | ✅ |
+| Colombia | `97-1-co.cg-dialup.net` | ✅ | ❎ |
+| Costa Rica | `87-1-cr.cg-dialup.net` | ❎ | ✅ |
+| Costa Rica | `97-1-cr.cg-dialup.net` | ✅ | ❎ |
+| Croatia | `87-1-hr.cg-dialup.net` | ❎ | ✅ |
+| Croatia | `97-1-hr.cg-dialup.net` | ✅ | ❎ |
+| Cyprus | `87-1-cy.cg-dialup.net` | ❎ | ✅ |
+| Cyprus | `97-1-cy.cg-dialup.net` | ✅ | ❎ |
+| Czech Republic | `87-1-cz.cg-dialup.net` | ❎ | ✅ |
+| Czech Republic | `97-1-cz.cg-dialup.net` | ✅ | ❎ |
+| Denmark | `87-1-dk.cg-dialup.net` | ❎ | ✅ |
+| Denmark | `97-1-dk.cg-dialup.net` | ✅ | ❎ |
+| Egypt | `87-1-eg.cg-dialup.net` | ❎ | ✅ |
+| Egypt | `97-1-eg.cg-dialup.net` | ✅ | ❎ |
+| Estonia | `87-1-ee.cg-dialup.net` | ❎ | ✅ |
+| Estonia | `97-1-ee.cg-dialup.net` | ✅ | ❎ |
+| Finland | `87-1-fi.cg-dialup.net` | ❎ | ✅ |
+| Finland | `97-1-fi.cg-dialup.net` | ✅ | ❎ |
+| France | `87-1-fr.cg-dialup.net` | ❎ | ✅ |
+| France | `97-1-fr.cg-dialup.net` | ✅ | ❎ |
+| Georgia | `87-1-ge.cg-dialup.net` | ❎ | ✅ |
+| Georgia | `97-1-ge.cg-dialup.net` | ✅ | ❎ |
+| Germany | `87-1-de.cg-dialup.net` | ❎ | ✅ |
+| Germany | `97-1-de.cg-dialup.net` | ✅ | ❎ |
+| Greece | `87-1-gr.cg-dialup.net` | ❎ | ✅ |
+| Greece | `97-1-gr.cg-dialup.net` | ✅ | ❎ |
+| Greenland | `87-1-gl.cg-dialup.net` | ❎ | ✅ |
+| Greenland | `97-1-gl.cg-dialup.net` | ✅ | ❎ |
+| Hong Kong | `87-1-hk.cg-dialup.net` | ❎ | ✅ |
+| Hong Kong | `97-1-hk.cg-dialup.net` | ✅ | ❎ |
+| Hungary | `87-1-hu.cg-dialup.net` | ❎ | ✅ |
+| Hungary | `97-1-hu.cg-dialup.net` | ✅ | ❎ |
+| Iceland | `87-1-is.cg-dialup.net` | ❎ | ✅ |
+| Iceland | `97-1-is.cg-dialup.net` | ✅ | ❎ |
+| India | `87-1-in.cg-dialup.net` | ❎ | ✅ |
+| India | `97-1-in.cg-dialup.net` | ✅ | ❎ |
+| Indonesia | `87-1-id.cg-dialup.net` | ❎ | ✅ |
+| Indonesia | `97-1-id.cg-dialup.net` | ✅ | ❎ |
+| Iran | `87-1-ir.cg-dialup.net` | ❎ | ✅ |
+| Iran | `97-1-ir.cg-dialup.net` | ✅ | ❎ |
+| Ireland | `87-1-ie.cg-dialup.net` | ❎ | ✅ |
+| Ireland | `97-1-ie.cg-dialup.net` | ✅ | ❎ |
+| Isle of Man | `87-1-im.cg-dialup.net` | ❎ | ✅ |
+| Isle of Man | `97-1-im.cg-dialup.net` | ✅ | ❎ |
+| Israel | `87-1-il.cg-dialup.net` | ❎ | ✅ |
+| Israel | `97-1-il.cg-dialup.net` | ✅ | ❎ |
+| Italy | `87-1-it.cg-dialup.net` | ❎ | ✅ |
+| Italy | `97-1-it.cg-dialup.net` | ✅ | ❎ |
+| Japan | `87-1-jp.cg-dialup.net` | ❎ | ✅ |
+| Japan | `97-1-jp.cg-dialup.net` | ✅ | ❎ |
+| Kazakhstan | `87-1-kz.cg-dialup.net` | ❎ | ✅ |
+| Kazakhstan | `97-1-kz.cg-dialup.net` | ✅ | ❎ |
+| Kenya | `87-1-ke.cg-dialup.net` | ❎ | ✅ |
+| Kenya | `97-1-ke.cg-dialup.net` | ✅ | ❎ |
+| Korea | `87-1-kr.cg-dialup.net` | ❎ | ✅ |
+| Korea | `97-1-kr.cg-dialup.net` | ✅ | ❎ |
+| Latvia | `87-1-lv.cg-dialup.net` | ❎ | ✅ |
+| Latvia | `97-1-lv.cg-dialup.net` | ✅ | ❎ |
+| Liechtenstein | `87-1-li.cg-dialup.net` | ❎ | ✅ |
+| Liechtenstein | `97-1-li.cg-dialup.net` | ✅ | ❎ |
+| Lithuania | `87-1-lt.cg-dialup.net` | ❎ | ✅ |
+| Lithuania | `97-1-lt.cg-dialup.net` | ✅ | ❎ |
+| Luxembourg | `87-1-lu.cg-dialup.net` | ❎ | ✅ |
+| Luxembourg | `97-1-lu.cg-dialup.net` | ✅ | ❎ |
+| Macao | `87-1-mo.cg-dialup.net` | ❎ | ✅ |
+| Macao | `97-1-mo.cg-dialup.net` | ✅ | ❎ |
+| Macedonia | `87-1-mk.cg-dialup.net` | ❎ | ✅ |
+| Macedonia | `97-1-mk.cg-dialup.net` | ✅ | ❎ |
+| Malaysia | `87-1-my.cg-dialup.net` | ❎ | ✅ |
+| Malaysia | `97-1-my.cg-dialup.net` | ✅ | ❎ |
+| Malta | `87-1-mt.cg-dialup.net` | ❎ | ✅ |
+| Malta | `97-1-mt.cg-dialup.net` | ✅ | ❎ |
+| Mexico | `87-1-mx.cg-dialup.net` | ❎ | ✅ |
+| Mexico | `97-1-mx.cg-dialup.net` | ✅ | ❎ |
+| Moldova | `87-1-md.cg-dialup.net` | ❎ | ✅ |
+| Moldova | `97-1-md.cg-dialup.net` | ✅ | ❎ |
+| Monaco | `87-1-mc.cg-dialup.net` | ❎ | ✅ |
+| Monaco | `97-1-mc.cg-dialup.net` | ✅ | ❎ |
+| Mongolia | `87-1-mn.cg-dialup.net` | ❎ | ✅ |
+| Mongolia | `97-1-mn.cg-dialup.net` | ✅ | ❎ |
+| Montenegro | `87-1-me.cg-dialup.net` | ❎ | ✅ |
+| Montenegro | `97-1-me.cg-dialup.net` | ✅ | ❎ |
+| Morocco | `87-1-ma.cg-dialup.net` | ❎ | ✅ |
+| Morocco | `97-1-ma.cg-dialup.net` | ✅ | ❎ |
+| Netherlands | `87-1-nl.cg-dialup.net` | ❎ | ✅ |
+| Netherlands | `97-1-nl.cg-dialup.net` | ✅ | ❎ |
+| New Zealand | `87-1-nz.cg-dialup.net` | ❎ | ✅ |
+| New Zealand | `97-1-nz.cg-dialup.net` | ✅ | ❎ |
+| Nigeria | `87-1-ng.cg-dialup.net` | ❎ | ✅ |
+| Nigeria | `97-1-ng.cg-dialup.net` | ✅ | ❎ |
+| Norway | `87-1-no.cg-dialup.net` | ❎ | ✅ |
+| Norway | `97-1-no.cg-dialup.net` | ✅ | ❎ |
+| Pakistan | `87-1-pk.cg-dialup.net` | ❎ | ✅ |
+| Pakistan | `97-1-pk.cg-dialup.net` | ✅ | ❎ |
+| Panama | `87-1-pa.cg-dialup.net` | ❎ | ✅ |
+| Panama | `97-1-pa.cg-dialup.net` | ✅ | ❎ |
+| Philippines | `87-1-ph.cg-dialup.net` | ❎ | ✅ |
+| Philippines | `97-1-ph.cg-dialup.net` | ✅ | ❎ |
+| Poland | `87-1-pl.cg-dialup.net` | ❎ | ✅ |
+| Poland | `97-1-pl.cg-dialup.net` | ✅ | ❎ |
+| Portugal | `87-1-pt.cg-dialup.net` | ❎ | ✅ |
+| Portugal | `97-1-pt.cg-dialup.net` | ✅ | ❎ |
+| Qatar | `87-1-qa.cg-dialup.net` | ❎ | ✅ |
+| Qatar | `97-1-qa.cg-dialup.net` | ✅ | ❎ |
+| Romania | `87-1-ro.cg-dialup.net` | ❎ | ✅ |
+| Romania | `87-8-ro.cg-dialup.net` | ❎ | ✅ |
+| Romania | `97-1-ro.cg-dialup.net` | ✅ | ❎ |
+| Romania | `97-8-ro.cg-dialup.net` | ✅ | ❎ |
+| Russian Federation | `87-1-ru.cg-dialup.net` | ❎ | ✅ |
+| Russian Federation | `97-1-ru.cg-dialup.net` | ✅ | ❎ |
+| Saudi Arabia | `87-1-sa.cg-dialup.net` | ❎ | ✅ |
+| Saudi Arabia | `97-1-sa.cg-dialup.net` | ✅ | ❎ |
+| Serbia | `87-1-rs.cg-dialup.net` | ❎ | ✅ |
+| Serbia | `97-1-rs.cg-dialup.net` | ✅ | ❎ |
+| Singapore | `87-1-sg.cg-dialup.net` | ❎ | ✅ |
+| Singapore | `97-1-sg.cg-dialup.net` | ✅ | ❎ |
+| Slovakia | `87-1-sk.cg-dialup.net` | ❎ | ✅ |
+| Slovakia | `97-1-sk.cg-dialup.net` | ✅ | ❎ |
+| Slovenia | `87-1-si.cg-dialup.net` | ❎ | ✅ |
+| Slovenia | `97-1-si.cg-dialup.net` | ✅ | ❎ |
+| South Africa | `87-1-za.cg-dialup.net` | ❎ | ✅ |
+| South Africa | `97-1-za.cg-dialup.net` | ✅ | ❎ |
+| Spain | `87-1-es.cg-dialup.net` | ❎ | ✅ |
+| Spain | `97-1-es.cg-dialup.net` | ✅ | ❎ |
+| Sri Lanka | `87-1-lk.cg-dialup.net` | ❎ | ✅ |
+| Sri Lanka | `97-1-lk.cg-dialup.net` | ✅ | ❎ |
+| Sweden | `87-1-se.cg-dialup.net` | ❎ | ✅ |
+| Sweden | `97-1-se.cg-dialup.net` | ✅ | ❎ |
+| Switzerland | `87-1-ch.cg-dialup.net` | ❎ | ✅ |
+| Switzerland | `97-1-ch.cg-dialup.net` | ✅ | ❎ |
+| Taiwan | `87-1-tw.cg-dialup.net` | ❎ | ✅ |
+| Taiwan | `97-1-tw.cg-dialup.net` | ✅ | ❎ |
+| Thailand | `87-1-th.cg-dialup.net` | ❎ | ✅ |
+| Thailand | `97-1-th.cg-dialup.net` | ✅ | ❎ |
+| Turkey | `87-1-tr.cg-dialup.net` | ❎ | ✅ |
+| Turkey | `97-1-tr.cg-dialup.net` | ✅ | ❎ |
+| Ukraine | `87-1-ua.cg-dialup.net` | ❎ | ✅ |
+| Ukraine | `97-1-ua.cg-dialup.net` | ✅ | ❎ |
+| United Arab Emirates | `87-1-ae.cg-dialup.net` | ❎ | ✅ |
+| United Arab Emirates | `97-1-ae.cg-dialup.net` | ✅ | ❎ |
+| United Kingdom | `87-1-gb.cg-dialup.net` | ❎ | ✅ |
+| United Kingdom | `97-1-gb.cg-dialup.net` | ✅ | ❎ |
+| United States | `87-1-us.cg-dialup.net` | ❎ | ✅ |
+| United States | `97-1-us.cg-dialup.net` | ✅ | ❎ |
+| Venezuela | `87-1-ve.cg-dialup.net` | ❎ | ✅ |
+| Venezuela | `97-1-ve.cg-dialup.net` | ✅ | ❎ |
+| Vietnam | `87-1-vn.cg-dialup.net` | ❎ | ✅ |
+| Vietnam | `97-1-vn.cg-dialup.net` | ✅ | ❎ |
