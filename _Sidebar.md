@@ -50,6 +50,7 @@
 - [Updating servers](Updating-servers)
 - [Docker secrets](Docker-secrets)
 - [OpenVPN configuration file](OpenVPN-configuration-file)
+- [Health options](Health-options)
 - [Other options](Other-options)
 
 ## FAQ
