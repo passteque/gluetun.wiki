@@ -4,8 +4,8 @@
 # OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN \
 -e VPNSP=custom -e VPN_TYPE=openvpn \
--v /yourpath/yourconfig.conf:/gluetun/config.conf \
--e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf:ro \
+-v /yourpath/yourconfig.conf:/gluetun/config.conf:ro \
+-e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc qmcgaw/gluetun
 ```
 
