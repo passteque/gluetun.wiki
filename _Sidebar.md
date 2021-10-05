@@ -19,6 +19,7 @@
   - [IVPN](IVPN)
   - [Mullvad](Mullvad)
   - [NordVPN](NordVPN)
+  - [Perfect privacy](Perfect-privacy)
   - [Privado](Privado)
   - [Private internet access](Private-internet-access)
   - [PrivateVPN](PrivateVPN)

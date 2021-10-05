@@ -1,0 +1,77 @@
+## TLDR
+
+```sh
+docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=perfectprivacy \
+-e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
+-e CITY=Amsterdam qmcgaw/gluetun
+```
+
+```yml
+version: "3"
+services:
+  gluetun:
+    image: qmcgaw/gluetun
+    cap_add:
+      - NET_ADMIN
+    environment:
+      - VPNSP=perfectprivacy
+      - OPENVPN_USER=abc
+      - OPENVPN_PASSWORD=abc
+      - CITY=Amsterdam
+```
+
+## Required environment variables
+
+- `VPNSP=perfectprivacy`
+- `OPENVPN_USER`
+- `OPENVPN_PASSWORD`
+
+## Optional environment variables
+
+- `CITY`: Comma separated list of [cities](#Servers)
+
+## Servers
+
+⚠️ this information may become outdated, see [Outdated servers](Outdated-servers)
+
+| City | TCP | UDP |
+| --- | --- | --- |
+| Amsterdam | ✅ | ✅ |
+| Basel | ✅ | ✅ |
+| Belgrade | ✅ | ✅ |
+| Berlin | ✅ | ✅ |
+| Bucharest | ✅ | ✅ |
+| Calais | ✅ | ✅ |
+| Chicago | ✅ | ✅ |
+| Copenhagen | ✅ | ✅ |
+| Dallas | ✅ | ✅ |
+| Erfurt | ✅ | ✅ |
+| Frankfurt | ✅ | ✅ |
+| Hamburg | ✅ | ✅ |
+| Hongkong | ✅ | ✅ |
+| Istanbul | ✅ | ✅ |
+| Jerusalem | ✅ | ✅ |
+| London | ✅ | ✅ |
+| LosAngeles | ✅ | ✅ |
+| Madrid | ✅ | ✅ |
+| Malmoe | ✅ | ✅ |
+| Manchester | ✅ | ✅ |
+| Miami | ✅ | ✅ |
+| Milan | ✅ | ✅ |
+| Montreal | ✅ | ✅ |
+| Moscow | ✅ | ✅ |
+| NewYork | ✅ | ✅ |
+| Nuremberg | ✅ | ✅ |
+| Oslo | ✅ | ✅ |
+| Paris | ✅ | ✅ |
+| Prague | ✅ | ✅ |
+| Reykjavik | ✅ | ✅ |
+| Riga | ✅ | ✅ |
+| Rotterdam | ✅ | ✅ |
+| Singapore | ✅ | ✅ |
+| Steinsel | ✅ | ✅ |
+| Stockholm | ✅ | ✅ |
+| Strasbourg | ✅ | ✅ |
+| Sydney | ✅ | ✅ |
+| Tokyo | ✅ | ✅ |
+| Zurich | ✅ | ✅ |
