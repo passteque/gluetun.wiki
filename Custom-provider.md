@@ -9,7 +9,7 @@ docker run -it --rm --cap-add=NET_ADMIN \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc qmcgaw/gluetun
 ```
 
-💁 See the [Openvpn configuration file page]((Openvpn-configuration-file)) for information on how to set this up.
+💁 See the [Openvpn configuration file page]((OpenVPN-configuration-file)) for information on how to set this up.
 
 ```sh
 # Wireguard
