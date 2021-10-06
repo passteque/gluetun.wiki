@@ -1,7 +1,7 @@
 ## TLDR
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=perfectprivacy \
+docker run -it --rm --cap-add=NET_ADMIN -e VPNSP="perfect privacy" \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -e CITY=Amsterdam qmcgaw/gluetun
 ```
@@ -14,7 +14,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=perfectprivacy
+      - VPNSP=perfect privacy
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - CITY=Amsterdam
@@ -22,7 +22,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=perfectprivacy`
+- `VPNSP=perfect privacy`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 
