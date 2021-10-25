@@ -23,7 +23,7 @@ services:
 ## Required environment variables
 
 - `VPNSP=protonvpn`
-- `OPENVPN_USER`
+- `OPENVPN_USER` is your **OPENVPN specific** username
 - `OPENVPN_PASSWORD`
 
 ## Optional environment variables
