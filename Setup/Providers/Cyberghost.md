@@ -1,7 +1,7 @@
 ## TLDR
 
-1. Follow the steps here: [Client key](Client-key)
-1. Follow the steps here: [Client certificate](Client-certificate)
+1. Follow the steps here: [Client key](OpenVPN-client-key)
+1. Follow the steps here: [Client certificate](OpenVPN-client-certificate)
 
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=cyberghost \

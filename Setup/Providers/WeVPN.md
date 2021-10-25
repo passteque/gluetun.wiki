@@ -2,7 +2,7 @@
 
 💁 To use with Wireguard, see [Wireguard#Custom-setup](Wireguard#Custom-setup).
 
-1. Follow the steps here: [Client key](Client-key)
+1. Follow the steps here: [Client key](OpenVPN-client-key)
 
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=wevpn \
