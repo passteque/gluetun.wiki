@@ -31,6 +31,7 @@ services:
 - `COUNTRY`: Comma separated list of [countries](#Servers)
 - `CITY`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+- `OPENVPN_PORT`: Custom OpenVPN server endpoint port to use
 
 ## Servers
 
