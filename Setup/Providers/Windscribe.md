@@ -14,6 +14,7 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=windscribe \
 -e VPN_TYPE=wireguard \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESS="10.64.222.21/32" \
+-e WIREGUARD_PRESHARED_KEY= \
 -e REGION=Netherlands qmcgaw/gluetun
 ```
 
@@ -29,6 +30,7 @@ services:
       - VPN_TYPE=wireguard
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESS=10.64.222.21/32
+      - WIREGUARD_PRESHARED_KEY=
       - REGION=Netherlands
 ```
 
@@ -45,6 +47,7 @@ services:
 
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes key in base64 format. Note this is specific by user and the same for all servers.
 - `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`. Note this is specific by user and the same for all servers.
+- `WIREGUARD_PRESHARED_KEY` is your optional preshared key
 
 ## Optional environment variables
 
