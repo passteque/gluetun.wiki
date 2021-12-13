@@ -80,7 +80,7 @@ pull-filter ignore "auth-token"
 
 The following OpenVPN environment variables have no effect:
 
-- `PROTOCOL` - the protocol is determined from your configuration file only.
+- `OPENVPN_PROTOCOL` - the protocol is determined from your configuration file only.
 - `OPENVPN_CLIENTKEY_SECRETFILE`
 - `OPENVPN_CLIENTCRT_SECRETFILE`
 - `OPENVPN_TARGET_IP`
