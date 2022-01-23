@@ -57,7 +57,7 @@
 ## FAQ
 
 - [Iptables errors](Iptables)
-- [OpenVPN errors](OpenVPN)
+- [OpenVPN errors](OpenVPN-errors)
 - [Bandwidth speeds](Bandwidth-speeds)
 - [Explanations](Explanations)
 
