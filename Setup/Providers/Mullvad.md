@@ -42,7 +42,8 @@ services:
 ### Wireguard only
 
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes key in base64 format. Note this is specific by user and the same for all servers.
-- `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`. Note this is specific by user and the same for all servers.
+- `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`.
+Note this is specific by Wireguard keypair and the same for all servers.
 
 ## Optional environment variables
 
