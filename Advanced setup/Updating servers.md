@@ -7,15 +7,16 @@
 
 ## Update mechanism
 
-The update mechanism works for all VPN service providers, and merges information built in the program of the Docker image with the information persisted in your `/gluetun/servers.json` file. For each provider, it takes the most recent information and discards the older one. That way you can either pull the Docker image or update the servers information yourself.
+The update mechanism merges information built in the program of the Docker image with the information persisted in your `/gluetun/servers.json` file.
+For each VPN provider, it takes the most recent information and discards the older one. That way you can either pull the Docker image or update the servers information yourself. The update mechanism can work for any or all of the VPN service providers supported.
 
 ## Periodic update
 
-The best way is to set the environment variable `UPDATE_PERIOD=24h` for example, which is disabled by default. This means every 24 hours, after the tunnel is ready, the container will update all the servers information for all service providers.
+The best way is to set the environment variable `UPDATE_PERIOD=24h` for example, which is disabled by default. This means every 24 hours, after the tunnel is ready, the container will update the servers information for the chosen service providers.
+The update can work for all VPN service providers but defaults to the VPN provider chosen at container start.
+You can modify the VPN service providers to update data for with `UPDATER_VPN_SERVICE_PROVIDERS`.
 
 ⚠️ This does *a lot* of DNS requests (especially for Cyberghost and Windscribe)
-
-💁 This will be changed to update the servers information for the vpn service provider you currently use in the future
 
 ## CLI operation
 
@@ -28,7 +29,7 @@ docker run -it --rm qmcgaw/gluetun update -help
 To update your servers.json file with, for example `mullvad`, use:
 
 ```sh
-docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -enduser -mullvad
+docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -enduser -providers mullvad
 ```
 
 Note that this operation is very quick 🚀 for some providers (`pia`, `mullvad`, `nordvpn`, ...) and very slow 🐢 for other providers (`cyberghost`, `windscribe`, ...).
