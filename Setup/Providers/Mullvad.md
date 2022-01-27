@@ -52,7 +52,7 @@ Note this is specific by Wireguard keypair and the same for all servers.
 - `CITY`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 - `ISP`: Comma separated list of [ISPs](#Servers)
-- `OWNED`: If the VPN server is owned by Mullvad. It defaults to `no`, meaning it includes all servers. It can be set to `yes`. |
+- `OWNED_ONLY`: If the VPN server is owned by Mullvad. It defaults to `no`, meaning it includes all servers. It can be set to `yes`.
 - `OPENVPN_PORT`: Custom OpenVPN server endpoint port to use
   - For TCP: `80`, `443` or `1401`
   - For UDP: `53`, `1194`, `1195`, `1196`, `1197`, `1300`, `1301`, `1302`, `1303` or `1400`
