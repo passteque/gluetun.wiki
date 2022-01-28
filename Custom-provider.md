@@ -16,7 +16,7 @@ docker run -it --rm --cap-add=NET_ADMIN \
 docker run -it --rm --cap-add=NET_ADMIN \
 -e VPNSP=custom -e VPN_TYPE=wireguard \
 -e VPN_ENDPOINT_IP=1.2.3.4 \
--e WIREGUARD_ENDPOINT_PORT=51820 \
+-e VPN_ENDPOINT_PORT=51820 \
 -e WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0= \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
@@ -42,7 +42,7 @@ services:
 
       # For Wireguard
       - VPN_ENDPOINT_IP=1.2.3.4
-      - WIREGUARD_ENDPOINT_PORT=51820
+      - VPN_ENDPOINT_PORT=51820
       - WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0=
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
@@ -60,7 +60,7 @@ services:
 ### Wireguard only
 
 - `VPN_ENDPOINT_IP`: the server endpoint IP address
-- `WIREGUARD_ENDPOINT_PORT`: the server endpoint port
+- `VPN_ENDPOINT_PORT`: the server endpoint port
 - `WIREGUARD_PUBLIC_KEY` is the server 32 bytes public key in base64 format.
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes private key in base64 format.
 - `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`.

@@ -34,7 +34,7 @@ services:
 - `SERVER_NAME`: Comma separated list of [server names](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 - `FREE_ONLY`: Filter only free tier servers by setting it to `on`. It defaults to `off`.
-- `OPENVPN_PORT`: Custom OpenVPN server endpoint port to use
+- `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port to use
   - For TCP: `443`, `5995` or `8443`
   - For UDP: `80`, `443`, `1194`, `4569`, `5060`
   - Defaults are `1194` for UDP and `443` for TCP
