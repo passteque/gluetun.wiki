@@ -46,6 +46,7 @@
 - [HTTP proxy options](HTTP-proxy-options)
 - [Firewall options](Firewall-options)
 - [DNS options](DNS-options)
+- [HTTP control server](HTTP-control-server)
 - [HTTP control server options](HTTP-control-server-options)
 - [Outdated servers](Outdated-servers)
 - [Updating servers](Updating-servers)
