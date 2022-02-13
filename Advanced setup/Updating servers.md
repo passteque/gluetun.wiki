@@ -32,7 +32,7 @@ To update your servers.json file with, for example `mullvad`, use:
 docker run -it --rm -v /yourpath:/gluetun qmcgaw/gluetun update -enduser -providers mullvad
 ```
 
-Note that this operation is very quick 🚀 for some providers (`pia`, `mullvad`, `nordvpn`, ...) and very slow 🐢 for other providers (`cyberghost`, `windscribe`, ...).
+Note that this operation is very quick 🚀 for some providers (`private internet access`, `mullvad`, `nordvpn`, ...) and very slow 🐢 for other providers (`cyberghost`, `windscribe`, ...).
 
 ⚠️ This will show your ISP/Government/Sniffing actors that you access some VPN service providers and try to resolve their server hostnames.
 That might not be the best solution depending on your location. Plus some of the requests might be blocked, hence not allowing certain server information to be updated.
