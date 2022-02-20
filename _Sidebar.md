@@ -57,6 +57,7 @@
 
 ## FAQ
 
+- [TUN device errors](TUN-device-errors)
 - [Iptables errors](Iptables-errors)
 - [OpenVPN errors](OpenVPN-errors)
 - [Bandwidth speeds](Bandwidth-speeds)
