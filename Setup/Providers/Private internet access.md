@@ -32,7 +32,7 @@ services:
 ## Optional environment variables
 
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
-- `SERVER_NAME`: Comma separated list of [server names](#Servers)
+- `SERVER_NAMES`: Comma separated list of [server names](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 - `PIA_ENCRYPTION`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port
