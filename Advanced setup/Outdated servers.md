@@ -9,13 +9,13 @@ If you encounter some server information which is outdated, you can do the follo
 You can try environment variables, such as setting `SERVER_REGION=somevalue` and the program will exit, stating which options are available depending on the VPN service provider selected. For example:
 
 ```sh
-docker run -it --rm -e VPNSP=mullvad -e OPENVPN_USER=abc -e CITY=dummy qmcgaw/gluetun
+docker run -it --rm -e VPNSP=mullvad -e OPENVPN_USER=abc -e SERVER_CITIES=dummy qmcgaw/gluetun
 ```
 
 will give you
 
 ```log
-ERROR environment variable "CITY": invalid values found: value "dummy" at position 1: possible values are: Adelaide, Amsterdam, Athens, Atlanta GA, Auckland, Belgrade, Brisbane, Brussels, Bucharest, Budapest, Canberra, Chicago IL, Chisinau, Copenhagen, Dallas TX, Denver CO, Dubai, Dublin, Frankfurt, Gothenburg, Helsingborg, Helsinki, Hong Kong, London, Los Angeles CA, Luxembourg, Madrid, Malmö, Manchester, Melbourne, Miami FL, Milan, Montreal, New York NY, Nis, Oslo, Paris, Perth, Phoenix AZ, Prague, Raleigh NC, Riga, Salt Lake City UT, San Jose CA, Sao Paulo, Seattle WA, Secaucus NJ, Singapore, Sofia, Stockholm, Sydney, Tel Aviv, Tirana, Tokyo, Toronto, Vancouver, Vienna, Warsaw, Zurich
+ERROR environment variable "SERVER_CITIES": invalid values found: value "dummy" at position 1: possible values are: Adelaide, Amsterdam, Athens, Atlanta GA, Auckland, Belgrade, Brisbane, Brussels, Bucharest, Budapest, Canberra, Chicago IL, Chisinau, Copenhagen, Dallas TX, Denver CO, Dubai, Dublin, Frankfurt, Gothenburg, Helsingborg, Helsinki, Hong Kong, London, Los Angeles CA, Luxembourg, Madrid, Malmö, Manchester, Melbourne, Miami FL, Milan, Montreal, New York NY, Nis, Oslo, Paris, Perth, Phoenix AZ, Prague, Raleigh NC, Riga, Salt Lake City UT, San Jose CA, Sao Paulo, Seattle WA, Secaucus NJ, Singapore, Sofia, Stockholm, Sydney, Tel Aviv, Tirana, Tokyo, Toronto, Vancouver, Vienna, Warsaw, Zurich
 INFO Shutdown successful
 ```
 

@@ -3,7 +3,7 @@
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP="perfect privacy" \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e CITY=Amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=Amsterdam qmcgaw/gluetun
 ```
 
 ```yml
@@ -17,7 +17,7 @@ services:
       - VPNSP=perfect privacy
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - CITY=Amsterdam
+      - SERVER_CITIES=Amsterdam
 ```
 
 ## Required environment variables
@@ -28,7 +28,7 @@ services:
 
 ## Optional environment variables
 
-- `CITY`: Comma separated list of [cities](#Servers)
+- `SERVER_CITIES`: Comma separated list of [cities](#Servers)
 
 ## Servers
 

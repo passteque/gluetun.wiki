@@ -4,7 +4,7 @@
 # OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=ivpn \
 -e VPN_TYPE=openvpn -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e CITY=amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
 ```sh
@@ -13,7 +13,7 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=ivpn \
 -e VPN_TYPE=wireguard \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESS="10.64.222.21/32" \
--e CITY=amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
 ```yml
@@ -28,7 +28,7 @@ services:
       - VPN_TYPE=wireguard
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESS=10.64.222.21/32
-      - CITY=Amsterdam
+      - SERVER_CITIES=Amsterdam
 ```
 
 ## Required environment variables
@@ -48,7 +48,7 @@ services:
 ## Optional environment variables
 
 - `COUNTRY`: Comma separated list of [countries](#Servers)
-- `CITY`: Comma separated list of [cities](#Servers)
+- `SERVER_CITIES`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `ISP`: Comma separated list of [ISPs](#Servers)
 - `VPN_ENDPOINT_PORT`: Custom Wireguard server endpoint port to use, which can be one of: `2049`, `2050`, `53`, `30587`, `41893`, `48574`, `58237`

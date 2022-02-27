@@ -4,7 +4,7 @@
 # OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=mullvad \
 -e VPN_TYPE=openvpn -e OPENVPN_USER=1355131650462193 \
--e CITY=amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
 ```sh
@@ -13,7 +13,7 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=mullvad \
 -e VPN_TYPE=wireguard \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESS="10.64.222.21/32" \
--e CITY=amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
 ```yml
@@ -28,7 +28,7 @@ services:
       - VPN_TYPE=wireguard
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESS=10.64.222.21/32
-      - CITY=Amsterdam
+      - SERVER_CITIES=Amsterdam
 ```
 
 ## Required environment variables
@@ -49,7 +49,7 @@ Note this is specific by Wireguard keypair and the same for all servers.
 ## Optional environment variables
 
 - `COUNTRY`: Comma separated list of [countries](#Servers)
-- `CITY`: Comma separated list of [cities](#Servers)
+- `SERVER_CITIES`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `ISP`: Comma separated list of [ISPs](#Servers)
 - `OWNED_ONLY`: If the VPN server is owned by Mullvad. It defaults to `no`, meaning it includes all servers. It can be set to `yes`.

@@ -7,7 +7,7 @@
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=wevpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e CITY=Amsterdam qmcgaw/gluetun
+-e SERVER_CITIES=Amsterdam qmcgaw/gluetun
 ```
 
 ```yml
@@ -21,7 +21,7 @@ services:
       - VPNSP=wevpn
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - CITY=Amsterdam
+      - SERVER_CITIES=Amsterdam
 ```
 
 ## Required environment variables
@@ -32,7 +32,7 @@ services:
 
 ## Optional environment variables
 
-- `CITY`: Comma separated list of [cities](#Servers)
+- `SERVER_CITIES`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port
   - For TCP: `53`, `1195`, `1199` or `2018`
