@@ -20,7 +20,7 @@ docker run -it --rm --cap-add=NET_ADMIN \
 -e WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0= \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
--e WIREGUARD_ADDRESS="10.64.222.21/32" \
+-e WIREGUARD_ADDRESSES="10.64.222.21/32" \
 qmcgaw/gluetun
 ```
 
@@ -46,7 +46,7 @@ services:
       - WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0=
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
-      - WIREGUARD_ADDRESS=10.64.222.21/32
+      - WIREGUARD_ADDRESSES=10.64.222.21/32
 ```
 
 ## Required environment variables
@@ -63,4 +63,4 @@ services:
 - `VPN_ENDPOINT_PORT`: the server endpoint port
 - `WIREGUARD_PUBLIC_KEY` is the server 32 bytes public key in base64 format.
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes private key in base64 format.
-- `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`.
+- `WIREGUARD_ADDRESSES` is your IP network interface address in the format `xx.xx.xx.xx/xx`.

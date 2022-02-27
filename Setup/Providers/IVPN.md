@@ -12,7 +12,7 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=ivpn \
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=ivpn \
 -e VPN_TYPE=wireguard \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
--e WIREGUARD_ADDRESS="10.64.222.21/32" \
+-e WIREGUARD_ADDRESSES="10.64.222.21/32" \
 -e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
@@ -27,7 +27,7 @@ services:
       - VPN_SERVICE_PROVIDER=ivpn
       - VPN_TYPE=wireguard
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
-      - WIREGUARD_ADDRESS=10.64.222.21/32
+      - WIREGUARD_ADDRESSES=10.64.222.21/32
       - SERVER_CITIES=Amsterdam
 ```
 
@@ -43,7 +43,7 @@ services:
 ### Wireguard only
 
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes key in base64 format. Note this is specific by user and the same for all servers.
-- `WIREGUARD_ADDRESS` is your IP network interface address in the format `xx.xx.xx.xx/xx`. Note this is specific by user and the same for all servers.
+- `WIREGUARD_ADDRESSES` is your IP network interface address in the format `xx.xx.xx.xx/xx`. Note this is specific by user and the same for all servers.
 
 ## Optional environment variables
 
