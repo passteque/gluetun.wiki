@@ -30,7 +30,7 @@ This is useful for some clients such as Chrome, Firefox or Kodi.
     - Enter the Docker host (i.e. `192.168.1.10`) as the server IP
     - Enter port TCP (and UDP, if available) `8388` as the server port
     - Use the password you have set with `SHADOWSOCKS_PASSWORD`
-    - Choose the encryption method/algorithm to the method you specified in `SHADOWSOCKS_METHOD`
+    - Choose the encryption method/algorithm to the method you specified in `SHADOWSOCKS_CIPHER`
 1. If you set `SHADOWSOCKS_LOG` to `on`, (a lot) more information will be logged in the Docker logs
 
 ## Access your LAN through Gluetun
