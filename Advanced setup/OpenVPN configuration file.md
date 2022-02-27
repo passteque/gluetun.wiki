@@ -17,13 +17,13 @@ In the following we assume your custom openvpn configuration file is named `cust
 1. Bind mount your `custom.conf` file to `/gluetun/custom.conf`. If you have other files such as `ca.crt` or `up.sh`, bind mount them to `/gluetun/` as well.
 1. If you have other files referenced in your `custom.conf` such as `ca ca.crt` or `up up.sh`, change the paths to be absolute such as `ca /gluetun/ca.crt` and `up /gluetun/up.sh`. This is because your configuration file `custom.conf` is read, parsed, modified and written somewhere else at runtime.
 1. Set the environment variables:
-    - `VPNSP=custom`
+    - `VPN_SERVICE_PROVIDER=custom`
     - `OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf`
 1. The environment variables `OPENVPN_USER` and `OPENVPN_PASSWORD` are not enforced but should be set if you use authentication.
 1. Run the container for example with:
 
     ```sh
-    docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=custom -e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf -v /yourpath/custom.conf:/gluetun.custom.conf:ro -e OPENVPN_USER="youruser" -e OPENVPN_PASSWORD="yourpassword" qmcgaw/gluetun
+    docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=custom -e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf -v /yourpath/custom.conf:/gluetun.custom.conf:ro -e OPENVPN_USER="youruser" -e OPENVPN_PASSWORD="yourpassword" qmcgaw/gluetun
     ```
 
 ## Implicit behavior

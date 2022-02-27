@@ -1,7 +1,7 @@
 ## TLDR
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP="private internet access" \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER="private internet access" \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -v gluetun:/gluetun \
 -e SERVER_REGION=Netherlands qmcgaw/gluetun
@@ -17,7 +17,7 @@ services:
     volumes:
       - gluetun:/gluetun
     environment:
-      - VPNSP=private internet access
+      - VPN_SERVICE_PROVIDER=private internet access
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_REGION=Netherlands
@@ -25,7 +25,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=private internet access`
+- `VPN_SERVICE_PROVIDER=private internet access`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 

@@ -1,7 +1,7 @@
 ## TLDR
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=vyprvpn \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=vyprvpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -e SERVER_REGION=Netherlands qmcgaw/gluetun
 ```
@@ -14,7 +14,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=vyprvpn
+      - VPN_SERVICE_PROVIDER=vyprvpn
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_REGION=Netherlands
@@ -22,7 +22,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=vyprvpn`
+- `VPN_SERVICE_PROVIDER=vyprvpn`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 

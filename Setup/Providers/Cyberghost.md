@@ -4,7 +4,7 @@
 1. Follow the steps here: [Client certificate](OpenVPN-client-certificate)
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=cyberghost \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=cyberghost \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -v /yourpath:/gluetun \
 -e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
@@ -18,7 +18,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=cyberghost
+      - VPN_SERVICE_PROVIDER=cyberghost
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_COUNTRIES=Netherlands
@@ -28,7 +28,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=cyberghost`
+- `VPN_SERVICE_PROVIDER=cyberghost`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 

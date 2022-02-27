@@ -3,7 +3,7 @@
 ```sh
 # OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN \
--e VPNSP=custom -e VPN_TYPE=openvpn \
+-e VPN_SERVICE_PROVIDER=custom -e VPN_TYPE=openvpn \
 -v /yourpath/yourconfig.conf:/gluetun/config.conf:ro \
 -e OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc qmcgaw/gluetun
@@ -14,7 +14,7 @@ docker run -it --rm --cap-add=NET_ADMIN \
 ```sh
 # Wireguard
 docker run -it --rm --cap-add=NET_ADMIN \
--e VPNSP=custom -e VPN_TYPE=wireguard \
+-e VPN_SERVICE_PROVIDER=custom -e VPN_TYPE=wireguard \
 -e VPN_ENDPOINT_IP=1.2.3.4 \
 -e VPN_ENDPOINT_PORT=51820 \
 -e WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0= \
@@ -34,7 +34,7 @@ services:
     volumes:
       - ./yourovpnconfig.conf:/gluetun/config.conf:ro
     environment:
-      - VPNSP=custom
+      - VPN_SERVICE_PROVIDER=custom
       - VPN_TYPE=wireguard
 
       # For OpenVPN
@@ -51,7 +51,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=custom`
+- `VPN_SERVICE_PROVIDER=custom`
 
 ### OpenVPN only
 

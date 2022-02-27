@@ -2,14 +2,14 @@
 
 ```sh
 # OpenVPN
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=mullvad \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=mullvad \
 -e VPN_TYPE=openvpn -e OPENVPN_USER=1355131650462193 \
 -e SERVER_CITIES=amsterdam qmcgaw/gluetun
 ```
 
 ```sh
 # Wireguard
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=mullvad \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=mullvad \
 -e VPN_TYPE=wireguard \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESS="10.64.222.21/32" \
@@ -24,7 +24,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=mullvad
+      - VPN_SERVICE_PROVIDER=mullvad
       - VPN_TYPE=wireguard
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESS=10.64.222.21/32
@@ -33,7 +33,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=mullvad`
+- `VPN_SERVICE_PROVIDER=mullvad`
 
 ### OpenVPN only
 

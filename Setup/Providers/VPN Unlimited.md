@@ -8,7 +8,7 @@ For OpenVPN:
 1. Follow the steps here: [Client certificate](OpenVPN-client-certificate)
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP="vpn unlimited" \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER="vpn unlimited" \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
@@ -21,7 +21,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=vpn unlimited
+      - VPN_SERVICE_PROVIDER=vpn unlimited
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_COUNTRIES=Netherlands
@@ -29,7 +29,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=vpn unlimited`
+- `VPN_SERVICE_PROVIDER=vpn unlimited`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 

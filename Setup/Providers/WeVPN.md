@@ -5,7 +5,7 @@
 1. Follow the steps here: [Client key](OpenVPN-client-key)
 
 ```sh
-docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=wevpn \
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=wevpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -e SERVER_CITIES=Amsterdam qmcgaw/gluetun
 ```
@@ -18,7 +18,7 @@ services:
     cap_add:
       - NET_ADMIN
     environment:
-      - VPNSP=wevpn
+      - VPN_SERVICE_PROVIDER=wevpn
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_CITIES=Amsterdam
@@ -26,7 +26,7 @@ services:
 
 ## Required environment variables
 
-- `VPNSP=wevpn`
+- `VPN_SERVICE_PROVIDER=wevpn`
 - `OPENVPN_USER`
 - `OPENVPN_PASSWORD`
 
