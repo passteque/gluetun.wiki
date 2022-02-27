@@ -3,7 +3,7 @@
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=fastestvpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e COUNTRY=Netherlands qmcgaw/gluetun
+-e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -17,7 +17,7 @@ services:
       - VPNSP=fastestvpn
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - COUNTRY=Netherlands
+      - SERVER_COUNTRIES=Netherlands
 ```
 
 ## Required environment variables
@@ -28,7 +28,7 @@ services:
 
 ## Optional environment variables
 
-- `COUNTRY`: Comma separated list of [countries](#Servers)
+- `SERVER_COUNTRIES`: Comma separated list of [countries](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 
 ## Servers

@@ -7,7 +7,7 @@
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=cyberghost \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -v /yourpath:/gluetun \
--e COUNTRY=Netherlands qmcgaw/gluetun
+-e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -21,7 +21,7 @@ services:
       - VPNSP=cyberghost
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - COUNTRY=Netherlands
+      - SERVER_COUNTRIES=Netherlands
     volumes:
       ./gluetun:/gluetun
 ```
@@ -34,7 +34,7 @@ services:
 
 ## Optional environment variables
 
-- `COUNTRY`: Comma separated list of [countries](#Servers)
+- `SERVER_COUNTRIES`: Comma separated list of [countries](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 
 ## Servers
