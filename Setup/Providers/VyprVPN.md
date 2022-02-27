@@ -29,7 +29,7 @@ services:
 ## Optional environment variables
 
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
-- `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+- `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 
 ## VPN server port forwarding
 

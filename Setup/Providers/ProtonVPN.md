@@ -32,7 +32,7 @@ services:
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `CITY`: Comma separated list of [cities](#Servers)
 - `SERVER_NAMES`: Comma separated list of [server names](#Servers)
-- `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+- `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `FREE_ONLY`: Filter only free tier servers by setting it to `on`. It defaults to `off`.
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port to use
   - For TCP: `443`, `5995` or `8443`
@@ -41,9 +41,9 @@ services:
 
 ## Multi hop regions
 
-Simply set the `SERVER_NAMES` or `SERVER_HOSTNAME` environment variable to a hostname corresponding to a multi hop region (see [Servers](#Servers)).
+Simply set the `SERVER_NAMES` or `SERVER_HOSTNAMES` environment variable to a hostname corresponding to a multi hop region (see [Servers](#Servers)).
 
-For example setting `SERVER_NAMES=CH-US#1` or setting `SERVER_HOSTNAME=ch-us-01a.protonvpn.com` would set a multi hop with entry in Switzerland and exit in the US.
+For example setting `SERVER_NAMES=CH-US#1` or setting `SERVER_HOSTNAMES=ch-us-01a.protonvpn.com` would set a multi hop with entry in Switzerland and exit in the US.
 
 ## Servers
 

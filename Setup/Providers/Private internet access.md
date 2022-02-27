@@ -33,7 +33,7 @@ services:
 
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `SERVER_NAMES`: Comma separated list of [server names](#Servers)
-- `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+- `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `PIA_ENCRYPTION`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port
 - `PORT_FORWARDING`: defaults to `off` and can be set to `on`to enable port forwarding on the VPN server

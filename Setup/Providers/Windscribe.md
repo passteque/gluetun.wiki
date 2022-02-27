@@ -53,7 +53,7 @@ services:
 
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `CITY`: Comma separated list of [cities](#Servers)
-- `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
+- `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port to use, see [this list of ports](https://windscribe.com/getconfig/openvpn)
 - `VPN_ENDPOINT_PORT`: Custom Wireguard server endpoint port to use, which can be one of: `53`, `80`, `123`, `443`, `1194`, `65142`
 
