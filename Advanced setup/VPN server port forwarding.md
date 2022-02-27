@@ -2,6 +2,11 @@
 
 🔴 This is **NOT** about [Docker port mapping](Port-mapping)
 
+## Setup
+
+Assuming your forwarded port is `8888`, use the environment variable `FIREWALL_VPN_INPUT_PORTS=8888` to allow it through the firewall.
+Note you can have a comma separated list of ports if you have more than one forwarded port.
+
 ## Test it
 
 Assuming:
