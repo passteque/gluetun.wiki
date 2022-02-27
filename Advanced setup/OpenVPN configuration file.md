@@ -69,7 +69,7 @@ Otherwise, `user ${OPENVPN_PROCESS_USER}` option is added or overridden.
 
 #### Options overridden if variables are set
 
-- `OPENVPN_CIPHER`, if set, adds or overrides:
+- `OPENVPN_CIPHERS`, if set, adds or overrides:
   - `cipher` for OpenVPN 2.4
   - `data-ciphers` and `data-ciphers-fallback` for OpenVPN 2.5
 - `OPENVPN_AUTH`, if set, adds or overrides `auth`.
