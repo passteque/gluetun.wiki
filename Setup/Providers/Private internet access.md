@@ -34,7 +34,7 @@ services:
 - `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `SERVER_NAMES`: Comma separated list of [server names](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
-- `PIA_ENCRYPTION`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.
+- `PRIVATE_INTERNET_ACCESS_OPENVPN_ENCRYPTION_PRESET`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port
 - `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING`: defaults to `off` and can be set to `on`to enable port forwarding on the VPN server
 - `PRIVATE_INTERNET_ACCESS_VPN_PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE`: File path to write the forwarded port number to. It defaults to `/tmp/gluetun/forwarded_port`.
