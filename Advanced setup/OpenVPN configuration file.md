@@ -55,7 +55,7 @@ pull-filter ignore "auth-token"
 #### Options overridden
 
 - `OPENVPN_VERBOSITY` defaults to `1` and adds or overrides the `verb` option.
-- `OPENVPN_INTERFACE` defaults to `tun0` and adds or overrides the `dev` option.
+- `VPN_INTERFACE` defaults to `tun0` and adds or overrides the `dev` option.
 - If `OPENVPN_PROCESS_USER=root` (default), the `user` options is removed so OpenVPN runs as root.
 Otherwise, `user ${OPENVPN_PROCESS_USER}` option is added or overridden.
 - If `OPENVPN_IPV6=off` (default), the following options are added:

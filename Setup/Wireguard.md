@@ -23,7 +23,7 @@ See the [setup for the *Custom* provider](Custom-provider) page for this.
 On top of provider specific Wireguard environment variables, the following are always available and optional:
 
 - `WIREGUARD_PRESHARED_KEY` is your 32 bytes pre shared key in base64 format
-- `WIREGUARD_INTERFACE`: Wireguard network interface name to create and use. It defaults to `wg0`.
+- `VPN_INTERFACE`: Wireguard network interface name to create and use. It defaults to `wg0`.
 
 ## FAQ
 
