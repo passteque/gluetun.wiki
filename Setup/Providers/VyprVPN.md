@@ -3,7 +3,7 @@
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=vyprvpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e REGION=Netherlands qmcgaw/gluetun
+-e SERVER_REGION=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -17,7 +17,7 @@ services:
       - VPNSP=vyprvpn
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - REGION=Netherlands
+      - SERVER_REGION=Netherlands
 ```
 
 ## Required environment variables
@@ -28,7 +28,7 @@ services:
 
 ## Optional environment variables
 
-- `REGION`: Comma separated list of [regions](#Servers)
+- `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 
 ## VPN server port forwarding

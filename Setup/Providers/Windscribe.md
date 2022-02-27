@@ -5,7 +5,7 @@
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=windscribe \
 -e VPN_TYPE=openvpn \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e REGION=Netherlands qmcgaw/gluetun
+-e SERVER_REGION=Netherlands qmcgaw/gluetun
 ```
 
 ```sh
@@ -15,7 +15,7 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=windscribe \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESS="10.64.222.21/32" \
 -e WIREGUARD_PRESHARED_KEY= \
--e REGION=Netherlands qmcgaw/gluetun
+-e SERVER_REGION=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -31,7 +31,7 @@ services:
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESS=10.64.222.21/32
       - WIREGUARD_PRESHARED_KEY=
-      - REGION=Netherlands
+      - SERVER_REGION=Netherlands
 ```
 
 ## Required environment variables
@@ -51,7 +51,7 @@ services:
 
 ## Optional environment variables
 
-- `REGION`: Comma separated list of [regions](#Servers)
+- `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `CITY`: Comma separated list of [cities](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port to use, see [this list of ports](https://windscribe.com/getconfig/openvpn)

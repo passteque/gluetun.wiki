@@ -3,7 +3,7 @@
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPNSP=surfshark \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
--e REGION=Netherlands qmcgaw/gluetun
+-e SERVER_REGION=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -17,7 +17,7 @@ services:
       - VPNSP=surfshark
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - REGION=Netherlands
+      - SERVER_REGION=Netherlands
 ```
 
 ## Required environment variables
@@ -28,12 +28,12 @@ services:
 
 ## Optional environment variables
 
-- `REGION`: Comma separated list of [regions](#Servers)
+- `SERVER_REGION`: Comma separated list of [regions](#Servers)
 - `SERVER_HOSTNAME`: Comma separated list of [server hostnames](#Servers)
 
 ## Multi hop regions
 
-Simply set the `REGION` environment variable using one of the following:
+Simply set the `SERVER_REGION` environment variable using one of the following:
 
 - Australia US
 - Canada US

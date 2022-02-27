@@ -6,7 +6,7 @@ If you encounter some server information which is outdated, you can do the follo
 
 ### Try environment variables
 
-You can try environment variables, such as setting `REGION=somevalue` and the program will exit, stating which options are available depending on the VPN service provider selected. For example:
+You can try environment variables, such as setting `SERVER_REGION=somevalue` and the program will exit, stating which options are available depending on the VPN service provider selected. For example:
 
 ```sh
 docker run -it --rm -e VPNSP=mullvad -e OPENVPN_USER=abc -e CITY=dummy qmcgaw/gluetun
