@@ -37,13 +37,13 @@ services:
 - `PRIVATE_INTERNET_ACCESS_OPENVPN_ENCRYPTION_PRESET`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.
 - `VPN_ENDPOINT_PORT`: Custom OpenVPN server endpoint port
 - `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING`: defaults to `off` and can be set to `on`to enable port forwarding on the VPN server
-- `PRIVATE_INTERNET_ACCESS_VPN_PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE`: File path to write the forwarded port number to. It defaults to `/tmp/gluetun/forwarded_port`.
+- `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE`: File path to write the forwarded port number to. It defaults to `/tmp/gluetun/forwarded_port`.
 
 ## VPN server port forwarding
 
 ⚠️ port forwarding with PIA is not really working for some reason. This is not a gluetun issue, but a PIA one. It seems to only work for port forwarding for torrenting applications, not sure why, maybe they run deep packet inspection on the forwarded port.
 
-When `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING=on`, a port will be forwarded on the VPN server side and written to the file specified by `PRIVATE_INTERNET_ACCESS_VPN_PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE=/tmp/gluetun/forwarded_port`.
+When `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING=on`, a port will be forwarded on the VPN server side and written to the file specified by `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE=/tmp/gluetun/forwarded_port`.
 
 It can be useful to mount this file as a volume to read it from other containers, for example to configure a torrenting client.
 
