@@ -4,7 +4,7 @@
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER="private internet access" \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -v gluetun:/gluetun \
--e SERVER_REGION=Netherlands qmcgaw/gluetun
+-e SERVER_REGIONS=Netherlands qmcgaw/gluetun
 ```
 
 ```yml
@@ -20,7 +20,7 @@ services:
       - VPN_SERVICE_PROVIDER=private internet access
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
-      - SERVER_REGION=Netherlands
+      - SERVER_REGIONS=Netherlands
 ```
 
 ## Required environment variables
@@ -31,7 +31,7 @@ services:
 
 ## Optional environment variables
 
-- `SERVER_REGION`: Comma separated list of [regions](#Servers)
+- `SERVER_REGIONS`: Comma separated list of [regions](#Servers)
 - `SERVER_NAMES`: Comma separated list of [server names](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
 - `PRIVATE_INTERNET_ACCESS_OPENVPN_ENCRYPTION_PRESET`: Encryption preset, defaulting to `strong`, which can be set to `normal`, `strong` or `none`. ⚠️ `none` disables the `cipher` and `auth` OpenVPN options.

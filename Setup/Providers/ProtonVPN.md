@@ -29,7 +29,7 @@ services:
 ## Optional environment variables
 
 - `SERVER_COUNTRIES`: Comma separated list of [countries](#Servers)
-- `SERVER_REGION`: Comma separated list of [regions](#Servers)
+- `SERVER_REGIONS`: Comma separated list of [regions](#Servers)
 - `SERVER_CITIES`: Comma separated list of [cities](#Servers)
 - `SERVER_NAMES`: Comma separated list of [server names](#Servers)
 - `SERVER_HOSTNAMES`: Comma separated list of [server hostnames](#Servers)
