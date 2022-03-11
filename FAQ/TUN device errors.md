@@ -80,3 +80,9 @@ This happens on LXC containers.
 
 🙏 thanks to [@user037951](https://github.com/user037951), [source discussion](https://github.com/qdm12/gluetun/discussions/637#discussioncomment-2120340).
 🙏 thanks to [@Vendetta1985](https://github.com/Vendetta1985), [source comment](https://github.com/qdm12/gluetun/issues/700#issuecomment-1039595490)
+
+## `cannot create TUN device file node: file exists`
+
+You need to run your Docker command as root by prefixing it with `sudo`.
+
+🙏 thanks to [@jnelle](https://github.com/jnelle), [source comment](https://github.com/qdm12/gluetun/issues/884#issuecomment-1064918519)
