@@ -19,7 +19,7 @@ docker run -it --rm --cap-add=NET_ADMIN \
 -e VPN_ENDPOINT_PORT=51820 \
 -e WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0= \
 -e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
--e WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
+-e WIREGUARD_PRESHARED_KEY=xOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
 -e WIREGUARD_ADDRESSES="10.64.222.21/32" \
 qmcgaw/gluetun
 ```
@@ -45,7 +45,7 @@ services:
       - VPN_ENDPOINT_PORT=51820
       - WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0=
       - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
-      - WIREGUARD_PRESHARED_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
+      - WIREGUARD_PRESHARED_KEY=xOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
       - WIREGUARD_ADDRESSES=10.64.222.21/32
 ```
 
@@ -64,3 +64,4 @@ services:
 - `WIREGUARD_PUBLIC_KEY` is the server 32 bytes public key in base64 format.
 - `WIREGUARD_PRIVATE_KEY` is your 32 bytes private key in base64 format.
 - `WIREGUARD_ADDRESSES` is your IP network interface address in the format `xx.xx.xx.xx/xx`.
+- `WIREGUARD_PRESHARED_KEY` is your 32 bytes pre-shared key in base64 format. This is often optional and can be left unset.
