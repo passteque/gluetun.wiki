@@ -39,9 +39,12 @@ Thanks for all the code contributions, whether small or not so small!
 Thanks for all the financial contributions, whether small or not so small!
 
 - [@Frepke](https://github.com/Frepke)
-- Ralph521
+- [@Raph521](https://github.com/Raph521)
+- J. Hendriks
 - G. Mendez
 - M. Otmar Weber
+- Alkalabs
+- J. Silvagi
 - J. Perez
 - A. Cooper
 - [@beechfuzz](https://github.com/beechfuzz)
@@ -49,9 +52,36 @@ Thanks for all the financial contributions, whether small or not so small!
 - Fabricio20
 - Isaac C.
 - Willian CH.
-- Philippe A. 🥇
-- Raphael K.
+- P. Adam 🥇
+- L. Begum
+- S. Castellucci 
+
+- [@voyager529](https://github.com/voyager529)
+- [@harrytheeskimo](https://github.com/harrytheeskimo)
 - [@lostbow17](https://github.com/lostbow17)
+- [@evandev](https://github.com/evandev)
+- [@OkanEnsen](https://github.com/OkanEnsen)
+
+- [@codetheweb](https://github.com/codetheweb)
 - [@lavaguy1](https://github.com/lavaguy1)
+- [@estate000](https://github.com/estate000)
+- [@ansred](https://github.com/ansred)
+- [@den747](https://github.com/den747)
+- Chistoph K.
+- [@enphor](https://github.com/enphor)
+- [@KevinRohn](https://github.com/KevinRohn)
+- [@HippocampusGirl](https://github.com/HippocampusGirl)
+- [@msorelle](https://github.com/msorelle)
+
+- Bernhard R.
+- Conor A.
+- Arash E. 🥇
+- Joseph F.
+- Gabin G.
+- M. Kusold
+- D. McNamara
+- S. Cox
+
+
 
 Please [email me](mailto:quentin.mcgaw@gmail.com) if there is any mistake 😉
