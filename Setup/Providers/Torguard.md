@@ -1,5 +1,10 @@
 ## TLDR
 
+💁 To use with Wireguard, see [Wireguard#Custom-setup](Wireguard#Custom-setup).
+Wireguard usually is more stable and more performant than OpenVPN.
+
+For OpenVPN:
+
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=torguard \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
@@ -19,8 +24,6 @@ services:
       - OPENVPN_PASSWORD=abc
       - SERVER_COUNTRIES=Netherlands
 ```
-
-💁 To use with Wireguard, see [Wireguard#Custom-setup](Wireguard#Custom-setup).
 
 ## Required environment variables
 
