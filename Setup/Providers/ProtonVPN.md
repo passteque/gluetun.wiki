@@ -23,7 +23,7 @@ services:
 ## Required environment variables
 
 - `VPN_SERVICE_PROVIDER=protonvpn`
-- `OPENVPN_USER` is your **OPENVPN specific** username
+- `OPENVPN_USER` is your **OPENVPN specific** username. Find it at [account.proton.me/u/0/vpn/OpenVpnIKEv2](https://account.proton.me/u/0/vpn/OpenVpnIKEv2).
 - `OPENVPN_PASSWORD`
 
 ## Optional environment variables
