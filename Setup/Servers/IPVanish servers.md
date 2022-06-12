@@ -1,9 +1,12 @@
 | Country | City | Hostname | TCP | UDP |
 | --- | --- | --- | --- | --- |
+| Albania | Tirana | `tia-c01.ipvanish.com` | ❌ | ✅ |
 | Albania | Tirana | `tia-c02.ipvanish.com` | ❌ | ✅ |
 | Albania | Tirana | `tia-c03.ipvanish.com` | ❌ | ✅ |
 | Albania | Tirana | `tia-c04.ipvanish.com` | ❌ | ✅ |
 | Albania | Tirana | `tia-c05.ipvanish.com` | ❌ | ✅ |
+| Albania | Tirana | `tia-c06.ipvanish.com` | ❌ | ✅ |
+| Albania | Tirana | `tia-c07.ipvanish.com` | ❌ | ✅ |
 | Argentina | Buenos Aires | `eze-c01.ipvanish.com` | ❌ | ✅ |
 | Argentina | Buenos Aires | `eze-c02.ipvanish.com` | ❌ | ✅ |
 | Argentina | Buenos Aires | `eze-c03.ipvanish.com` | ❌ | ✅ |
@@ -88,6 +91,7 @@
 | Austria | Vienna | `vie-c10.ipvanish.com` | ❌ | ✅ |
 | Austria | Vienna | `vie-c11.ipvanish.com` | ❌ | ✅ |
 | Austria | Vienna | `vie-c12.ipvanish.com` | ❌ | ✅ |
+| Austria | Vienna | `vie-c13.ipvanish.com` | ❌ | ✅ |
 | Belgium | Brussels | `bru-c01.ipvanish.com` | ❌ | ✅ |
 | Belgium | Brussels | `bru-c02.ipvanish.com` | ❌ | ✅ |
 | Belgium | Brussels | `bru-c03.ipvanish.com` | ❌ | ✅ |
@@ -228,13 +232,15 @@
 | Finland | Helsinki | `hel-c03.ipvanish.com` | ❌ | ✅ |
 | Finland | Helsinki | `hel-c04.ipvanish.com` | ❌ | ✅ |
 | Finland | Helsinki | `hel-c05.ipvanish.com` | ❌ | ✅ |
-| Finland | Helsinki | `hel-c06.ipvanish.com` | ❌ | ✅ |
-| Finland | Helsinki | `hel-c07.ipvanish.com` | ❌ | ✅ |
-| Finland | Helsinki | `hel-c08.ipvanish.com` | ❌ | ✅ |
-| Finland | Helsinki | `hel-c09.ipvanish.com` | ❌ | ✅ |
-| Finland | Helsinki | `hel-c10.ipvanish.com` | ❌ | ✅ |
 | Finland | Helsinki | `hel-c13.ipvanish.com` | ❌ | ✅ |
 | Finland | Helsinki | `hel-c14.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c15.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c16.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c17.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c18.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c19.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c20.ipvanish.com` | ❌ | ✅ |
+| Finland | Helsinki | `hel-c21.ipvanish.com` | ❌ | ✅ |
 | France | Bordeaux | `bod-c01.ipvanish.com` | ❌ | ✅ |
 | France | Bordeaux | `bod-c02.ipvanish.com` | ❌ | ✅ |
 | France | Bordeaux | `bod-c03.ipvanish.com` | ❌ | ✅ |
@@ -430,26 +436,27 @@
 | Luxembourg | Luxembourg | `lux-c07.ipvanish.com` | ❌ | ✅ |
 | Luxembourg | Luxembourg | `lux-c08.ipvanish.com` | ❌ | ✅ |
 | Luxembourg | Luxembourg | `lux-c09.ipvanish.com` | ❌ | ✅ |
-| Luxembourg | Luxembourg | `lux-c07.ipvanish.com` | ❌ | ✅ |
-| Luxembourg | Luxembourg | `lux-c08.ipvanish.com` | ❌ | ✅ |
-| Luxembourg | Luxembourg | `lux-c09.ipvanish.com` | ❌ | ✅ |
 | Luxembourg | Luxembourg | `lux-c10.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c01.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c02.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c03.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c04.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c05.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c06.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c07.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c08.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c09.ipvanish.com` | ❌ | ✅ |
-| Malaysia | Kuala Lumpur | `kul-c10.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c11.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c12.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c13.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c14.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c15.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c16.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c17.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c18.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c19.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c20.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c21.ipvanish.com` | ❌ | ✅ |
+| Malaysia | Kuala Lumpur | `kul-c22.ipvanish.com` | ❌ | ✅ |
 | Mexico | Guadalajara | `gdl-c08.ipvanish.com` | ❌ | ✅ |
 | Mexico | Guadalajara | `gdl-c09.ipvanish.com` | ❌ | ✅ |
 | Mexico | Guadalajara | `gdl-c11.ipvanish.com` | ❌ | ✅ |
 | Mexico | Guadalajara | `gdl-c12.ipvanish.com` | ❌ | ✅ |
+| Moldova | Chisinau | `kiv-c01.ipvanish.com` | ❌ | ✅ |
 | Moldova | Chisinau | `kiv-c02.ipvanish.com` | ❌ | ✅ |
 | Moldova | Chisinau | `kiv-c03.ipvanish.com` | ❌ | ✅ |
+| Moldova | Chisinau | `kiv-c04.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a01.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a02.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a03.ipvanish.com` | ❌ | ✅ |
@@ -466,6 +473,7 @@
 | Netherlands | Amsterdam | `ams-a14.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a15.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a16.ipvanish.com` | ❌ | ✅ |
+| Netherlands | Amsterdam | `ams-a17.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a18.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a19.ipvanish.com` | ❌ | ✅ |
 | Netherlands | Amsterdam | `ams-a20.ipvanish.com` | ❌ | ✅ |
@@ -522,11 +530,6 @@
 | New Zealand | Auckland | `akl-c02.ipvanish.com` | ❌ | ✅ |
 | New Zealand | Auckland | `akl-c03.ipvanish.com` | ❌ | ✅ |
 | New Zealand | Auckland | `akl-c04.ipvanish.com` | ❌ | ✅ |
-| Nigeria | Lagos | `los-c01.ipvanish.com` | ❌ | ✅ |
-| Nigeria | Lagos | `los-c02.ipvanish.com` | ❌ | ✅ |
-| Nigeria | Lagos | `los-c03.ipvanish.com` | ❌ | ✅ |
-| Nigeria | Lagos | `los-c04.ipvanish.com` | ❌ | ✅ |
-| Nigeria | Lagos | `los-c05.ipvanish.com` | ❌ | ✅ |
 | Norway | Oslo | `osl-c01.ipvanish.com` | ❌ | ✅ |
 | Norway | Oslo | `osl-c02.ipvanish.com` | ❌ | ✅ |
 | Norway | Oslo | `osl-c03.ipvanish.com` | ❌ | ✅ |
@@ -597,12 +600,6 @@
 | Slovenia | Ljubljana | `lju-c04.ipvanish.com` | ❌ | ✅ |
 | Slovenia | Ljubljana | `lju-c05.ipvanish.com` | ❌ | ✅ |
 | Slovenia | Ljubljana | `lju-c06.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c17.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c18.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c19.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c20.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c21.ipvanish.com` | ❌ | ✅ |
-| South Africa | Johannesburg | `jnb-c22.ipvanish.com` | ❌ | ✅ |
 | Spain | Madrid | `mad-a01.ipvanish.com` | ❌ | ✅ |
 | Spain | Madrid | `mad-a02.ipvanish.com` | ❌ | ✅ |
 | Spain | Madrid | `mad-a03.ipvanish.com` | ❌ | ✅ |
@@ -681,8 +678,15 @@
 | Switzerland | Zurich | `zrh-c12.ipvanish.com` | ❌ | ✅ |
 | Taiwan | Taipei | `tpe-c01.ipvanish.com` | ❌ | ✅ |
 | Taiwan | Taipei | `tpe-c02.ipvanish.com` | ❌ | ✅ |
+| Turkey | Istanbul | `ist-c01.ipvanish.com` | ❌ | ✅ |
+| Turkey | Istanbul | `ist-c02.ipvanish.com` | ❌ | ✅ |
+| Turkey | Istanbul | `ist-c03.ipvanish.com` | ❌ | ✅ |
+| Turkey | Istanbul | `ist-c04.ipvanish.com` | ❌ | ✅ |
+| Turkey | Istanbul | `ist-c05.ipvanish.com` | ❌ | ✅ |
 | United Arab Emirates | Dubai | `dxb-c01.ipvanish.com` | ❌ | ✅ |
 | United Arab Emirates | Dubai | `dxb-c02.ipvanish.com` | ❌ | ✅ |
+| United Arab Emirates | Dubai | `dxb-c03.ipvanish.com` | ❌ | ✅ |
+| United Arab Emirates | Dubai | `dxb-c04.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Birmingham | `bhx-c01.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Birmingham | `bhx-c02.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Birmingham | `bhx-c03.ipvanish.com` | ❌ | ✅ |
@@ -697,6 +701,12 @@
 | United Kingdom | Birmingham | `bhx-c12.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Birmingham | `bhx-c13.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Birmingham | `bhx-c14.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c15.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c16.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c17.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c18.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c19.ipvanish.com` | ❌ | ✅ |
+| United Kingdom | Birmingham | `bhx-c20.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Glasgow | `gla-c01.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Glasgow | `gla-c02.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Glasgow | `gla-c03.ipvanish.com` | ❌ | ✅ |
@@ -757,25 +767,14 @@
 | United Kingdom | London | `lon-a52.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a53.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a54.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a55.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a56.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a57.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a58.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a59.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a60.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a61.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a62.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | London | `lon-a63.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a64.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a65.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a66.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a67.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a68.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | London | `lon-a69.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | Maidenhead | `lhr-c01.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | Maidenhead | `lhr-c02.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | Maidenhead | `lhr-c03.ipvanish.com` | ❌ | ✅ |
-| United Kingdom | Maidenhead | `lhr-c04.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Manchester | `man-c01.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Manchester | `man-c02.ipvanish.com` | ❌ | ✅ |
 | United Kingdom | Manchester | `man-c03.ipvanish.com` | ❌ | ✅ |
@@ -900,6 +899,21 @@
 | United States | Ashburn | `iad-b26.ipvanish.com` | ❌ | ✅ |
 | United States | Ashburn | `iad-b27.ipvanish.com` | ❌ | ✅ |
 | United States | Ashburn | `iad-b28.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b29.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b30.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b31.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b32.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b33.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b34.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b35.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b36.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b37.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b38.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b39.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b40.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b41.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b42.ipvanish.com` | ❌ | ✅ |
+| United States | Ashburn | `iad-b43.ipvanish.com` | ❌ | ✅ |
 | United States | Atlanta | `atl-a01.ipvanish.com` | ❌ | ✅ |
 | United States | Atlanta | `atl-a02.ipvanish.com` | ❌ | ✅ |
 | United States | Atlanta | `atl-a03.ipvanish.com` | ❌ | ✅ |
@@ -1028,8 +1042,28 @@
 | United States | Atlanta | `atl-b41.ipvanish.com` | ❌ | ✅ |
 | United States | Atlanta | `atl-b42.ipvanish.com` | ❌ | ✅ |
 | United States | Atlanta | `atl-b43.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b44.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b45.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b46.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b47.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b48.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b49.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b50.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b51.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b52.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b53.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b54.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b55.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b56.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b57.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b58.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b59.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b60.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b61.ipvanish.com` | ❌ | ✅ |
+| United States | Atlanta | `atl-b62.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c01.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c02.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c03.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c04.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c05.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c06.ipvanish.com` | ❌ | ✅ |
@@ -1040,12 +1074,14 @@
 | United States | Boston | `bos-c11.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c12.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c13.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c14.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c15.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c16.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c17.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c18.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c19.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c20.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c21.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c22.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c23.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c24.ipvanish.com` | ❌ | ✅ |
@@ -1061,10 +1097,12 @@
 | United States | Boston | `bos-c35.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c36.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c37.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c38.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c39.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c40.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c41.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c42.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c43.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c44.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c45.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c46.ipvanish.com` | ❌ | ✅ |
@@ -1073,6 +1111,8 @@
 | United States | Boston | `bos-c49.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c50.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c51.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c52.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c53.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c54.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c55.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c56.ipvanish.com` | ❌ | ✅ |
@@ -1096,6 +1136,7 @@
 | United States | Boston | `bos-c76.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c77.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c78.ipvanish.com` | ❌ | ✅ |
+| United States | Boston | `bos-c79.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c80.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c81.ipvanish.com` | ❌ | ✅ |
 | United States | Boston | `bos-c82.ipvanish.com` | ❌ | ✅ |
@@ -1246,6 +1287,30 @@
 | United States | Chicago | `chi-b39.ipvanish.com` | ❌ | ✅ |
 | United States | Chicago | `chi-b40.ipvanish.com` | ❌ | ✅ |
 | United States | Chicago | `chi-b41.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b42.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b43.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b44.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b45.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b46.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b47.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b48.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b49.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b50.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b51.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b52.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b53.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b54.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b55.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b56.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b57.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b58.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b59.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b60.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b61.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b62.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b63.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b64.ipvanish.com` | ❌ | ✅ |
+| United States | Chicago | `chi-b65.ipvanish.com` | ❌ | ✅ |
 | United States | Cincinnati | `cvg-b01.ipvanish.com` | ❌ | ✅ |
 | United States | Cincinnati | `cvg-b02.ipvanish.com` | ❌ | ✅ |
 | United States | Cincinnati | `cvg-b03.ipvanish.com` | ❌ | ✅ |
@@ -1368,6 +1433,26 @@
 | United States | Dallas | `dal-b25.ipvanish.com` | ❌ | ✅ |
 | United States | Dallas | `dal-b26.ipvanish.com` | ❌ | ✅ |
 | United States | Dallas | `dal-b27.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b28.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b29.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b30.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b31.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b32.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b33.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b34.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b35.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b36.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b37.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b38.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b39.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b40.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b41.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b42.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b43.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b44.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b45.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b46.ipvanish.com` | ❌ | ✅ |
+| United States | Dallas | `dal-b47.ipvanish.com` | ❌ | ✅ |
 | United States | Denver | `den-a01.ipvanish.com` | ❌ | ✅ |
 | United States | Denver | `den-a02.ipvanish.com` | ❌ | ✅ |
 | United States | Denver | `den-a03.ipvanish.com` | ❌ | ✅ |
@@ -1410,6 +1495,7 @@
 | United States | Houston | `hou-c07.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c08.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c09.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c10.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c11.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c12.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c13.ipvanish.com` | ❌ | ✅ |
@@ -1425,6 +1511,7 @@
 | United States | Houston | `hou-c23.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c24.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c25.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c26.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c27.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c28.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c29.ipvanish.com` | ❌ | ✅ |
@@ -1432,6 +1519,7 @@
 | United States | Houston | `hou-c31.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c32.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c33.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c34.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c35.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c36.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c37.ipvanish.com` | ❌ | ✅ |
@@ -1440,6 +1528,7 @@
 | United States | Houston | `hou-c40.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c41.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c42.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c43.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c44.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c45.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c46.ipvanish.com` | ❌ | ✅ |
@@ -1447,6 +1536,10 @@
 | United States | Houston | `hou-c48.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c49.ipvanish.com` | ❌ | ✅ |
 | United States | Houston | `hou-c50.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c51.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c52.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c53.ipvanish.com` | ❌ | ✅ |
+| United States | Houston | `hou-c54.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c01.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c02.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c03.ipvanish.com` | ❌ | ✅ |
@@ -1457,8 +1550,15 @@
 | United States | Las Vegas | `las-c08.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c09.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c10.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c11.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c12.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c13.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c14.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c15.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c16.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c17.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c18.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c19.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c25.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c26.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c27.ipvanish.com` | ❌ | ✅ |
@@ -1477,12 +1577,15 @@
 | United States | Las Vegas | `las-c40.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c41.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c42.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c43.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c44.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c45.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c46.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c47.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c48.ipvanish.com` | ❌ | ✅ |
 | United States | Las Vegas | `las-c49.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c50.ipvanish.com` | ❌ | ✅ |
+| United States | Las Vegas | `las-c51.ipvanish.com` | ❌ | ✅ |
 | United States | Los Angeles | `lax-a01.ipvanish.com` | ❌ | ✅ |
 | United States | Los Angeles | `lax-a02.ipvanish.com` | ❌ | ✅ |
 | United States | Los Angeles | `lax-a03.ipvanish.com` | ❌ | ✅ |
