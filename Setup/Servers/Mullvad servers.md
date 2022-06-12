@@ -41,7 +41,6 @@
 | Belgium | Brussels | M247 | ❌ | `be-bru-004` | openvpn |
 | Belgium | Brussels | M247 | ❌ | `be-bru-005` | openvpn |
 | Belgium | Brussels | M247 | ❌ | `be1-wireguard` | wireguard |
-| Belgium | Brussels | M247 | ❌ | `be2-wireguard` | wireguard |
 | Belgium | Brussels | M247 | ❌ | `be3-wireguard` | wireguard |
 | Belgium | Brussels | M247 | ❌ | `be4-wireguard` | wireguard |
 | Brazil | Sao Paulo | Qnax | ❌ | `br-sao-001` | openvpn |
@@ -73,6 +72,8 @@
 | Canada | Montreal | M247 | ❌ | `ca19-wireguard` | wireguard |
 | Canada | Montreal | M247 | ❌ | `ca20-wireguard` | wireguard |
 | Canada | Montreal | M247 | ❌ | `ca21-wireguard` | wireguard |
+| Canada | Toronto | DataPacket | ❌ | `ca-tor-001` | openvpn |
+| Canada | Toronto | DataPacket | ❌ | `ca-tor-002` | openvpn |
 | Canada | Toronto | Tzulo | ❌ | `ca-tor-101` | openvpn |
 | Canada | Toronto | Tzulo | ❌ | `ca-tor-102` | openvpn |
 | Canada | Toronto | Tzulo | ❌ | `ca-tor-103` | openvpn |
@@ -82,6 +83,8 @@
 | Canada | Toronto | Tzulo | ❌ | `ca25-wireguard` | wireguard |
 | Canada | Toronto | Tzulo | ❌ | `ca26-wireguard` | wireguard |
 | Canada | Toronto | Tzulo | ❌ | `ca27-wireguard` | wireguard |
+| Canada | Toronto | DataPacket | ❌ | `ca28-wireguard` | wireguard |
+| Canada | Toronto | DataPacket | ❌ | `ca29-wireguard` | wireguard |
 | Canada | Vancouver | Esecuredata | ❌ | `ca-van-003` | openvpn |
 | Canada | Vancouver | Esecuredata | ❌ | `ca-van-004` | openvpn |
 | Canada | Vancouver | Esecuredata | ❌ | `ca7-wireguard` | wireguard |
@@ -119,10 +122,13 @@
 | Finland | Helsinki | Creanova | ✅ | `fi1-wireguard` | wireguard |
 | Finland | Helsinki | Creanova | ✅ | `fi2-wireguard` | wireguard |
 | Finland | Helsinki | Creanova | ✅ | `fi3-wireguard` | wireguard |
+| France | Marseille | DataPacket | ❌ | `fr15-wireguard` | wireguard |
+| France | Marseille | DataPacket | ❌ | `fr16-wireguard` | wireguard |
 | France | Paris | 31173 | ✅ | `fr-par-001` | openvpn |
 | France | Paris | 31173 | ✅ | `fr-par-002` | openvpn |
 | France | Paris | 31173 | ✅ | `fr-par-003` | openvpn |
 | France | Paris | 31173 | ✅ | `fr-par-004` | openvpn |
+| France | Paris | M247 | ❌ | `fr-par-201` | openvpn |
 | France | Paris | M247 | ❌ | `fr-par-202` | openvpn |
 | France | Paris | M247 | ❌ | `fr-par-203` | openvpn |
 | France | Paris | M247 | ❌ | `fr10-wireguard` | wireguard |
@@ -137,15 +143,15 @@
 | France | Paris | 31173 | ✅ | `fr8-wireguard` | wireguard |
 | Germany | Dusseldorf | xtom | ❌ | `de20-wireguard` | wireguard |
 | Germany | Dusseldorf | xtom | ❌ | `de21-wireguard` | wireguard |
-| Germany | Dusseldorf | xtom | ❌ | `de22-wireguard` | wireguard |
-| Germany | Frankfurt | 31173 | ✅ | `de-fra-001` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-002` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-003` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-004` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-005` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-006` | openvpn |
-| Germany | Frankfurt | 31173 | ✅ | `de-fra-008` | openvpn |
+| Germany | Frankfurt | 31173 | ✅ | `de-fra-007` | openvpn |
 | Germany | Frankfurt | 31173 | ✅ | `de-fra-009` | openvpn |
+| Germany | Frankfurt | M247 | ❌ | `de-fra-101` | openvpn |
+| Germany | Frankfurt | M247 | ❌ | `de-fra-102` | openvpn |
 | Germany | Frankfurt | M247 | ❌ | `de-fra-201` | openvpn |
 | Germany | Frankfurt | M247 | ❌ | `de-fra-202` | openvpn |
 | Germany | Frankfurt | M247 | ❌ | `de-fra-203` | openvpn |
@@ -161,6 +167,11 @@
 | Germany | Frankfurt | xtom | ❌ | `de24-wireguard` | wireguard |
 | Germany | Frankfurt | xtom | ❌ | `de25-wireguard` | wireguard |
 | Germany | Frankfurt | xtom | ❌ | `de26-wireguard` | wireguard |
+| Germany | Frankfurt | M247 | ❌ | `de30-wireguard` | wireguard |
+| Germany | Frankfurt | M247 | ❌ | `de31-wireguard` | wireguard |
+| Germany | Frankfurt | M247 | ❌ | `de32-wireguard` | wireguard |
+| Germany | Frankfurt | M247 | ❌ | `de33-wireguard` | wireguard |
+| Germany | Frankfurt | M247 | ❌ | `de34-wireguard` | wireguard |
 | Germany | Frankfurt | 31173 | ✅ | `de4-wireguard` | wireguard |
 | Germany | Frankfurt | 31173 | ✅ | `de5-wireguard` | wireguard |
 | Germany | Frankfurt | 31173 | ✅ | `de7-wireguard` | wireguard |
@@ -171,10 +182,14 @@
 | Hong Kong | Hong Kong | Leaseweb | ❌ | `hk-hkg-003` | openvpn |
 | Hong Kong | Hong Kong | M247 | ❌ | `hk-hkg-101` | openvpn |
 | Hong Kong | Hong Kong | M247 | ❌ | `hk-hkg-102` | openvpn |
+| Hong Kong | Hong Kong | xtom | ❌ | `hk-hkg-201` | openvpn |
+| Hong Kong | Hong Kong | xtom | ❌ | `hk-hkg-202` | openvpn |
 | Hong Kong | Hong Kong | Leaseweb | ❌ | `hk1-wireguard` | wireguard |
 | Hong Kong | Hong Kong | M247 | ❌ | `hk2-wireguard` | wireguard |
 | Hong Kong | Hong Kong | M247 | ❌ | `hk3-wireguard` | wireguard |
 | Hong Kong | Hong Kong | M247 | ❌ | `hk4-wireguard` | wireguard |
+| Hong Kong | Hong Kong | xtom | ❌ | `hk5-wireguard` | wireguard |
+| Hong Kong | Hong Kong | xtom | ❌ | `hk6-wireguard` | wireguard |
 | Hungary | Budapest | M247 | ❌ | `hu-bud-003` | openvpn |
 | Hungary | Budapest | M247 | ❌ | `hu-bud-004` | openvpn |
 | Hungary | Budapest | M247 | ❌ | `hu3-wireguard` | wireguard |
@@ -189,11 +204,14 @@
 | Italy | Milan | M247 | ❌ | `it-mil-102` | openvpn |
 | Italy | Milan | M247 | ❌ | `it-mil-103` | openvpn |
 | Italy | Milan | M247 | ❌ | `it-mil-104` | openvpn |
+| Italy | Milan | DataPacket | ❌ | `it10-wireguard` | wireguard |
+| Italy | Milan | DataPacket | ❌ | `it11-wireguard` | wireguard |
 | Italy | Milan | M247 | ❌ | `it4-wireguard` | wireguard |
 | Italy | Milan | M247 | ❌ | `it5-wireguard` | wireguard |
 | Italy | Milan | M247 | ❌ | `it6-wireguard` | wireguard |
 | Italy | Milan | M247 | ❌ | `it7-wireguard` | wireguard |
 | Italy | Milan | M247 | ❌ | `it8-wireguard` | wireguard |
+| Italy | Milan | DataPacket | ❌ | `it9-wireguard` | wireguard |
 | Japan | Osaka | xtom | ❌ | `jp1-wireguard` | wireguard |
 | Japan | Osaka | xtom | ❌ | `jp2-wireguard` | wireguard |
 | Japan | Osaka | xtom | ❌ | `jp3-wireguard` | wireguard |
@@ -207,6 +225,8 @@
 | Japan | Tokyo | M247 | ❌ | `jp11-wireguard` | wireguard |
 | Japan | Tokyo | M247 | ❌ | `jp12-wireguard` | wireguard |
 | Japan | Tokyo | M247 | ❌ | `jp13-wireguard` | wireguard |
+| Japan | Tokyo | DataPacket | ❌ | `jp14-wireguard` | wireguard |
+| Japan | Tokyo | DataPacket | ❌ | `jp15-wireguard` | wireguard |
 | Japan | Tokyo | M247 | ❌ | `jp6-wireguard` | wireguard |
 | Japan | Tokyo | M247 | ❌ | `jp7-wireguard` | wireguard |
 | Japan | Tokyo | M247 | ❌ | `jp8-wireguard` | wireguard |
@@ -261,6 +281,9 @@
 | Poland | Warsaw | M247 | ❌ | `pl2-wireguard` | wireguard |
 | Poland | Warsaw | M247 | ❌ | `pl3-wireguard` | wireguard |
 | Poland | Warsaw | M247 | ❌ | `pl4-wireguard` | wireguard |
+| Poland | Warsaw | DataPacket | ❌ | `pl5-wireguard` | wireguard |
+| Poland | Warsaw | DataPacket | ❌ | `pl6-wireguard` | wireguard |
+| Poland | Warsaw | DataPacket | ❌ | `pl7-wireguard` | wireguard |
 | Portugal | Lisbon | ptisp | ❌ | `pt1-wireguard` | wireguard |
 | Portugal | Lisbon | ptisp | ❌ | `pt2-wireguard` | wireguard |
 | Romania | Bucharest | M247 | ❌ | `ro-buh-101` | openvpn |
@@ -271,12 +294,14 @@
 | Romania | Bucharest | M247 | ❌ | `ro5-wireguard` | wireguard |
 | Romania | Bucharest | M247 | ❌ | `ro6-wireguard` | wireguard |
 | Romania | Bucharest | M247 | ❌ | `ro7-wireguard` | wireguard |
+| Romania | Bucharest | M247 | ❌ | `ro8-wireguard` | wireguard |
 | Serbia | Belgrade | M247 | ❌ | `rs-beg-002` | openvpn |
 | Serbia | Belgrade | M247 | ❌ | `rs-beg-003` | openvpn |
 | Serbia | Belgrade | M247 | ❌ | `rs3-wireguard` | wireguard |
 | Serbia | Belgrade | M247 | ❌ | `rs4-wireguard` | wireguard |
 | Serbia | Nis | ninet | ❌ | `rs-ini-001` | openvpn |
 | Singapore | Singapore | M247 | ❌ | `sg-sin-201` | openvpn |
+| Singapore | Singapore | M247 | ❌ | `sg-sin-202` | openvpn |
 | Singapore | Singapore | M247 | ❌ | `sg4-wireguard` | wireguard |
 | Singapore | Singapore | M247 | ❌ | `sg5-wireguard` | wireguard |
 | Singapore | Singapore | M247 | ❌ | `sg6-wireguard` | wireguard |
@@ -291,6 +316,8 @@
 | Spain | Madrid | M247 | ❌ | `es2-wireguard` | wireguard |
 | Spain | Madrid | M247 | ❌ | `es4-wireguard` | wireguard |
 | Spain | Madrid | M247 | ❌ | `es5-wireguard` | wireguard |
+| Spain | Madrid | DataPacket | ❌ | `es6-wireguard` | wireguard |
+| Spain | Madrid | DataPacket | ❌ | `es7-wireguard` | wireguard |
 | Sweden | Gothenburg | 31173 | ✅ | `se-got-001` | openvpn |
 | Sweden | Gothenburg | 31173 | ✅ | `se-got-002` | openvpn |
 | Sweden | Gothenburg | 31173 | ✅ | `se-got-003` | openvpn |
@@ -323,7 +350,6 @@
 | Sweden | Malmö | 31173 | ✅ | `se-mma-022` | openvpn |
 | Sweden | Malmö | 31173 | ✅ | `se-mma-023` | openvpn |
 | Sweden | Malmö | 31173 | ✅ | `se-mma-110` | openvpn |
-| Sweden | Malmö | 31173 | ✅ | `se-mma-111` | openvpn |
 | Sweden | Malmö | 31173 | ✅ | `se-mma-112` | openvpn |
 | Sweden | Malmö | 31173 | ✅ | `se1-wireguard` | wireguard |
 | Sweden | Malmö | 31173 | ✅ | `se15-wireguard` | wireguard |
@@ -331,6 +357,7 @@
 | Sweden | Malmö | 31173 | ✅ | `se18-wireguard` | wireguard |
 | Sweden | Malmö | 31173 | ✅ | `se19-wireguard` | wireguard |
 | Sweden | Malmö | 31173 | ✅ | `se21-wireguard` | wireguard |
+| Sweden | Malmö | 31173 | ✅ | `se22-wireguard` | wireguard |
 | Sweden | Malmö | 31173 | ✅ | `se23-wireguard` | wireguard |
 | Sweden | Malmö | 31173 | ✅ | `se4-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se-sto-007` | openvpn |
@@ -348,19 +375,22 @@
 | Sweden | Stockholm | 31173 | ✅ | `se-sto-020` | openvpn |
 | Sweden | Stockholm | 31173 | ✅ | `se-sto-021` | openvpn |
 | Sweden | Stockholm | 31173 | ✅ | `se-sto-022` | openvpn |
+| Sweden | Stockholm | 31173 | ✅ | `se-sto-023` | openvpn |
 | Sweden | Stockholm | 31173 | ✅ | `se13-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se14-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se2-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se26-wireguard` | wireguard |
-| Sweden | Stockholm | 31173 | ✅ | `se27-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se28-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se6-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se7-wireguard` | wireguard |
 | Sweden | Stockholm | 31173 | ✅ | `se8-wireguard` | wireguard |
+| Sweden | System Transparency [BETA] | 31173 | ✅ | `beta-got-1` | wireguard |
+| Sweden | System Transparency [BETA] | 31173 | ✅ | `beta-sto-1` | wireguard |
 | Switzerland | Zurich | 31173 | ✅ | `ch-zrh-001` | openvpn |
 | Switzerland | Zurich | 31173 | ✅ | `ch-zrh-002` | openvpn |
 | Switzerland | Zurich | 31173 | ✅ | `ch-zrh-003` | openvpn |
 | Switzerland | Zurich | 31173 | ✅ | `ch-zrh-004` | openvpn |
+| Switzerland | Zurich | PrivateLayer | ❌ | `ch-zrh-201` | openvpn |
 | Switzerland | Zurich | PrivateLayer | ❌ | `ch-zrh-202` | openvpn |
 | Switzerland | Zurich | M247 | ❌ | `ch-zrh-301` | openvpn |
 | Switzerland | Zurich | M247 | ❌ | `ch-zrh-302` | openvpn |
@@ -374,7 +404,11 @@
 | Switzerland | Zurich | M247 | ❌ | `ch15-wireguard` | wireguard |
 | Switzerland | Zurich | M247 | ❌ | `ch16-wireguard` | wireguard |
 | Switzerland | Zurich | M247 | ❌ | `ch17-wireguard` | wireguard |
+| Switzerland | Zurich | DataPacket | ❌ | `ch18-wireguard` | wireguard |
+| Switzerland | Zurich | DataPacket | ❌ | `ch19-wireguard` | wireguard |
 | Switzerland | Zurich | PrivateLayer | ❌ | `ch2-wireguard` | wireguard |
+| Switzerland | Zurich | DataPacket | ❌ | `ch20-wireguard` | wireguard |
+| Switzerland | Zurich | DataPacket | ❌ | `ch21-wireguard` | wireguard |
 | Switzerland | Zurich | 31173 | ✅ | `ch5-wireguard` | wireguard |
 | Switzerland | Zurich | 31173 | ✅ | `ch6-wireguard` | wireguard |
 | Switzerland | Zurich | 31173 | ✅ | `ch7-wireguard` | wireguard |
@@ -383,13 +417,15 @@
 | UK | London | 31173 | ✅ | `gb-lon-001` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-002` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-003` | openvpn |
-| UK | London | 31173 | ✅ | `gb-lon-004` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-005` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-006` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-008` | openvpn |
 | UK | London | 31173 | ✅ | `gb-lon-009` | openvpn |
 | UK | London | M247 | ❌ | `gb-lon-101` | openvpn |
 | UK | London | M247 | ❌ | `gb-lon-102` | openvpn |
+| UK | London | M247 | ❌ | `gb-lon-301` | openvpn |
+| UK | London | M247 | ❌ | `gb-lon-302` | openvpn |
+| UK | London | M247 | ❌ | `gb-lon-303` | openvpn |
 | UK | London | 31173 | ✅ | `gb11-wireguard` | wireguard |
 | UK | London | 31173 | ✅ | `gb12-wireguard` | wireguard |
 | UK | London | 31173 | ✅ | `gb13-wireguard` | wireguard |
@@ -404,6 +440,9 @@
 | UK | London | xtom | ❌ | `gb34-wireguard` | wireguard |
 | UK | London | xtom | ❌ | `gb35-wireguard` | wireguard |
 | UK | London | xtom | ❌ | `gb36-wireguard` | wireguard |
+| UK | London | M247 | ❌ | `gb37-wireguard` | wireguard |
+| UK | London | M247 | ❌ | `gb38-wireguard` | wireguard |
+| UK | London | M247 | ❌ | `gb39-wireguard` | wireguard |
 | UK | London | 31173 | ✅ | `gb4-wireguard` | wireguard |
 | UK | London | 31173 | ✅ | `gb5-wireguard` | wireguard |
 | UK | Manchester | M247 | ❌ | `gb-mnc-101` | openvpn |
@@ -420,6 +459,14 @@
 | UK | Manchester | M247 | ❌ | `gb30-wireguard` | wireguard |
 | UK | Manchester | M247 | ❌ | `gb31-wireguard` | wireguard |
 | UK | Manchester | M247 | ❌ | `gb32-wireguard` | wireguard |
+| USA | Ashburn VA | Tzulo | ❌ | `us-qas-001` | openvpn |
+| USA | Ashburn VA | Tzulo | ❌ | `us-qas-002` | openvpn |
+| USA | Ashburn VA | Tzulo | ❌ | `us246-wireguard` | wireguard |
+| USA | Ashburn VA | Tzulo | ❌ | `us247-wireguard` | wireguard |
+| USA | Ashburn VA | Tzulo | ❌ | `us248-wireguard` | wireguard |
+| USA | Ashburn VA | Tzulo | ❌ | `us249-wireguard` | wireguard |
+| USA | Atlanta GA | DataPacket | ❌ | `us-atl-001` | openvpn |
+| USA | Atlanta GA | DataPacket | ❌ | `us-atl-002` | openvpn |
 | USA | Atlanta GA | 100TB | ❌ | `us-atl-101` | openvpn |
 | USA | Atlanta GA | 100TB | ❌ | `us-atl-102` | openvpn |
 | USA | Atlanta GA | 100TB | ❌ | `us-atl-103` | openvpn |
@@ -439,16 +486,13 @@
 | USA | Atlanta GA | Quadranet | ❌ | `us234-wireguard` | wireguard |
 | USA | Atlanta GA | Quadranet | ❌ | `us242-wireguard` | wireguard |
 | USA | Atlanta GA | Quadranet | ❌ | `us243-wireguard` | wireguard |
+| USA | Atlanta GA | DataPacket | ❌ | `us279-wireguard` | wireguard |
+| USA | Atlanta GA | DataPacket | ❌ | `us280-wireguard` | wireguard |
 | USA | Chicago IL | Tzulo | ❌ | `us-chi-001` | openvpn |
 | USA | Chicago IL | Tzulo | ❌ | `us-chi-002` | openvpn |
 | USA | Chicago IL | Tzulo | ❌ | `us-chi-003` | openvpn |
 | USA | Chicago IL | Tzulo | ❌ | `us-chi-004` | openvpn |
 | USA | Chicago IL | Tzulo | ❌ | `us-chi-005` | openvpn |
-| USA | Chicago IL | Tzulo | ❌ | `us-chi-006` | openvpn |
-| USA | Chicago IL | Tzulo | ❌ | `us-chi-007` | openvpn |
-| USA | Chicago IL | Tzulo | ❌ | `us-chi-008` | openvpn |
-| USA | Chicago IL | Tzulo | ❌ | `us-chi-009` | openvpn |
-| USA | Chicago IL | Tzulo | ❌ | `us-chi-010` | openvpn |
 | USA | Chicago IL | Tzulo | ❌ | `us128-wireguard` | wireguard |
 | USA | Chicago IL | Tzulo | ❌ | `us129-wireguard` | wireguard |
 | USA | Chicago IL | Tzulo | ❌ | `us130-wireguard` | wireguard |
@@ -456,8 +500,16 @@
 | USA | Chicago IL | Tzulo | ❌ | `us132-wireguard` | wireguard |
 | USA | Chicago IL | Tzulo | ❌ | `us133-wireguard` | wireguard |
 | USA | Chicago IL | Tzulo | ❌ | `us18-wireguard` | wireguard |
+| USA | Chicago IL | Tzulo | ❌ | `us22-wireguard` | wireguard |
+| USA | Chicago IL | Tzulo | ❌ | `us23-wireguard` | wireguard |
 | USA | Chicago IL | Quadranet | ❌ | `us231-wireguard` | wireguard |
 | USA | Chicago IL | Quadranet | ❌ | `us232-wireguard` | wireguard |
+| USA | Chicago IL | Quadranet | ❌ | `us244-wireguard` | wireguard |
+| USA | Chicago IL | Quadranet | ❌ | `us245-wireguard` | wireguard |
+| USA | Chicago IL | DataPacket | ❌ | `us263-wireguard` | wireguard |
+| USA | Chicago IL | DataPacket | ❌ | `us264-wireguard` | wireguard |
+| USA | Chicago IL | DataPacket | ❌ | `us265-wireguard` | wireguard |
+| USA | Chicago IL | Tzulo | ❌ | `us4-wireguard` | wireguard |
 | USA | Dallas TX | 100TB | ❌ | `us-dal-101` | openvpn |
 | USA | Dallas TX | 100TB | ❌ | `us-dal-102` | openvpn |
 | USA | Dallas TX | 100TB | ❌ | `us-dal-103` | openvpn |
@@ -483,6 +535,9 @@
 | USA | Dallas TX | Quadranet | ❌ | `us235-wireguard` | wireguard |
 | USA | Dallas TX | Quadranet | ❌ | `us236-wireguard` | wireguard |
 | USA | Dallas TX | Quadranet | ❌ | `us240-wireguard` | wireguard |
+| USA | Dallas TX | DataPacket | ❌ | `us270-wireguard` | wireguard |
+| USA | Dallas TX | DataPacket | ❌ | `us271-wireguard` | wireguard |
+| USA | Dallas TX | DataPacket | ❌ | `us272-wireguard` | wireguard |
 | USA | Dallas TX | 100TB | ❌ | `us30-wireguard` | wireguard |
 | USA | Dallas TX | 100TB | ❌ | `us31-wireguard` | wireguard |
 | USA | Dallas TX | 100TB | ❌ | `us32-wireguard` | wireguard |
@@ -494,14 +549,23 @@
 | USA | Dallas TX | 100TB | ❌ | `us38-wireguard` | wireguard |
 | USA | Dallas TX | 100TB | ❌ | `us39-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us-den-001` | openvpn |
+| USA | Denver CO | Tzulo | ❌ | `us-den-002` | openvpn |
 | USA | Denver CO | Tzulo | ❌ | `us-den-003` | openvpn |
 | USA | Denver CO | Tzulo | ❌ | `us10-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us11-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us12-wireguard` | wireguard |
+| USA | Denver CO | DataPacket | ❌ | `us257-wireguard` | wireguard |
+| USA | Denver CO | DataPacket | ❌ | `us258-wireguard` | wireguard |
+| USA | Denver CO | DataPacket | ❌ | `us259-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us44-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us45-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us46-wireguard` | wireguard |
 | USA | Denver CO | Tzulo | ❌ | `us47-wireguard` | wireguard |
+| USA | Houston TX | DataPacket | ❌ | `us253-wireguard` | wireguard |
+| USA | Houston TX | DataPacket | ❌ | `us254-wireguard` | wireguard |
+| USA | Houston TX | DataPacket | ❌ | `us255-wireguard` | wireguard |
+| USA | Houston TX | DataPacket | ❌ | `us256-wireguard` | wireguard |
+| USA | Los Angeles CA | M247 | ❌ | `us-lax-001` | openvpn |
 | USA | Los Angeles CA | M247 | ❌ | `us-lax-002` | openvpn |
 | USA | Los Angeles CA | M247 | ❌ | `us-lax-003` | openvpn |
 | USA | Los Angeles CA | M247 | ❌ | `us-lax-004` | openvpn |
@@ -565,6 +629,9 @@
 | USA | Miami FL | M247 | ❌ | `us166-wireguard` | wireguard |
 | USA | Miami FL | Quadranet | ❌ | `us225-wireguard` | wireguard |
 | USA | Miami FL | Quadranet | ❌ | `us226-wireguard` | wireguard |
+| USA | Miami FL | DataPacket | ❌ | `us260-wireguard` | wireguard |
+| USA | Miami FL | DataPacket | ❌ | `us261-wireguard` | wireguard |
+| USA | Miami FL | DataPacket | ❌ | `us262-wireguard` | wireguard |
 | USA | New York NY | 100TB | ❌ | `us-nyc-101` | openvpn |
 | USA | New York NY | 100TB | ❌ | `us-nyc-102` | openvpn |
 | USA | New York NY | M247 | ❌ | `us-nyc-201` | openvpn |
@@ -592,6 +659,7 @@
 | USA | New York NY | M247 | ❌ | `us106-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us107-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us108-wireguard` | wireguard |
+| USA | New York NY | M247 | ❌ | `us109-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us110-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us111-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us112-wireguard` | wireguard |
@@ -610,6 +678,12 @@
 | USA | New York NY | M247 | ❌ | `us125-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us126-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us127-wireguard` | wireguard |
+| USA | New York NY | DataPacket | ❌ | `us250-wireguard` | wireguard |
+| USA | New York NY | DataPacket | ❌ | `us251-wireguard` | wireguard |
+| USA | New York NY | DataPacket | ❌ | `us252-wireguard` | wireguard |
+| USA | New York NY | Tzulo | ❌ | `us276-wireguard` | wireguard |
+| USA | New York NY | Tzulo | ❌ | `us277-wireguard` | wireguard |
+| USA | New York NY | Tzulo | ❌ | `us278-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us72-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us73-wireguard` | wireguard |
 | USA | New York NY | M247 | ❌ | `us74-wireguard` | wireguard |
@@ -687,6 +761,10 @@
 | USA | San Jose CA | 100TB | ❌ | `us206-wireguard` | wireguard |
 | USA | San Jose CA | 100TB | ❌ | `us207-wireguard` | wireguard |
 | USA | San Jose CA | 100TB | ❌ | `us208-wireguard` | wireguard |
+| USA | San Jose CA | xtom | ❌ | `us266-wireguard` | wireguard |
+| USA | San Jose CA | xtom | ❌ | `us267-wireguard` | wireguard |
+| USA | San Jose CA | xtom | ❌ | `us268-wireguard` | wireguard |
+| USA | San Jose CA | xtom | ❌ | `us269-wireguard` | wireguard |
 | USA | Seattle WA | Tzulo | ❌ | `us-sea-101` | openvpn |
 | USA | Seattle WA | Tzulo | ❌ | `us-sea-102` | openvpn |
 | USA | Seattle WA | Tzulo | ❌ | `us-sea-103` | openvpn |
@@ -699,11 +777,13 @@
 | USA | Seattle WA | 100TB | ❌ | `us209-wireguard` | wireguard |
 | USA | Seattle WA | 100TB | ❌ | `us210-wireguard` | wireguard |
 | USA | Seattle WA | 100TB | ❌ | `us213-wireguard` | wireguard |
-| USA | Seattle WA | 100TB | ❌ | `us214-wireguard` | wireguard |
 | USA | Seattle WA | 100TB | ❌ | `us215-wireguard` | wireguard |
 | USA | Seattle WA | 100TB | ❌ | `us216-wireguard` | wireguard |
 | USA | Seattle WA | Quadranet | ❌ | `us227-wireguard` | wireguard |
 | USA | Seattle WA | Quadranet | ❌ | `us228-wireguard` | wireguard |
+| USA | Seattle WA | DataPacket | ❌ | `us273-wireguard` | wireguard |
+| USA | Seattle WA | DataPacket | ❌ | `us274-wireguard` | wireguard |
+| USA | Seattle WA | DataPacket | ❌ | `us275-wireguard` | wireguard |
 | USA | Secaucus NJ | Quadranet | ❌ | `us237-wireguard` | wireguard |
 | USA | Secaucus NJ | Quadranet | ❌ | `us238-wireguard` | wireguard |
 | USA | Secaucus NJ | Quadranet | ❌ | `us241-wireguard` | wireguard |
