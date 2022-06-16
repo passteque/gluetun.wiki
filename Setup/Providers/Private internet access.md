@@ -41,7 +41,16 @@ services:
 
 ## VPN server port forwarding
 
-⚠️ port forwarding with PIA is not really working for some reason. This is not a gluetun issue, but a PIA one. It seems to only work for port forwarding for torrenting applications, not sure why, maybe they run deep packet inspection on the forwarded port.
+### Warning
+
+In my experience, port forwarding with PIA is not really working for some reason. It seems to only work for p2p applications, PIA might be doing deep packet inspection on the forwarded port.
+
+From [@ddelange](https://github.com/ddelange) on issue [#464](https://github.com/qdm12/gluetun/issues/464#issuecomment-1091966502), further confirming this:
+
+> PIA replied that their service does not support incoming connections over a forwarded port.
+> I also don't understand the answer (I was asking specifically about hosting a webserver on the forwarded port), because incoming connections on the forwarded port seem to work fine e.g. for P2P protocols
+
+### Setup
 
 When `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING=on`, a port will be forwarded on the VPN server side and written to the file specified by `PRIVATE_INTERNET_ACCESS_VPN_PORT_FORWARDING_STATUS_FILE=/tmp/gluetun/forwarded_port`.
 
