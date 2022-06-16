@@ -7,8 +7,18 @@
 
 ## Update mechanism
 
-The update mechanism merges information built in the program of the Docker image with the information persisted in your `/gluetun/servers.json` file.
-For each VPN provider, it takes the most recent information and discards the older one. That way you can either pull the Docker image or update the servers information yourself. The update mechanism can work for any or all of the VPN service providers supported.
+Gluetun merges at start the information built in the program of the Docker image with the information persisted in your `/gluetun/servers.json` file.
+For each VPN provider, it takes the most recent information and discards the older one. That way you can either pull the Docker image or update the servers information yourself.
+
+The update mechanism works for any of the VPN service providers supported.
+
+This mechanism is actually quite complex, and, depending on the provider, can be:
+
+- Download a Zip file, extract and parse every configuration files
+- Download a structured list of servers from the provider web API
+- Download and scrape the provider website to get a list of servers
+
+All this logic is coded in Gluetun and ready to be used so you can update your `/gluetun/servers.json` file.
 
 ## Periodic update
 
