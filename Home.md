@@ -31,4 +31,4 @@ If you encounter issues:
 2. Please open a [Github discussion](https://github.com/qdm12/gluetun/discussions/new)
 3. If it's definitely a bug, please create a [Github issue](https://github.com/qdm12/gluetun/issues/new/choose)
 
-🐛 Found a bug in the Wiki?! [Please create an issue](https://github.com/qdm12/gluetun/issues/new?assignees=&labels=%F0%9F%93%84+Wiki+issue&template=wiki+issue.md&title=Wiki+issue%3A+)
+🐛 Found a bug in the Wiki?! [Please create an issue](https://github.com/qdm12/gluetun/issues/new?assignees=&labels=%F0%9F%93%84+Wiki+issue&template=wiki+issue.yml&title=Wiki+issue%3A+)
