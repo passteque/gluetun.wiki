@@ -35,6 +35,7 @@
 - [Connect a LAN device to gluetun](Connect-a-LAN-device-to-gluetun)
 - [Port mapping](Port-mapping)
 - [Wireguard](Wireguard)
+- [Inter-containers networking](Inter-containers-networking)
 - [Test your setup (optional)](Test-your-setup)
 - [Docker image tags](Docker-image-tags)
 
