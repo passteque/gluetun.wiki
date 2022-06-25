@@ -22,7 +22,7 @@ All this logic is coded in Gluetun and ready to be used so you can update your `
 
 ## Periodic update
 
-The best way is to set the environment variable `UPDATE_PERIOD=24h` for example, which is disabled by default. This means every 24 hours, after the tunnel is ready, the container will update the servers information for the chosen service providers.
+The best way is to set the environment variable `UPDATER_PERIOD=24h` for example, which is disabled by default. This means every 24 hours, after the tunnel is ready, the container will update the servers information for the chosen service providers.
 The update can work for all VPN service providers but defaults to the VPN provider chosen at container start.
 You can modify the VPN service providers to update data for with `UPDATER_VPN_SERVICE_PROVIDERS`.
 
