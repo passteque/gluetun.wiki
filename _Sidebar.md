@@ -62,6 +62,7 @@
 - [Healthcheck](Healthcheck)
 - [TUN device errors](TUN-device-errors)
 - [Iptables errors](Iptables-errors)
+- [Routing errors](Routing-errors)
 - [OpenVPN errors](OpenVPN-errors)
 - [Bandwidth speeds](Bandwidth-speeds)
 - [Explanations](Explanations)
