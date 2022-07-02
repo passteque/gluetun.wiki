@@ -1,24 +1,37 @@
 ![Visitors count](https://visitor-badge.laobi.icu/badge?page_id=gluetun.contributing.contribute)
 
-## Github
+There are multiple ways to contribute:
+
+- **Help others**
+  - [Github issues](https://github.com/qdm12/gluetun/issues)
+  - [Github discussions](https://github.com/qdm12/gluetun/discussions)
+- [**Donate**](#donate)
+  - [Github sponsors](#github-sponsors)
+  - [Paypal](#paypal)
+- [**Code**](#code)
+
+And of course, [**Thank you**](#thank-you
+)
+
+## Donate
+
+### Github sponsors
 
 You can sponsor me on [github.com/sponsors/qdm12](https://github.com/sponsors/qdm12)
 
 [![Github sponsor](Contributing/github-sponsor.jpg)](https://github.com/sponsors/qdm12)
 
-## Paypal
+### Paypal
 
 You can do a one time donation to [paypal.me/qmcgaw](https://www.paypal.me/qmcgaw)
 
 [![Paypal](Contributing/paypal.jpg)](https://www.paypal.me/qmcgaw)
 
-## Help others
-
-Contribute to the [Github issues](https://github.com/qdm12/gluetun/issues) and [Github discussions](https://github.com/qdm12/gluetun/discussions).
-
 ## Code
 
-You can contribute to the code, please see the [Development](Development) page on how to get started.
+You can contribute to the code written in Go.
+Notably, you can (since `v3.30.0`) easily add new VPN providers.
+Please go to the [Development](Development) page on how to get started.
 
 ## Thank you
 
@@ -54,7 +67,7 @@ Thanks for all the financial contributions, whether small or not so small!
 - Willian CH.
 - P. Adam 🥇
 - L. Begum
-- S. Castellucci 
+- S. Castellucci
 
 - [@voyager529](https://github.com/voyager529)
 - [@harrytheeskimo](https://github.com/harrytheeskimo)
@@ -81,7 +94,5 @@ Thanks for all the financial contributions, whether small or not so small!
 - M. Kusold
 - D. McNamara
 - S. Cox
-
-
 
 Please [email me](mailto:quentin.mcgaw@gmail.com) if there is any mistake 😉
