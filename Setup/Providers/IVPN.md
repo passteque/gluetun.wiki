@@ -55,7 +55,7 @@ services:
 
 ## VPN Port forwarding
 
-1. Log in your Mullvad account at [https://ivpn.net/en/account](https://ivpn.net/en/account)
+1. Log in your IVPN account at [https://ivpn.net/en/account](https://ivpn.net/en/account)
 1. Obtain a port from [https://ivpn.net/en/account/#/ports](https://ivpn.net/en/account/#/ports)
 1. Add the port to the environment variable `FIREWALL_VPN_INPUT_PORTS`
 
