@@ -13,9 +13,6 @@ Your client key is usually of the form:
 
 It may be given to you as a separate file or inlined in your Openvpn configuration file by your VPN service provider.
 
-First, you need to take your key (from its start line `-----BEGIN PRIVATE KEY-----` to `-----END PRIVATE KEY-----`) and place it in a file on your host that we name `client.key`.
+First, you need to take your key (from its start line `-----BEGIN PRIVATE KEY-----` to `-----END PRIVATE KEY-----`) and place it in a file on your host `/yourpath/gluetun/client.key`. Note `client.key` must be this exact name.
 
-The easiest path is to bind mount it in gluetun in the `/gluetun` directory, so you can:
-
-1. Move `client.key` to `/yourpath/gluetun/client.key` on your host
-1. Run gluetun bind mounting `-v /yourpath/gluetun:/gluetun`
+Then bind mount this gluetun directory in the container by running it with `-v /yourpath/gluetun:/gluetun`.
