@@ -83,4 +83,6 @@ The following OpenVPN environment variables have no effect:
 - `OPENVPN_PROTOCOL` - the protocol is determined from your configuration file only.
 - `OPENVPN_CLIENTKEY_SECRETFILE`
 - `OPENVPN_CLIENTCRT_SECRETFILE`
+- `OPENVPN_ENCRYPTED_KEY_SECRETFILE`
+- `OPENVPN_KEY_PASSHPRASE_SECRETFILE`
 - `VPN_ENDPOINT_IP`

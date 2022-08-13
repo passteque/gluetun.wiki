@@ -17,3 +17,5 @@
 | `VPN_INTERFACE` | `tun0` | Any interface name | Specify a custom network interface name to use |
 | `OPENVPN_CERT` | | base64 PEM | OpenVPN certificate content (base64 part only) |
 | `OPENVPN_KEY` | | base64 PEM | OpenVPN key (base64 part only) |
+| `OPENVPN_ENCRYPTED_KEY` | | base64 PEM | OpenVPN encrypted key (base64 part only) |
+| `OPENVPN_KEY_PASSPHRASE` | | | Specify a key passphrase to decrypt an encrypted key |

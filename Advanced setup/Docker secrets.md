@@ -9,6 +9,8 @@ The following secrets can be used:
 - `openvpn_user`
 - `openvpn_password`
 - `openvpn_clientkey`
+- `openvpn_encrypted_key`
+- `openvpn_key_passphrase`
 - `openvpn_clientcrt`
 - `httpproxy_user`
 - `httpproxy_password`

@@ -27,6 +27,7 @@
   - [PureVPN](PureVPN)
   - [Surfshark](Surfshark)
   - [Torguard](Torguard)
+  - [VPN Secure](VPN-Secure)
   - [VPN Unlimited](VPN-Unlimited)
   - [VyprVPN](VyprVPN)
   - [WeVPN](WeVPN)
@@ -78,3 +79,4 @@
 
 - [Setup: OpenVPN client certificate](OpenVPN-client-certificate)
 - [Setup: OpenVPN client key](OpenVPN-client-key)
+- [Setup: OpenVPN encrypted key](OpenVPN-encrypted-key)
