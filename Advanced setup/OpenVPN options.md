@@ -15,3 +15,5 @@
 | `OPENVPN_IPV6` | `off` | `on`, `off` | Enable tunneling of IPv6 (only for Mullvad) |
 | `OPENVPN_MSSFIX` | `0` | `0` to `9999` | Set the MSS fix parameter. Set to `0` to use the defaults. |
 | `VPN_INTERFACE` | `tun0` | Any interface name | Specify a custom network interface name to use |
+| `OPENVPN_CERT` | | base64 PEM | OpenVPN certificate content (base64 part only) |
+| `OPENVPN_KEY` | | base64 PEM | OpenVPN key (base64 part only) |

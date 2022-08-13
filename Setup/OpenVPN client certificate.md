@@ -16,3 +16,5 @@ It may be given to you as a separate file or inlined in your Openvpn configurati
 First, you need to take your certificate (from its start line `-----BEGIN CERTIFICATE-----` to `-----END CERTIFICATE-----`) and place it in a file on your host `/yourpath/gluetun/client.crt`. Note `client.crt` must be this exact name.
 
 Then bind mount this gluetun directory in the container by running it with `-v /yourpath/gluetun:/gluetun`.
+
+Alternatively, you can also place the base64 part in the environment variable `OPENVPN_CERT`, as a single line (so remove the new line characters).
