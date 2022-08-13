@@ -9,6 +9,7 @@ For OpenVPN:
 
 ```sh
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER="vpn unlimited" \
+-v /yourpath/gluetun:/gluetun \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
 -e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
@@ -25,6 +26,8 @@ services:
       - OPENVPN_USER=abc
       - OPENVPN_PASSWORD=abc
       - SERVER_COUNTRIES=Netherlands
+    volumes:
+      - ./gluetun:/gluetun
 ```
 
 ## Required environment variables
