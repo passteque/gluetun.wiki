@@ -25,6 +25,7 @@
   - [PrivateVPN](PrivateVPN)
   - [ProtonVPN](ProtonVPN)
   - [PureVPN](PureVPN)
+  - [SlickVPN](SlickVPN)
   - [Surfshark](Surfshark)
   - [Torguard](Torguard)
   - [VPN Secure](VPN-Secure)
