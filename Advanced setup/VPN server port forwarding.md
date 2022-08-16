@@ -4,7 +4,7 @@
 
 ## Setup
 
-Assuming your forwarded port is `8888`, use the environment variable `FIREWALL_VPN_INPUT_PORTS=8888` to allow it through the firewall.
+Assuming your forwarded port is `4567`, use the environment variable `FIREWALL_VPN_INPUT_PORTS=4567` to allow it through the firewall.
 Note you can have a comma separated list of ports if you have more than one forwarded port.
 
 ## Test it
@@ -13,7 +13,7 @@ Assuming:
 
 - your gluetun container name is `gluetun`
 - your VPN public IP address is `99.99.99.99`
-- your VPN port forwarded is `8888`
+- your VPN port forwarded is `4567`
 
 You can test it with:
 
@@ -22,10 +22,10 @@ docker exec -it gluetun /bin/sh
 # Change amd64 to your CPU architecture
 wget -qO port-checker https://github.com/qdm12/port-checker/releases/download/v0.3.0/port-checker_0.3.0_linux_amd64
 chmod +x port-checker
-./port-checker -port 8888
+./port-checker -port 4567
 ```
 
-Then in your browser, access [http://99.99.99.99:8888](http://99.99.99.99:8888).
+Then in your browser, access [http://99.99.99.99:4567](http://99.99.99.99:4567).
 
 It should show you your browser IP address and user agent.
 You should also see the request logged in the port-checker output.
