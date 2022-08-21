@@ -20,6 +20,8 @@ services:
       - SERVER_COUNTRIES=Netherlands
 ```
 
+💁 To use with Wireguard, download a configuration file from [here](https://account.proton.me/u/0/vpn/WireGuard) and head to [Wireguard#Custom-setup](Wireguard#Custom-setup). Thanks to [@pvanryn](https://github.com/pvanryn) for pointing this out. Note however you cannot filter servers as easily as with OpenVPN since each server uses its own private key and/or peer address.
+
 ## Required environment variables
 
 - `VPN_SERVICE_PROVIDER=protonvpn`
