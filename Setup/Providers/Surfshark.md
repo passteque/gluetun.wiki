@@ -1,8 +1,18 @@
 ## TLDR
 
 ```sh
+# OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=surfshark \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc \
+-e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
+```
+
+```sh
+# Wireguard
+docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=surfshark \
+-e VPN_TYPE=wireguard \
+-e WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU= \
+-e WIREGUARD_ADDRESSES="10.64.222.21/16" \
 -e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
 
@@ -15,8 +25,9 @@ services:
       - NET_ADMIN
     environment:
       - VPN_SERVICE_PROVIDER=surfshark
-      - OPENVPN_USER=abc
-      - OPENVPN_PASSWORD=abc
+      - VPN_TYPE=wireguard
+      - WIREGUARD_PRIVATE_KEY=wOEI9rqqbDwnN8/Bpp22sVz48T71vJ4fYmFWujulwUU=
+      - WIREGUARD_ADDRESSES=10.64.222.21/16
       - SERVER_COUNTRIES=Netherlands
 ```
 
@@ -28,6 +39,7 @@ services:
 
 ## Optional environment variables
 
+- `VPN_TYPE`: `openvpn` or `wireguard`
 - `SERVER_COUNTRIES`: Comma separated list of [countries](#Servers)
 - `SERVER_REGIONS`: Comma separated list of [regions](#Servers)
 - `SERVER_CITIES`: Comma separated list of [cities](#Servers)
