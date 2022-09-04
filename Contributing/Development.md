@@ -11,9 +11,9 @@
 
     ```sh
     # HTTPS
-    git clone https://github.com/qdm12/gluetun.git
+    git clone https://github.com/yourusername/gluetun.git
     # or SSH
-    git clone git@github.com:qdm12/gluetun.git
+    git clone git@github.com:yourusername/gluetun.git
     ```
 
 1. Go to the newly cloned `gluetun` directory
