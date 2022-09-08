@@ -75,6 +75,7 @@
 - [Development](Development)
   - [Add a provider](Add-a-provider)
   - [Project structure](Project-structure)
+  - [Profiling](Profiling)
 
 ## Other pages referenced
 
