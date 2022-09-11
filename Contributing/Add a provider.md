@@ -1,5 +1,25 @@
 # Add a provider
 
+## Gather information
+
+You should gather information about the provider you want to add and add it in the corresponding Github issue.
+
+In particular, you should have:
+
+1. How to obtain server information from the provider: API url, zip url, HTML page, etc.?
+2. Does it support OpenVPN? If yes:
+    1. Does it support UDP? If yes, attach a configuration file for UDP (remove credentials)
+    2. Does it support TCP? If yes, attach a configuration file for TCP (remove credentials)
+    3. What are the user specific parts: username, password, private key, encryted private key, certificate?
+3. Does it support Wireguard? If yes:
+    1. The interface `PrivateKey` and `Address` are different for each server: the user should use the `custom` provider, do not implement anything for Wireguard
+    1. The interface `PrivateKey` and `Address` are the same for all servers:
+        1. All the servers public keys are the same public key: precise the public key
+        2. All the servers public keys can be obtained (API url, zip url, etc.), precise the way to get them
+        3. Servers public keys cannot be obtained or are user specific: the user should use the `custom` provider, do not implement anything for Wireguard
+
+You need to know the following:
+
 ## Registration
 
 1. Define a constant with your provider name in `internal/constants/providers/providers.go`:
