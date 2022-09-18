@@ -12,8 +12,8 @@ In particular, you should have:
     2. Does it support TCP? If yes, attach a configuration file for TCP (remove credentials)
     3. What are the user specific parts: username, password, private key, encryted private key, certificate?
 3. Does it support Wireguard? If yes:
-    1. The interface `PrivateKey` and `Address` are different for each server: the user should use the `custom` provider, do not implement anything for Wireguard
-    1. The interface `PrivateKey` and `Address` are the same for all servers:
+    1. The interface `PrivateKey` and `Address`, as well as an eventual `PreSharedKey`, are different for each server: the user should use the `custom` provider, do not implement anything for Wireguard
+    1. The interface `PrivateKey` and `Address`, as well as an eventual `PreSharedKey`, are the same for all servers:
         1. All the servers public keys are the same public key: precise the public key
         2. All the servers public keys can be obtained (API url, zip url, etc.), precise the way to get them
         3. Servers public keys cannot be obtained or are user specific: the user should use the `custom` provider, do not implement anything for Wireguard
@@ -53,6 +53,8 @@ You need to know the following:
     Please make sure it is inserted in alphabetical order.
 1. Copy the provider example directory `internal/provider/example` to `internal/provider/<provider-name>`.
 1. Rename the `package example` to `package yourprovider` from all the Go files in this newly copied directory.
+1. Update the `Provider`'s `Name() string` method to return `providers.YourProvider` instead of `providers.Example`.
+1. Update the import path in `internal/provider/yourprovider/provider.go` from `github.com/qdm12/gluetun/internal/provider/example/updater` to `github.com/qdm12/gluetun/internal/provider/yourprovider/updater`.
 1. Register the provider code you added in the `NewProviders` function located in `internal/provider/providers.go`:
 
     ```go
@@ -69,7 +71,7 @@ You need to know the following:
 
 ⚠️ This is the hardest part ⚠️
 
-First, add `"yourprovider": {},` to the list of providers in `internal/storage/servers.json`.
+First, add `"yourprovider": {"version": 1},` to the list of providers in `internal/storage/servers.json`.
 
 You need to adapt the example code in the `internal/provider/yourprovider/updater` Go package such that it can fetch and update VPN servers.
 
