@@ -61,9 +61,9 @@ services:
 
 ## IPv6 tunneling with OpenVPN
 
-By default, IPv6 is just blocked by the firewall in gluetun.
+IPv6 is automatically enabled in the routing, firewall, wireguard and openvpn setup if it's supported.
 
-If you want to tunnel IPv6 with Mullvad using OpenVPN:
+If you want to tunnel IPv6:
 
 1. Ensure your Kernel has IPv6
 
@@ -72,7 +72,6 @@ If you want to tunnel IPv6 with Mullvad using OpenVPN:
     ```
 
     Should show something.
-1. Set the environment variable `OPENVPN_IPV6` to `on`
 1. Enable IPv6 in Docker for this container:
     - For a Docker run command, add the flag `--sysctl net.ipv6.conf.all.disable_ipv6=0` (or `--sysctl net.ipv6.conf.all.disable=0` on some systems)
     - For docker-compose.yml files, add this to your `gluetun` config block:

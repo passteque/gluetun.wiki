@@ -12,7 +12,6 @@
 | `VPN_ENDPOINT_IP` | | Valid IP address | Specify a target VPN IP address to use |
 | `OPENVPN_CIPHERS` | | i.e. `aes-256-gcm` | Specify a custom cipher to use. It will also set `ncp-disable` if using AES GCM for PIA |
 | `OPENVPN_AUTH` | | i.e. `sha256` | Specify a custom auth algorithm to use |
-| `OPENVPN_IPV6` | `off` | `on`, `off` | Enable tunneling of IPv6 (only for Mullvad) |
 | `OPENVPN_MSSFIX` | `0` | `0` to `9999` | Set the MSS fix parameter. Set to `0` to use the defaults. |
 | `VPN_INTERFACE` | `tun0` | Any interface name | Specify a custom network interface name to use |
 | `OPENVPN_CERT` | | base64 PEM | OpenVPN certificate content (base64 part only) |

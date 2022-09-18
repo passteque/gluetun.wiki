@@ -115,7 +115,7 @@ and remove them as you go. Notably, you should:
 
     to match the 'common' settings from their Openvpn configuration files.
     Note several server-specific OpenVPN options come from the server information in `internal/storage/servers.json`.
-    Some are also automatically set for example if `OPENVPN_IPV6=on`.
+    Some are also automatically set for example if `VPN_INTERFACE=tun`.
 
 ## Settings validation
 
