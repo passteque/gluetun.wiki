@@ -11,6 +11,7 @@
   - [Synology prerequisites](Synology-prerequisites)
 - Providers
   - [Custom provider](Custom-provider)
+  - [AirVPN](AirVPN)
   - [Cyberghost](Cyberghost)
   - [ExpressVPN](ExpressVPN)
   - [FastestVPN](FastestVPN)
