@@ -23,7 +23,7 @@ services:
       - OPENVPN_PASSWORD=abc
       - SERVER_COUNTRIES=Netherlands
     volumes:
-      ./gluetun:/gluetun
+      - ./gluetun:/gluetun
 ```
 
 ## Required environment variables
