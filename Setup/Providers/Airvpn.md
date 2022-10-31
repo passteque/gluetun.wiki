@@ -50,7 +50,7 @@ services:
       - VPN_SERVICE_PROVIDER=airvpn
       - SERVER_COUNTRIES=Netherlands
     volumes:
-      ./gluetun:/gluetun
+      - ./gluetun:/gluetun
 ```
 
 ## Required environment variables
