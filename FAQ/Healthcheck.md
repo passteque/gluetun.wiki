@@ -1,6 +1,24 @@
 ## Healthcheck
 
-## Internal healthcheck
+### Unhealthy
+
+You might see from time to time
+
+```
+[healthcheck] unhealthy: cannot dial: dial tcp4 104.16.133.229:443: i/o timeout
+```
+
+This is meant to happen eventually and it's fine (sometimes just `cloudflare.com:443` doesn't answer)
+
+If it keeps happening [for 6 seconds](#internal-healthcheck), the VPN is [auto-healed](#internal-auto-healing).
+In this case, this usually means by order of likeliness:
+
+1. The VPN server IP address you are trying to connect to is no longer valid 🔌 [Update your server information](https://github.com/qdm12/gluetun/wiki/Updating-Servers)
+1. The VPN server crashed 💥, try changing your VPN servers filtering options such as `SERVER_REGIONS`
+1. Your Internet connection is not working 🤯, ensure it works
+1. Something else ➡️ https://github.com/qdm12/gluetun/issues/new/choose
+
+### Internal healthcheck
 
 The internal healthcheck runs from the start of the program, and cannot be disabled.
 It TCP dials the address specified by `HEALTH_TARGET_ADDRESS`, which defaults to `cloudflare.com:443`.
@@ -13,7 +31,7 @@ This internal healthcheck runs on different periods:
 
 This healthcheck keeps a state of the health status which is accessible through an HTTP health server listening on the address specified by `HEALTH_SERVER_ADDRESS`, which defaults to `127.0.0.1:9999`.
 
-## Internal auto-healing
+### Internal auto-healing
 
 There is an auto-healing feature to restart the VPN client without restarting the container.
 
@@ -28,7 +46,7 @@ This auto-healing uses the internal healthcheck together with a timer to monitor
 - After a successful [internal healthcheck](#Internal-healthcheck), it would wait 6 seconds of failed healthchecks before restarting the VPN client
 - After a restart of the VPN client, the timeout is increased from 6 seconds to 6+5 seconds, to increase the time allowed for the VPN to setup and reduce log spamming. Each next failure will increase the timeout by 5 seconds. This time increment  can be altered with `HEALTH_VPN_DURATION_ADDITION`
 
-## Docker healthcheck
+### Docker healthcheck
 
 The Docker healthcheck is defined in the [Dockerfile](https://github.com/qdm12/gluetun/blob/master/Dockerfile).
 
