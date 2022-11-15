@@ -24,3 +24,11 @@ Follow these steps, adjusting the IP addresses to your needs:
         ```sh
         go tool pprof -http=localhost:8000 http://192.168.2.2:6060/debug/pprof/profile
         ```
+
+You can further configure the pprof server with the following environment variables:
+
+| Variable | Default | Choices | Description |
+| --- | --- | --- | --- |
+| `PPROF_HTTP_SERVER_ADDRESS` | `:6060` | Listening address | Pprof http server listening address |
+| `PPROF_BLOCK_PROFILE_RATE` | `0` | Positive integer | Block profile rate, set to `0` to disable |
+| `PPROF_MUTEX_PROFILE_RATE` | `0` | Positive integer | Mutex profile rate, set to `0` to disable |
