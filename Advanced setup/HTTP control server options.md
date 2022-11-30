@@ -2,7 +2,7 @@
 
 💁 The following environment variables are all optional.
 
-This is to configure the [HTTP Control server](HTTP Control server).
+This is to configure the [HTTP Control server](HTTP-control-server).
 
 | Variable | Default | Choices | Description |
 | --- | --- | --- | --- |
