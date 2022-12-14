@@ -15,6 +15,7 @@ In this case, this usually means by order of likeliness:
 
 1. The VPN server IP address you are trying to connect to is no longer valid 🔌 [Update your server information](https://github.com/qdm12/gluetun/wiki/Updating-Servers)
 1. The VPN server crashed 💥, try changing your VPN servers filtering options such as `SERVER_REGIONS`
+1. Your host firewall is blocking outbound connections
 1. Your Internet connection is not working 🤯, ensure it works
 1. Are you using Docker Desktop >= `v4.5.1`?? Then **downgrade** back to `v4.5.1`. See [@Miexil](https://github.com/Miexil)'s [comment](https://github.com/qdm12/gluetun/issues/1164#issuecomment-1319705224).
 1. Something else ➡️ https://github.com/qdm12/gluetun/issues/new/choose
