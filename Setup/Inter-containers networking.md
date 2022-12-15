@@ -37,13 +37,13 @@ The current workaround is to use an IP address to reach `B`:
 1. Create a new bridged network
 
     ```sh
-    docker network create --subnet=172.18.0.0/16 gluetunetwork
+    docker network create --subnet=172.18.0.0/16 gluetun_network
     ```
 
 2. In your `B` container definition, specify to use this network together with a fixed IP address:
 
     ```sh
-    docker run --net gluetunetwork --ip 172.18.0.22 an/imagename:tag
+    docker run --net gluetun_network --ip 172.18.0.22 an/imagename:tag
     ```
 
     or for docker-compose.yml:
@@ -54,18 +54,18 @@ The current workaround is to use an IP address to reach `B`:
       B:
         image: an/imagename:tag
         networks:
-          gluetunnetwork:
+          gluetun_network:
             ipv4_address: 172.18.0.22
 
     networks:
-      gluetunnetwork:
+      gluetun_network:
         external: true
     ```
 
-3. Change the Gluetun container definition such that it uses the new network `gluetunnetwork`:
+3. Change the Gluetun container definition such that it uses the new network `gluetun_network`:
 
     ```sh
-    docker run --net gluetunetwork ... qmcgaw/gluetun
+    docker run --net gluetun_network ... qmcgaw/gluetun
     ```
 
     or for docker-compose.yml:
@@ -76,10 +76,10 @@ The current workaround is to use an IP address to reach `B`:
       gluetun:
         image: qmcgaw/gluetun
         networks:
-          gluetunnetwork:
+          gluetun_network:
 
     networks:
-      gluetunnetwork:
+      gluetun_network:
         external: true
     ```
 
