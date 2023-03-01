@@ -1,7 +1,10 @@
 ## TLDR
 
+### OpenVPN
+
+💁 See the [Openvpn configuration file page](OpenVPN-configuration-file) for information on how to set this up.
+
 ```sh
-# OpenVPN
 docker run -it --rm --cap-add=NET_ADMIN \
 -e VPN_SERVICE_PROVIDER=custom -e VPN_TYPE=openvpn \
 -v /yourpath/yourconfig.conf:/gluetun/config.conf:ro \
@@ -9,10 +12,24 @@ docker run -it --rm --cap-add=NET_ADMIN \
 -e OPENVPN_USER=abc -e OPENVPN_PASSWORD=abc qmcgaw/gluetun
 ```
 
-💁 See the [Openvpn configuration file page](OpenVPN-configuration-file) for information on how to set this up.
+```yml
+version: "3"
+services:
+  gluetun:
+    image: qmcgaw/gluetun
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./yourovpnconfig.conf:/gluetun/custom.conf:ro
+    environment:
+      - VPN_SERVICE_PROVIDER=custom
+      - VPN_TYPE=openvpn
+      - OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf
+```
+
+### Wireguard
 
 ```sh
-# Wireguard
 docker run -it --rm --cap-add=NET_ADMIN \
 -e VPN_SERVICE_PROVIDER=custom -e VPN_TYPE=wireguard \
 -e VPN_ENDPOINT_IP=1.2.3.4 \
@@ -31,16 +48,9 @@ services:
     image: qmcgaw/gluetun
     cap_add:
       - NET_ADMIN
-    volumes:
-      - ./yourovpnconfig.conf:/gluetun/config.conf:ro
     environment:
       - VPN_SERVICE_PROVIDER=custom
       - VPN_TYPE=wireguard
-
-      # For OpenVPN
-      #- OPENVPN_CUSTOM_CONFIG=/gluetun/custom.conf
-
-      # For Wireguard
       - VPN_ENDPOINT_IP=1.2.3.4
       - VPN_ENDPOINT_PORT=51820
       - WIREGUARD_PUBLIC_KEY=wAUaJMhAq3NFutLHIdF8AN0B5WG8RndfQKLPTEDHal0=
