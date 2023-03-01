@@ -10,13 +10,6 @@ sudo insmod /lib/modules/tun.ko
 
 You might want to setup a startup command to install this `tun` device after a reboot.
 
-- For DSM **< 7.0**, [write a shell script to run as root at boot](https://help.synology.com/developer-guide/integrate_dsm/run_with_system_boot.html) with for example:
-
-    ```sh
-    #!/bin/sh
-    insmod /lib/modules/tun.ko
-    ```
-
 - For DSM **>= 7.0**, write a systemd unit file `/etc/systemd/system/tun.service` with content:
 
     ```ini
@@ -37,3 +30,10 @@ You might want to setup a startup command to install this `tun` device after a r
     And **then run**: `sudo systemctl enable /etc/systemd/system/tun.service`
 
     Thanks to [@martinbjeldbak](https://github.com/martinbjeldbak)
+
+- For DSM **< 7.0**, [write a shell script to run as root at boot](https://help.synology.com/developer-guide/integrate_dsm/run_with_system_boot.html) with for example:
+
+    ```sh
+    #!/bin/sh
+    insmod /lib/modules/tun.ko
+    ```
