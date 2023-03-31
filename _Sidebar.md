@@ -44,6 +44,7 @@
 
 ## Advanced setup
 
+- [VPN options](VPN-options)
 - [OpenVPN options](OpenVPN-options)
 - [VPN server port forwarding](VPN-server-port-forwarding)
 - [Shadowsocks options](Shadowsocks-options)
