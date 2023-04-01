@@ -20,6 +20,8 @@ services:
       - SERVER_CITIES=Amsterdam
 ```
 
+⚠️ If you want to use DNS over TLS, disable the **TrackStop Filter for fraud** (see [this issue](https://github.com/qdm12/gluetun/issues/1479))
+
 ## Required environment variables
 
 - `VPN_SERVICE_PROVIDER=perfect privacy`
