@@ -57,12 +57,6 @@ services:
   - It defaults to `443` for TCP and `1194` for UDP
 - `VPN_ENDPOINT_PORT`: Custom Wireguard server endpoint port to use
 
-## VPN Port forwarding
-
-1. Log in your Mullvad account at [https://mullvad.net/en/account](https://mullvad.net/en/account)
-1. Obtain a port from [https://mullvad.net/en/account/#/ports](https://mullvad.net/en/account/#/ports)
-1. Add the port to the environment variable `FIREWALL_VPN_INPUT_PORTS`
-
 ## IPv6 tunneling with OpenVPN
 
 By default, IPv6 is just blocked by the firewall in gluetun.
