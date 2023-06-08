@@ -46,6 +46,7 @@
 
 - [VPN options](VPN-options)
 - [OpenVPN options](OpenVPN-options)
+- [Wireguard options](Wireguard-options)
 - [VPN server port forwarding](VPN-server-port-forwarding)
 - [Shadowsocks options](Shadowsocks-options)
 - [HTTP proxy options](HTTP-proxy-options)
