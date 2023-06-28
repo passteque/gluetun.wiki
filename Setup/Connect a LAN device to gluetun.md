@@ -17,7 +17,7 @@ This is useful for some clients such as Chrome, Firefox or Kodi.
 
 ## Shadowsocks proxy
 
-1. Setup a Shadowsocks proxy client, there is a list of [ShadowSocks clients for **all platforms**](https://shadowsocks.org/en/download/clients.html)
+1. Setup a Shadowsocks proxy client, there is a list of [ShadowSocks clients for **all platforms**](https://shadowsocks.org/doc/getting-started.html#getting-started)
     - **note** some clients do not tunnel UDP so your DNS queries will be done locally and not through Gluetun and its built in DNS over TLS
     - Clients that support such UDP tunneling are, as far as I know:
         - iOS: Potatso Lite
