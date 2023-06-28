@@ -7,6 +7,8 @@ docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=nordvpn \
 -e SERVER_COUNTRIES=Netherlands qmcgaw/gluetun
 ```
 
+💁 Your credentials are NO LONGER your email+password, it is now your service credentials.
+
 ```sh
 # Wireguard
 docker run -it --rm --cap-add=NET_ADMIN -e VPN_SERVICE_PROVIDER=nordvpn \
